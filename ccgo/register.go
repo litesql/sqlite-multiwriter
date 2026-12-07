@@ -32,13 +32,33 @@ func Register(makeDefault bool) error {
 	return registerErr
 }
 
+func autoExtInit(tls *libc.TLS, db uintptr, err uintptr, api uintptr) int32 {
+	rc := Xsqlite3_multiwriter_init(tls, db, err, api)
+	if rc == sqlite3.SQLITE_OK_LOAD_PERMANENTLY {
+		return sqlite3.SQLITE_OK
+	}
+	return rc
+}
+
+func autoExtDefaultInit(tls *libc.TLS, db uintptr, err uintptr, api uintptr) int32 {
+	rc := Xsqlite3_multiwriter_default_init(tls, db, err, api)
+	if rc == sqlite3.SQLITE_OK_LOAD_PERMANENTLY {
+		return sqlite3.SQLITE_OK
+	}
+	return rc
+}
+
 func register(makeDefault bool) error {
 	tls := libc.NewTLS()
 	defer tls.Close()
 
-	entry := __ccgo_fp(Xsqlite3_multiwriter_init)
+	// sqlite3_multiwriter_init returns SQLITE_OK_LOAD_PERMANENTLY (256) for
+	// load_extension(), but sqlite3AutoLoadExtensions stops iterating further
+	// auto-extensions (including mw_connection_init, which installs the trace
+	// hook required by mw_spec and mw_rebase) whenever an entry returns non-zero.
+	entry := __ccgo_fp(autoExtInit)
 	if makeDefault {
-		entry = __ccgo_fp(Xsqlite3_multiwriter_default_init)
+		entry = __ccgo_fp(autoExtDefaultInit)
 	}
 	if rc := sqlite3.Xsqlite3_auto_extension(tls, entry); rc != sqlite3.SQLITE_OK {
 		return fmt.Errorf("multiwriter: sqlite3_auto_extension failed: rc=%d", rc)
