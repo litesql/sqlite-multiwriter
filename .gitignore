@@ -10,3 +10,4 @@ packages/android/src/main/jniLibs/
 test/tmp*/
 *.db
 *.db-*
+**/.mw-bench-*/

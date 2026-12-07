@@ -298,3 +298,60 @@ func TestCompactionAndMultiProcess(t *testing.T) {
 		t.Fatalf("integrity_check = %q, err = %v", integrity, err)
 	}
 }
+
+func TestSharedPageRebaseZeroRetries(t *testing.T) {
+	dir := t.TempDir()
+	dbPath := filepath.Join(dir, "rebase.db")
+	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1&_txlock=immediate&_busy_timeout=0", dbPath)
+
+	db, err := sql.Open("sqlite", dsn)
+	if err != nil {
+		t.Fatalf("sql.Open: %v", err)
+	}
+	defer db.Close()
+
+	const workers = 8
+	const txPerWorker = 25
+	db.SetMaxOpenConns(workers + 2)
+	db.SetMaxIdleConns(workers + 2)
+
+	if _, err := db.Exec(`CREATE TABLE ct(id INTEGER PRIMARY KEY, a INT NOT NULL)`); err != nil {
+		t.Fatalf("CREATE TABLE: %v", err)
+	}
+	for i := 0; i < workers; i++ {
+		if _, err := db.Exec(`INSERT INTO ct(id, a) VALUES (?, 0)`, i); err != nil {
+			t.Fatalf("seed %d: %v", i, err)
+		}
+	}
+
+	ctx := context.Background()
+	var wg sync.WaitGroup
+	var totalRetries atomic.Int64
+	errCh := make(chan error, workers)
+	for w := 0; w < workers; w++ {
+		w := w
+		wg.Add(1)
+		go func() {
+			defer wg.Done()
+			for s := 0; s < txPerWorker; s++ {
+				retries, err := runTxWithRetry(ctx, db, func(tx *sql.Tx) error {
+					_, err := tx.Exec(`UPDATE ct SET a = a + 1 WHERE id = ?`, w)
+					return err
+				})
+				totalRetries.Add(int64(retries))
+				if err != nil {
+					errCh <- err
+					return
+				}
+			}
+		}()
+	}
+	wg.Wait()
+	close(errCh)
+	for err := range errCh {
+		t.Fatal(err)
+	}
+	if got := totalRetries.Load(); got != 0 {
+		t.Fatalf("expected 0 application retries with mw_rebase=1 on disjoint shared-page rows, got %d", got)
+	}
+}
