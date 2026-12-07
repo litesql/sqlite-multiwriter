@@ -48,7 +48,7 @@ TEST_BIN := $(patsubst test/%.c,$(DIST)/%$(EXE),$(TEST_SRC))
 IO_TESTS := $(DIST)/mw_ioerr$(EXE) $(DIST)/mw_diskfull$(EXE)                       # (minutes: make test-io)
 FAST_BIN := $(filter-out $(IO_TESTS),$(TEST_BIN))
 
-.PHONY: all test bench clean test-mp test-io
+.PHONY: all test bench clean test-mp test-io ccgo
 all: $(TEST_BIN)
 
 $(BUILD)/sqlite3.o: $(SQLITE_DIR)/sqlite3.c
@@ -136,6 +136,12 @@ test-ci: $(CI_BIN) test-sanitize-runner
 .PHONY: test-io
 test-io: $(IO_TESTS)
 	@set -e; for t in $(IO_TESTS); do echo "== $$t"; ./$$t; done
+
+ccgo:
+	cd ccgo && ccgo -ignore-link-errors --goptr=all --prefix-external X -I ../src -I ../third_party/sqlite \
+		-D_GNU_SOURCE -DMW_CCGO -DMW_LOADABLE -DSQLITE_DISABLE_INTRINSIC -DSQLITE_DISABLE_PAGECACHE_OVERFLOW_STATS \
+		--package-name multiwriter -o multiwriter.go ../src/*.c
+	cd ccgo && go test ./...
 
 bench: $(DIST)/mw_bench$(EXE)
 $(BUILD)/b_mw_bench.o: bench/mw_bench.c $(HEADERS)

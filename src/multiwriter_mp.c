@@ -187,7 +187,9 @@ void mw_mp_close (mw_db *db, bool *sole) {
 
 // MARK: - publication lock -
 
-#if defined(__aarch64__)
+#if defined(MW_CCGO)
+#define MP_RELAX() ((void)0)
+#elif defined(__aarch64__)
 #define MP_RELAX() __asm__ __volatile__("yield")
 #elif defined(__x86_64__)
 #define MP_RELAX() __asm__ __volatile__("pause")

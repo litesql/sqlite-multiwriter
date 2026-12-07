@@ -28,6 +28,10 @@ static const char *mw_names[MW_EV_COUNT] = {
 const char *mw_event_name (mw_event_t ev) { return (ev < MW_EV_COUNT) ? mw_names[ev] : "?"; }
 // Event counters are batched per thread (a shared atomic per VFS call bounced its cache line between all lanes): a thread folds its counts into the
 // global ones every 1024 events and when it exits; a reader sees the global counts plus its own pending ones.
+#ifdef MW_CCGO
+uint64_t mw_vfs_event_count (mw_event_t ev) { return (ev < MW_EV_COUNT) ? atomic_load_explicit(&mw_counts[ev], memory_order_relaxed) : 0; }
+void mw_vfs_events_reset (void) { for (int i = 0; i < MW_EV_COUNT; ++i) atomic_store_explicit(&mw_counts[i], 0, memory_order_relaxed); }
+#else
 static __thread uint64_t tl_cnt[MW_EV_COUNT];
 static __thread unsigned tl_n;
 static __thread int tl_registered;
@@ -41,6 +45,7 @@ static void tl_exit (void *unused) { (void)unused; tl_flush(); }
 static void tl_init (void) { pthread_key_create(&tl_key, tl_exit); }
 uint64_t mw_vfs_event_count (mw_event_t ev) { return (ev < MW_EV_COUNT) ? atomic_load(&mw_counts[ev]) + tl_cnt[ev] : 0; }
 void mw_vfs_events_reset (void) { for (int i = 0; i < MW_EV_COUNT; ++i) { atomic_store(&mw_counts[i], 0); tl_cnt[i] = 0; } tl_n = 0; }
+#endif
 // Statement hook (sqlite3_trace_v2): recognises DDL/VACUUM, raises the schema barrier before it runs and gives it back, if it is still idle, when the statement ends.
 // The next word of a statement (an identifier, quoted or not) in lower case, and what follows it. Comments and spaces before it are skipped; "" for the end or for a character that is not part of one.
 static const char *ddl_word (const char *p, char *out, size_t cap) {
@@ -122,9 +127,13 @@ void mw_vfs_set_enabled_default (int enabled) { mw_default_enabled = enabled; }
 void mw_vfs_set_trace (mw_trace_fn fn, void *arg) { mw_sink_arg = arg; mw_sink = fn; }
 
 void mw_ev (mw_event_t e, mw_file *f, int64_t a, int64_t b, int flags) {
+#ifdef MW_CCGO
+    atomic_fetch_add_explicit(&mw_counts[e], 1, memory_order_relaxed);
+#else
     if (!tl_registered) { pthread_once(&tl_once, tl_init); pthread_setspecific(tl_key, &tl_registered); tl_registered = 1; }
     tl_cnt[e]++;
     if (++tl_n >= 1024) tl_flush();
+#endif
     mw_trace_fn fn = mw_sink;
     if (fn) fn(mw_sink_arg, e, f ? f->name : NULL, a, b, flags);
 }

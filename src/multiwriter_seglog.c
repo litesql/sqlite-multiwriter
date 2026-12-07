@@ -20,7 +20,9 @@
 #define REC_MAGIC 0x3243574du                         // v2: the record carries a metadata extension after the pages
 #define SEG_PREFILL_CHUNK (1u << 20)
 
-#if defined(__aarch64__)
+#if defined(MW_CCGO)
+#define mw_cpu_relax() ((void)0)
+#elif defined(__aarch64__)
 #define mw_cpu_relax() __asm__ __volatile__("yield")
 #elif defined(__x86_64__)
 #define mw_cpu_relax() __asm__ __volatile__("pause")

@@ -23,7 +23,7 @@
 //
 
 #include <errno.h>
-#if defined(__has_include)
+#if !defined(MW_CCGO) && defined(__has_include)
 #if __has_include(<execinfo.h>) && !(defined(__ANDROID__) && __ANDROID_API__ < 33)
 #include <execinfo.h>         // (debugging aid of the fault injection; musl and old Android have none)
 #define MW_HAVE_BACKTRACE 1
@@ -942,7 +942,9 @@ void mw_db_wake_all_visibility (mw_db *db) {
     }
 }
 
-#if defined(__aarch64__)
+#if defined(MW_CCGO)
+#define CPU_RELAX() ((void)0)
+#elif defined(__aarch64__)
 #define CPU_RELAX() __asm__ __volatile__("yield")
 #elif defined(__x86_64__)
 #define CPU_RELAX() __asm__ __volatile__("pause")

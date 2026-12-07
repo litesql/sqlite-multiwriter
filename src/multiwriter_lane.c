@@ -29,7 +29,17 @@
 
 #define MW_HOT_CREDIT 16     // serialised transactions after a conflict, decaying by one per successful commit
 
+#ifdef MW_CCGO
+static pthread_key_t tls_lane_key;
+static pthread_once_t tls_lane_once = PTHREAD_ONCE_INIT;
+static void tls_lane_key_init (void) { pthread_key_create(&tls_lane_key, NULL); }
+static inline mw_lane *mw_tls_lane_get (void) { pthread_once(&tls_lane_once, tls_lane_key_init); return (mw_lane *)pthread_getspecific(tls_lane_key); }
+static inline void mw_tls_lane_set (mw_lane *l) { pthread_once(&tls_lane_once, tls_lane_key_init); pthread_setspecific(tls_lane_key, l); }
+#else
 static _Thread_local mw_lane *tls_lane;      // lane whose main file this thread touched last (pairs a new WAL with its lane)
+static inline mw_lane *mw_tls_lane_get (void) { return tls_lane; }
+static inline void mw_tls_lane_set (mw_lane *l) { tls_lane = l; }
+#endif
 static sqlite3_io_methods lane_main_io;
 static sqlite3_io_methods lane_wal_io;
 static const sqlite3_io_methods *pass_io;
@@ -535,7 +545,7 @@ static int wal_sector_size (sqlite3_file *pf) { return 512; }
 static int wal_device_char (sqlite3_file *pf) { return 0; }
 
 int mw_lane_open_wal (mw_file *f, const char *name) {
-    mw_lane *lane = tls_lane;
+    mw_lane *lane = mw_tls_lane_get();
     if (!lane || !lane->private_mode || lane->wal_bound) return SQLITE_CANTOPEN;
     size_t pn = strlen(lane->db->path);
     if (strncmp(name, lane->db->path, pn) != 0 || strcmp(name + pn, "-wal") != 0) return SQLITE_CANTOPEN;   // not the lane we think
@@ -628,7 +638,7 @@ static uint64_t lane_snapshot (mw_lane *lane) {
 // Reads are served page by page: newest committed version <= the snapshot, else the real file.
 static int lm_read (sqlite3_file *pf, void *buf, int n, sqlite3_int64 off) {
     mw_lane *lane = FILE_LANE(pf);
-    tls_lane = lane;
+    mw_tls_lane_set(lane);
     mw_ev(MW_EV_READ, (mw_file *)pf, off, n, 2);
     mw_store *st = lane->db->store;
     uint64_t snap = lane_snapshot(lane);
@@ -664,7 +674,7 @@ static int lm_truncate (sqlite3_file *pf, sqlite3_int64 size) { return SQLITE_OK
 static int lm_sync (sqlite3_file *pf, int flags) { return SQLITE_OK; }
 static int lm_filesize (sqlite3_file *pf, sqlite3_int64 *size) {
     mw_lane *lane = FILE_LANE(pf);
-    tls_lane = lane;
+    mw_tls_lane_set(lane);
     uint32_t pages;
     {
         uint64_t snap = lane_snapshot(lane);
@@ -679,7 +689,7 @@ static int lm_filesize (sqlite3_file *pf, sqlite3_int64 *size) {
 // checkpoint attempt (PENDING) fail *other* connections' opens with SQLITE_BUSY. The real SHARED lock
 // is kept: it stops an unaware stock connection from checkpointing/rewriting the file under us.
 static int lm_lock (sqlite3_file *pf, int l) {
-    tls_lane = FILE_LANE(pf);
+    mw_tls_lane_set(FILE_LANE(pf));
     if (l <= SQLITE_LOCK_SHARED) return pass_io->xLock(pf, l);
     return SQLITE_OK;
 }
@@ -702,7 +712,7 @@ static int pragma_is (const char *name, const char *want) { return name && sqlit
 
 static int lm_file_control (sqlite3_file *pf, int op, void *arg) {
     mw_lane *lane = FILE_LANE(pf);
-    tls_lane = lane;
+    mw_tls_lane_set(lane);
     // SQLite supplies the owning connection when each b-tree opens, including
     // ATTACH. Capture it here so PRAGMA checks do not depend on trace hooks.
     if (op == SQLITE_FCNTL_PDB) { lane->rd_db = *(sqlite3 **)arg; return SQLITE_OK; }
@@ -764,7 +774,7 @@ static int lm_file_control (sqlite3_file *pf, int op, void *arg) {
 
 static int lm_shm_map (sqlite3_file *pf, int page, int size, int extend, void volatile **pp) {
     mw_lane *lane = FILE_LANE(pf);
-    tls_lane = lane;
+    mw_tls_lane_set(lane);
     mw_ev(MW_EV_SHMMAP, (mw_file *)pf, page, size, extend);
     if (size != MW_SHM_REGION_BYTES || page >= MW_SHM_MAX_REGIONS) return SQLITE_IOERR_SHMSIZE;
     if (page >= lane->nshm) {
@@ -869,7 +879,7 @@ int mw_lane_open_main (mw_file *f, mw_lane *lane) {
     if (db->mp) { lane->mp_slot = mw_mp_slot_alloc(db); if (lane->mp_slot < 0) return SQLITE_FULL; }
     f->base.pMethods = &lane_main_io;
     lane->file = f;
-    tls_lane = lane;
+    mw_tls_lane_set(lane);
     return SQLITE_OK;
 }
 

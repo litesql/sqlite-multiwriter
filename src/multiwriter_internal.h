@@ -455,10 +455,12 @@ static inline void mw_spinlock (pthread_mutex_t *m) {
         uint64_t t0 = 0;
         for (unsigned i = 1; ; i++) {
             if (pthread_mutex_trylock(m) == 0) return;
+#if !defined(MW_CCGO)
 #if defined(__aarch64__)
             __asm__ __volatile__("yield");
 #elif defined(__x86_64__)
             __asm__ __volatile__("pause");
+#endif
 #endif
             if ((i & 15) == 0) { uint64_t t = mw_stage_now(); if (!t0) t0 = t; else if (t - t0 > mw_spin_ns) break; }
         }

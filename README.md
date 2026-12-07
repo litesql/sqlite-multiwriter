@@ -263,6 +263,10 @@ Build one yourself: `make extension [PLATFORM=macos|ios|ios-sim|mac-catalyst|and
 
 SQLite 3.53.4 is vendored in `third_party/sqlite`; nothing else is needed. Design, guarantees and limits: `docs/design.md`. This project does not synchronise databases; for that see [sqlite-sync](https://github.com/sqliteai/sqlite-sync).
 
+### Go (`modernc.org/sqlite`, CGo-free)
+
+`make ccgo` transpiles `src/` as a loadable extension (`MW_LOADABLE`) to Linux/amd64 Go source in `ccgo/multiwriter.go`, registers the `multiwriter` VFS and auto-extension in `modernc.org/sqlite/lib`, and runs the Go test suite. Import `_ "github.com/litesql/sqlite-multiwriter/ccgo"` alongside `_ "modernc.org/sqlite"`, open with a `file:` URI (`file:app.db?vfs=multiwriter&mw_rebase=1`), allow multiple open connections on `*sql.DB`, and retry transactions on `SQLITE_BUSY_SNAPSHOT`. Requires `ccgo` v4 and Go 1.26 or later.
+
 ## Limits
 
 What to know before relying on it (details and measurements in `docs/design.md`).
