@@ -14,6 +14,11 @@
 #ifdef MW_LOADABLE                    // built as a loadable extension: every sqlite3_* call goes through the host's table of routines (sqlite3ext.h)
 #include "sqlite3ext.h"
 SQLITE_EXTENSION_INIT3
+#if defined(MW_CCGO) && defined(_WIN32)
+static inline int mw_sqlite3_close (sqlite3 *db) { return (sqlite3_api->close)(db); }
+#undef sqlite3_close
+#define sqlite3_close mw_sqlite3_close
+#endif
 #else
 #include "sqlite3.h"
 #endif

@@ -181,6 +181,27 @@ int mw_same_file (int fd, const char *path);
 int mw_win_reserve (int fd, uint64_t to);
 int mw_win_pid_alive (int pid);
 
+#ifdef MW_CCGO
+int mw_win_close (int fd);
+int mw_win_fstat (int fd, struct stat *sb);
+int mw_win_stat (const char *path, struct stat *sb);
+DIR *mw_win_opendir (const char *path);
+struct dirent *mw_win_readdir (DIR *d);
+int mw_win_closedir (DIR *d);
+#undef close
+#undef fstat
+#undef stat
+#undef opendir
+#undef readdir
+#undef closedir
+#define close(fd) mw_win_close(fd)
+#define fstat(fd, sb) mw_win_fstat(fd, sb)
+#define stat(path, sb) mw_win_stat(path, sb)
+#define opendir(path) mw_win_opendir(path)
+#define readdir(d) mw_win_readdir(d)
+#define closedir(d) mw_win_closedir(d)
+#endif
+
 #ifdef __cplusplus
 }
 #endif

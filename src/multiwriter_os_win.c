@@ -29,6 +29,12 @@
 #undef sysconf
 #undef nanosleep
 #undef usleep
+#undef close
+#undef fstat
+#undef stat
+#undef opendir
+#undef readdir
+#undef closedir
 
 // ---- errors ----
 static int win_errno (DWORD e) {
@@ -204,6 +210,13 @@ long mw_win_sysconf (int name) {
 }
 
 // ---- sleeping ----
+#ifdef MW_CCGO
+int mw_ccgo_nanosleep (long long ns);
+int mw_win_nanosleep (const struct timespec *req, struct timespec *rem) {
+    if (rem) { rem->tv_sec = 0; rem->tv_nsec = 0; }
+    return mw_ccgo_nanosleep((long long)req->tv_sec * 1000000000LL + req->tv_nsec);
+}
+#else
 #ifndef CREATE_WAITABLE_TIMER_HIGH_RESOLUTION
 #define CREATE_WAITABLE_TIMER_HIGH_RESOLUTION 0x00000002
 #endif
@@ -226,6 +239,7 @@ int mw_win_nanosleep (const struct timespec *req, struct timespec *rem) {
     WaitForSingleObject(t, INFINITE);
     return 0;
 }
+#endif
 int mw_win_usleep (unsigned long us) { struct timespec ts = { (time_t)(us / 1000000UL), (long)(us % 1000000UL) * 1000L }; return mw_win_nanosleep(&ts, NULL); }
 
 // ---- mappings ----

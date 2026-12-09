@@ -1,4 +1,4 @@
-//go:build linux && amd64
+//go:build (linux || windows) && amd64
 
 package multiwriter_test
 
@@ -15,7 +15,6 @@ import (
 	"strings"
 	"sync"
 	"sync/atomic"
-	"syscall"
 	"testing"
 	"time"
 
@@ -34,19 +33,19 @@ var benchVariants = []benchVariant{
 	{
 		name: "default",
 		dsn: func(dbPath, syncMode string) string {
-			return fmt.Sprintf("file:%s?_txlock=immediate&_busy_timeout=0&_synchronous=%s", dbPath, syncMode)
+			return fmt.Sprintf("file:%s?_txlock=immediate&_busy_timeout=0&_synchronous=%s", filepath.ToSlash(dbPath), syncMode)
 		},
 	},
 	{
 		name: "multiwriter",
 		dsn: func(dbPath, syncMode string) string {
-			return fmt.Sprintf("file:%s?vfs=multiwriter&_txlock=immediate&_busy_timeout=0&_synchronous=%s", dbPath, syncMode)
+			return fmt.Sprintf("file:%s?vfs=multiwriter&_txlock=immediate&_busy_timeout=0&_synchronous=%s", filepath.ToSlash(dbPath), syncMode)
 		},
 	},
 	{
 		name: "multiwriter-rebase",
 		dsn: func(dbPath, syncMode string) string {
-			return fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1&_txlock=immediate&_busy_timeout=0&_synchronous=%s", dbPath, syncMode)
+			return fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1&_txlock=immediate&_busy_timeout=0&_synchronous=%s", filepath.ToSlash(dbPath), syncMode)
 		},
 	},
 }
@@ -75,8 +74,6 @@ func benchSyncMode() string {
 	return "FULL"
 }
 
-const tmpfsMagic = 0x01021994
-
 func benchTempDir(b *testing.B) string {
 	b.Helper()
 	base := strings.TrimSpace(os.Getenv("MW_BENCH_DIR"))
@@ -84,8 +81,7 @@ func benchTempDir(b *testing.B) string {
 		// On many Linux distributions /tmp is tmpfs (RAM), where fsync is a no-op
 		// and PRAGMA synchronous=FULL does not measure real disk durability or
 		// group commit. Fall back to the working directory when os.TempDir() is tmpfs.
-		var st syscall.Statfs_t
-		if err := syscall.Statfs(os.TempDir(), &st); err == nil && st.Type == tmpfsMagic {
+		if isTmpfs(os.TempDir()) {
 			base = "."
 		}
 	}

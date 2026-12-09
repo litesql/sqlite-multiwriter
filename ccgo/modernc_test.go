@@ -1,4 +1,4 @@
-//go:build linux && amd64
+//go:build (linux || windows) && amd64
 
 package multiwriter_test
 
@@ -70,7 +70,7 @@ func runTxWithRetry(ctx context.Context, db *sql.DB, fn func(*sql.Tx) error) (in
 func TestConcurrentWritersModerncSQLite(t *testing.T) {
 	dir := t.TempDir()
 	dbPath := filepath.Join(dir, "concurrent.db")
-	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1", dbPath)
+	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1", filepath.ToSlash(dbPath))
 
 	db, err := sql.Open("sqlite", dsn)
 	if err != nil {
@@ -224,7 +224,7 @@ func TestCompactionAndMultiProcess(t *testing.T) {
 	if dbPath := os.Getenv("MW_CHILD_DB"); dbPath != "" {
 		var procID int
 		fmt.Sscanf(os.Getenv("MW_CHILD_ID"), "%d", &procID)
-		dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_mp=1&mw_rebase=1", dbPath)
+		dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_mp=1&mw_rebase=1", filepath.ToSlash(dbPath))
 		db, err := sql.Open("sqlite", dsn)
 		if err != nil {
 			t.Fatalf("child open: %v", err)
@@ -245,7 +245,7 @@ func TestCompactionAndMultiProcess(t *testing.T) {
 
 	dir := t.TempDir()
 	dbPath := filepath.Join(dir, "mp.db")
-	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_mp=1&mw_rebase=1&mw_compact_ms=20&mw_log_max_mb=1", dbPath)
+	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_mp=1&mw_rebase=1&mw_compact_ms=20&mw_log_max_mb=1", filepath.ToSlash(dbPath))
 	db, err := sql.Open("sqlite", dsn)
 	if err != nil {
 		t.Fatalf("open: %v", err)
@@ -302,7 +302,7 @@ func TestCompactionAndMultiProcess(t *testing.T) {
 func TestSharedPageRebaseZeroRetries(t *testing.T) {
 	dir := t.TempDir()
 	dbPath := filepath.Join(dir, "rebase.db")
-	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1&_txlock=immediate&_busy_timeout=0", dbPath)
+	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1&_txlock=immediate&_busy_timeout=0", filepath.ToSlash(dbPath))
 
 	db, err := sql.Open("sqlite", dsn)
 	if err != nil {
