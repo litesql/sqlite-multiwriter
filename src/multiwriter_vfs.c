@@ -97,14 +97,14 @@ static bool mw_writes_stmt (sqlite3_stmt *st) {
     return strcmp(w, "immediate") == 0 || strcmp(w, "exclusive") == 0;
 }
 static int mw_trace_cb (unsigned type, void *ctx, void *p, void *x) {
-    (void)x;
+    (void)(uintptr_t)x;
     if (type != SQLITE_TRACE_STMT && type != SQLITE_TRACE_PROFILE) return 0;
     sqlite3_stmt *st = (sqlite3_stmt *)p;
     if (mw_writes_stmt(st)) {                                   // (a write: the snapshot that it takes, if it takes one, may include commits that are not durable yet; see mw_spec_on)
         int on = type == SQLITE_TRACE_STMT;
         sqlite3_file_control(sqlite3_db_handle(st), "main", MW_FCNTL_WRITE_INTENT, &on);
     }
-    if (ctx) {                                                  // a mw_rebase=1 connection: what the transaction reads (mw_lane_reads_unchanged)
+    if ((uintptr_t)ctx != 0) {                                                  // a mw_rebase=1 connection: what the transaction reads (mw_lane_reads_unchanged)
         mw_stmt_note n = { type == SQLITE_TRACE_PROFILE, sqlite3_get_autocommit(sqlite3_db_handle(st)), st };
         sqlite3_file_control(sqlite3_db_handle(st), "main", MW_FCNTL_STMT, &n);
     }
@@ -119,7 +119,7 @@ static int mw_trace_cb (unsigned type, void *ctx, void *p, void *x) {
 static int mw_connection_init (sqlite3 *db, char **err, const sqlite3_api_routines *api) {
     (void)err; (void)api;
     const char *fn = sqlite3_db_filename(db, "main");
-    sqlite3_trace_v2(db, SQLITE_TRACE_STMT | SQLITE_TRACE_PROFILE, mw_trace_cb, (fn && *fn && sqlite3_uri_boolean(fn, "mw_rebase", 0)) ? (void *)1 : NULL);
+    sqlite3_trace_v2(db, SQLITE_TRACE_STMT | SQLITE_TRACE_PROFILE, mw_trace_cb, (fn && *fn && sqlite3_uri_boolean(fn, "mw_rebase", 0)) ? (void *)db : NULL);
     return SQLITE_OK;
 }
 

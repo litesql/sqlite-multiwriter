@@ -1,4 +1,4 @@
-// Code generated for windows/amd64 by 'ccgo --goos windows --goarch amd64 --cpp /usr/bin/x86_64-w64-mingw32-gcc -map gcc=/usr/bin/x86_64-w64-mingw32-gcc -ignore-link-errors --goptr=all --prefix-external X -I ../src -I ../third_party/sqlite -DMW_CCGO -DMW_LOADABLE -D_FILE_OFFSET_BITS=64 -D__USE_MINGW_ANSI_STDIO=1 -DSQLITE_DISABLE_INTRINSIC -DSQLITE_DISABLE_PAGECACHE_OVERFLOW_STATS --package-name multiwriter -o multiwriter_windows_amd64.go ../src/multiwriter_boot.c ../src/multiwriter_btree.c ../src/multiwriter_catalog.c ../src/multiwriter_compact.c ../src/multiwriter_db.c ../src/multiwriter_lane.c ../src/multiwriter_log.c ../src/multiwriter_mp.c ../src/multiwriter_os_win.c ../src/multiwriter_pages.c ../src/multiwriter_rebase.c ../src/multiwriter_reloc.c ../src/multiwriter_rowdiff.c ../src/multiwriter_seglog.c ../src/multiwriter_shared.c ../src/multiwriter_shidx.c ../src/multiwriter_tx.c ../src/multiwriter_vfs.c', DO NOT EDIT.
+// Code generated for windows/amd64 by 'ccgo --goos windows --goarch amd64 --cpp /usr/bin/x86_64-w64-mingw32-gcc -map gcc=/usr/bin/x86_64-w64-mingw32-gcc -ignore-link-errors --prefix-external X -I ../src -I ../third_party/sqlite -DMW_CCGO -DMW_LOADABLE -D_FILE_OFFSET_BITS=64 -D__USE_MINGW_ANSI_STDIO=1 -DSQLITE_DISABLE_INTRINSIC -DSQLITE_DISABLE_PAGECACHE_OVERFLOW_STATS --package-name multiwriter -o multiwriter_windows_amd64.go ../src/multiwriter_boot.c ../src/multiwriter_btree.c ../src/multiwriter_catalog.c ../src/multiwriter_compact.c ../src/multiwriter_db.c ../src/multiwriter_lane.c ../src/multiwriter_log.c ../src/multiwriter_mp.c ../src/multiwriter_os_win.c ../src/multiwriter_pages.c ../src/multiwriter_rebase.c ../src/multiwriter_reloc.c ../src/multiwriter_rowdiff.c ../src/multiwriter_seglog.c ../src/multiwriter_shared.c ../src/multiwriter_shidx.c ../src/multiwriter_tx.c ../src/multiwriter_vfs.c', DO NOT EDIT.
 
 //go:build windows && amd64
 
@@ -16,11 +16,29 @@ var _ = math.Pi
 var _ reflect.Type
 var _ unsafe.Pointer
 
+const ATOMIC_BOOL_LOCK_FREE = "__GCC_ATOMIC_BOOL_LOCK_FREE"
+const ATOMIC_CHAR16_T_LOCK_FREE = "__GCC_ATOMIC_CHAR16_T_LOCK_FREE"
+const ATOMIC_CHAR32_T_LOCK_FREE = "__GCC_ATOMIC_CHAR32_T_LOCK_FREE"
+const ATOMIC_CHAR8_T_LOCK_FREE = "__GCC_ATOMIC_CHAR8_T_LOCK_FREE"
+const ATOMIC_CHAR_LOCK_FREE = "__GCC_ATOMIC_CHAR_LOCK_FREE"
+const ATOMIC_INT_LOCK_FREE = "__GCC_ATOMIC_INT_LOCK_FREE"
+const ATOMIC_LLONG_LOCK_FREE = "__GCC_ATOMIC_LLONG_LOCK_FREE"
+const ATOMIC_LONG_LOCK_FREE = "__GCC_ATOMIC_LONG_LOCK_FREE"
+const ATOMIC_POINTER_LOCK_FREE = "__GCC_ATOMIC_POINTER_LOCK_FREE"
+const ATOMIC_SHORT_LOCK_FREE = "__GCC_ATOMIC_SHORT_LOCK_FREE"
+const ATOMIC_WCHAR_T_LOCK_FREE = "__GCC_ATOMIC_WCHAR_T_LOCK_FREE"
 const CARRAY_BLOB = 4
 const CARRAY_DOUBLE = 2
 const CARRAY_INT32 = 0
 const CARRAY_INT64 = 1
 const CARRAY_TEXT = 3
+const CLK_TCK = "CLOCKS_PER_SEC"
+const CLOCKS_PER_SEC = 1000
+const CLOCK_MONOTONIC = 1
+const CLOCK_PROCESS_CPUTIME_ID = 2
+const CLOCK_REALTIME = 0
+const CLOCK_REALTIME_COARSE = 4
+const CLOCK_THREAD_CPUTIME_ID = 3
 const E2BIG = 7
 const EACCES = 13
 const EADDRINUSE = 100
@@ -152,13 +170,70 @@ const MW_VERSION_MINOR = 7
 const MW_VERSION_PATCH = 0
 const MW_VFS_NAME = "multiwriter"
 const NOT_WITHIN = 0
+const NSIG = 23
+const OLD_P_OVERLAY = "_OLD_P_OVERLAY"
 const PARTLY_WITHIN = 1
 const PATH_MAX = 260
+const PTHREAD_BARRIER_SERIAL_THREAD = 1
+const PTHREAD_CANCEL_ASYNCHRONOUS = 0x02
+const PTHREAD_CANCEL_DEFERRED = 0
+const PTHREAD_CANCEL_DISABLE = 0
+const PTHREAD_CANCEL_ENABLE = 0x01
+const PTHREAD_CREATE_DETACHED = 0x04
+const PTHREAD_CREATE_JOINABLE = 0
+const PTHREAD_DEFAULT_ATTR = "PTHREAD_CANCEL_ENABLE"
+const PTHREAD_DEFAULT_MUTEX_INITIALIZER = "PTHREAD_NORMAL_MUTEX_INITIALIZER"
+const PTHREAD_DESTRUCTOR_ITERATIONS = 256
+const PTHREAD_EXPLICIT_SCHED = 0
+const PTHREAD_INHERIT_SCHED = 0x08
+const PTHREAD_MUTEX_ADAPTIVE_NP = "PTHREAD_MUTEX_FAST_NP"
+const PTHREAD_MUTEX_DEFAULT = "PTHREAD_MUTEX_NORMAL"
+const PTHREAD_MUTEX_ERRORCHECK = 1
+const PTHREAD_MUTEX_ERRORCHECK_NP = "PTHREAD_MUTEX_ERRORCHECK"
+const PTHREAD_MUTEX_FAST_NP = "PTHREAD_MUTEX_NORMAL"
+const PTHREAD_MUTEX_NORMAL = 0
+const PTHREAD_MUTEX_PRIVATE = 0
+const PTHREAD_MUTEX_RECURSIVE = 2
+const PTHREAD_MUTEX_RECURSIVE_NP = "PTHREAD_MUTEX_RECURSIVE"
+const PTHREAD_MUTEX_SHARED = 1
+const PTHREAD_MUTEX_TIMED_NP = "PTHREAD_MUTEX_FAST_NP"
+const PTHREAD_ONCE_INIT = 0
+const PTHREAD_PRIO_INHERIT = 8
+const PTHREAD_PRIO_MULT = 32
+const PTHREAD_PRIO_NONE = 0
+const PTHREAD_PRIO_PROTECT = 16
+const PTHREAD_PROCESS_PRIVATE = 0
+const PTHREAD_PROCESS_SHARED = 1
+const PTHREAD_SCOPE_PROCESS = 0
+const PTHREAD_SCOPE_SYSTEM = 0x10
 const PTRDIFF_MAX = "INT64_MAX"
 const PTRDIFF_MIN = "INT64_MIN"
+const P_DETACH = "_P_DETACH"
+const P_NOWAIT = "_P_NOWAIT"
+const P_NOWAITO = "_P_NOWAITO"
+const P_OVERLAY = "_P_OVERLAY"
+const P_WAIT = "_P_WAIT"
 const RAND_MAX = 0x7fff
+const RWLS_PER_THREAD = 8
+const SCHED_FIFO = 1
+const SCHED_MAX = "SCHED_RR"
+const SCHED_MIN = "SCHED_OTHER"
+const SCHED_OTHER = 0
+const SCHED_RR = 2
+const SIGABRT = 22
+const SIGABRT2 = 22
+const SIGABRT_COMPAT = 6
+const SIGBREAK = 21
+const SIGFPE = 8
+const SIGILL = 4
+const SIGINT = 2
+const SIGSEGV = 11
+const SIGTERM = 15
 const SIG_ATOMIC_MAX = "INT32_MAX"
 const SIG_ATOMIC_MIN = "INT32_MIN"
+const SIG_BLOCK = 0
+const SIG_SETMASK = 2
+const SIG_UNBLOCK = 1
 const SIZE_MAX = "UINT64_MAX"
 const SQLITE3_TEXT = 3
 const SQLITE_ABORT = 4
@@ -579,6 +654,7 @@ const SQLITE_WIN32_DATA_DIRECTORY_TYPE = 1
 const SQLITE_WIN32_TEMP_DIRECTORY_TYPE = 2
 const SSIZE_MAX = "_I64_MAX"
 const STRUNCATE = 80
+const TIMER_ABSTIME = 1
 const UINT16_MAX = 65535
 const UINT32_MAX = 0xffffffff
 const UINT64_MAX = "0xffffffffffffffffU"
@@ -595,11 +671,15 @@ const UINT_LEAST64_MAX = "UINT64_MAX"
 const UINT_LEAST8_MAX = "UINT8_MAX"
 const UNALIGNED = "__unaligned"
 const USE___UUIDOF = 0
+const WAIT_CHILD = "_WAIT_CHILD"
+const WAIT_GRANDCHILD = "_WAIT_GRANDCHILD"
 const WCHAR_MAX = 0xffff
 const WCHAR_MIN = 0
 const WIN32 = 1
 const WIN64 = 1
 const WINNT = 1
+const WINPTHREADS_INLINE = "__inline__"
+const WINPTHREADS_TIME_BITS = 64
 const WINT_MAX = 0xffff
 const WINT_MIN = 0
 const _ALLOCA_S_HEAP_MARKER = 56797
@@ -616,6 +696,7 @@ const _CRTIMP_NOIA64 = "_CRTIMP"
 const _CRTIMP_PURE = "_CRTIMP"
 const _FILE_OFFSET_BITS = 64
 const _FREEENTRY = 0
+const _GTHREAD_USE_MUTEX_INIT_FUNC = 1
 const _HEAP_MAXREQ = 0xFFFFFFFFFFFFFFE0
 const _I16_MAX = 32767
 const _I32_MAX = 2147483647
@@ -634,9 +715,19 @@ const _MRTIMP2 = "_CRTIMP"
 const _M_AMD64 = 100
 const _M_X64 = 100
 const _NLSCMPERROR = 2147483647
+const _OLD_P_OVERLAY = 2
 const _OUT_TO_DEFAULT = 0
 const _OUT_TO_MSGBOX = 2
 const _OUT_TO_STDERR = 1
+const _POSIX_CPUTIME = 200809
+const _POSIX_MONOTONIC_CLOCK = 200809
+const _POSIX_THREAD_CPUTIME = 200809
+const _POSIX_TIMERS = 200809
+const _P_DETACH = 4
+const _P_NOWAIT = 1
+const _P_NOWAITO = 3
+const _P_OVERLAY = 2
+const _P_WAIT = 0
 const _REPORT_ERRMODE = 3
 const _SECURECRT_FILL_BUFFER_PATTERN = 0xFD
 const _UI16_MAX = "0xffffu"
@@ -644,6 +735,8 @@ const _UI32_MAX = "0xffffffffu"
 const _UI64_MAX = "0xffffffffffffffffull"
 const _UI8_MAX = "0xffu"
 const _USEDENTRY = 1
+const _WAIT_CHILD = 0
+const _WAIT_GRANDCHILD = 1
 const _WConst_return = "_CONST_RETURN"
 const _WIN32 = 1
 const _WIN32_WINNT = 0xa00
@@ -968,6 +1061,7 @@ const __STDC_SECURE_LIB__ = 200411
 const __STDC_UTF_16__ = 1
 const __STDC_UTF_32__ = 1
 const __STDC_VERSION_LIMITS_H__ = 202311
+const __STDC_VERSION_STDATOMIC_H__ = 202311
 const __STDC_VERSION__ = 202311
 const __STDC__ = 1
 const __UINT16_MAX__ = 0xffff
@@ -996,11 +1090,16 @@ const __WIN64 = 1
 const __WIN64__ = 1
 const __WINNT = 1
 const __WINNT__ = 1
+const __WINPTHREADS_VERSION = 0x00050000
+const __WINPTHREADS_VERSION_MAJOR = 0
+const __WINPTHREADS_VERSION_MINOR = 5
+const __WINPTHREADS_VERSION_PATCHLEVEL = 0
 const __WINT_MAX__ = 0xffff
 const __WINT_MIN__ = 0
 const __WINT_WIDTH__ = 16
 const __amd64 = 1
 const __amd64__ = 1
+const __clockid_t_defined = 1
 const __code_model_medium__ = 1
 const __int16 = "short"
 const __int32 = "int"
@@ -1011,7 +1110,10 @@ const __mingw_bos_ovr = "__mingw_ovr"
 const __pic__ = 1
 const __x86_64 = 1
 const __x86_64__ = 1
+const _ftime = "_ftime64"
+const _ftime_s = "_ftime64_s"
 const _inline = "__inline"
+const _timeb = "__timeb64"
 const environ = "_environ"
 const false1 = 0
 const onexit_t = "_onexit_t"
@@ -1932,191 +2034,6 @@ func Xmw_version(tls *libc.TLS) (r uintptr) {
 	return __ccgo_ts
 }
 
-func sql_version__ccgo_gp(tls *libc.TLS, ctx uintptr, argc int32, argv unsafe.Pointer) {
-	_ = argc
-	_ = argv
-	(*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fresult_text})))(tls, ctx, __ccgo_ts, -int32(1), libc.UintptrFromInt32(0))
-}
-
-func sql_version(tls *libc.TLS, ctx uintptr, argc int32, argv uintptr) {
-	sql_version__ccgo_gp(tls, ctx, argc, unsafe.Pointer(argv))
-}
-
-func sql_version_number__ccgo_gp(tls *libc.TLS, ctx uintptr, argc int32, argv unsafe.Pointer) {
-	_ = argc
-	_ = argv
-	(*(*func(*libc.TLS, uintptr, int32))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fresult_int})))(tls, ctx, libc.Int32FromInt32(MW_VERSION_MAJOR)*libc.Int32FromInt32(1000000)+libc.Int32FromInt32(MW_VERSION_MINOR)*libc.Int32FromInt32(1000)+libc.Int32FromInt32(MW_VERSION_PATCH))
-}
-
-func sql_version_number(tls *libc.TLS, ctx uintptr, argc int32, argv uintptr) {
-	sql_version_number__ccgo_gp(tls, ctx, argc, unsafe.Pointer(argv))
-}
-
-func load(tls *libc.TLS, db uintptr, err unsafe.Pointer, api uintptr, make_default int32) (r int32) {
-	bp := tls.Alloc(16)
-	defer tls.Free(16)
-	var rc, v1 int32
-	_, _ = rc, v1
-	Xsqlite3_api = api
-	rc = Xmw_vfs_register(tls, make_default) // (idempotent: a second load, or a second connection, does the same)
-	if rc != SQLITE_OK {
-		if err != nil {
-			*(*uintptr)(err) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+6, libc.VaList(bp+8, rc))
-		}
-		return rc
-	}
-	rc = (*(*func(*libc.TLS, uintptr, uintptr, int32, int32, uintptr, uintptr, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fcreate_function})))(tls, db, __ccgo_ts+48, 0, libc.Int32FromInt32(SQLITE_UTF8)|libc.Int32FromInt32(SQLITE_DETERMINISTIC), libc.UintptrFromInt32(0), __ccgo_fp(sql_version), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
-	if rc == SQLITE_OK {
-		rc = (*(*func(*libc.TLS, uintptr, uintptr, int32, int32, uintptr, uintptr, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fcreate_function})))(tls, db, __ccgo_ts+59, 0, libc.Int32FromInt32(SQLITE_UTF8)|libc.Int32FromInt32(SQLITE_DETERMINISTIC), libc.UintptrFromInt32(0), __ccgo_fp(sql_version_number), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
-	}
-	if rc == SQLITE_OK {
-		v1 = libc.Int32FromInt32(SQLITE_OK) | libc.Int32FromInt32(1)<<libc.Int32FromInt32(8)
-	} else {
-		v1 = rc
-	}
-	return v1 // (the VFS lives in this library: it must never be unloaded)
-}
-
-func sqlite3_multiwriter_init__ccgo_gp(tls *libc.TLS, db uintptr, err unsafe.Pointer, api uintptr) (r int32) {
-	return load(tls, db, err, api, 0)
-}
-
-func Xsqlite3_multiwriter_init(tls *libc.TLS, db uintptr, err uintptr, api uintptr) int32 {
-	return sqlite3_multiwriter_init__ccgo_gp(tls, db, unsafe.Pointer(err), api)
-}
-
-func sqlite3_multiwriter_default_init__ccgo_gp(tls *libc.TLS, db uintptr, err unsafe.Pointer, api uintptr) (r int32) {
-	return load(tls, db, err, api, int32(1))
-}
-
-func Xsqlite3_multiwriter_default_init(tls *libc.TLS, db uintptr, err uintptr, api uintptr) int32 {
-	return sqlite3_multiwriter_default_init__ccgo_gp(tls, db, unsafe.Pointer(err), api)
-}
-
-const ATOMIC_BOOL_LOCK_FREE = "__GCC_ATOMIC_BOOL_LOCK_FREE"
-const ATOMIC_CHAR16_T_LOCK_FREE = "__GCC_ATOMIC_CHAR16_T_LOCK_FREE"
-const ATOMIC_CHAR32_T_LOCK_FREE = "__GCC_ATOMIC_CHAR32_T_LOCK_FREE"
-const ATOMIC_CHAR8_T_LOCK_FREE = "__GCC_ATOMIC_CHAR8_T_LOCK_FREE"
-const ATOMIC_CHAR_LOCK_FREE = "__GCC_ATOMIC_CHAR_LOCK_FREE"
-const ATOMIC_INT_LOCK_FREE = "__GCC_ATOMIC_INT_LOCK_FREE"
-const ATOMIC_LLONG_LOCK_FREE = "__GCC_ATOMIC_LLONG_LOCK_FREE"
-const ATOMIC_LONG_LOCK_FREE = "__GCC_ATOMIC_LONG_LOCK_FREE"
-const ATOMIC_POINTER_LOCK_FREE = "__GCC_ATOMIC_POINTER_LOCK_FREE"
-const ATOMIC_SHORT_LOCK_FREE = "__GCC_ATOMIC_SHORT_LOCK_FREE"
-const ATOMIC_WCHAR_T_LOCK_FREE = "__GCC_ATOMIC_WCHAR_T_LOCK_FREE"
-const CLK_TCK = "CLOCKS_PER_SEC"
-const CLOCKS_PER_SEC = 1000
-const CLOCK_MONOTONIC = 1
-const CLOCK_PROCESS_CPUTIME_ID = 2
-const CLOCK_REALTIME = 0
-const CLOCK_REALTIME_COARSE = 4
-const CLOCK_THREAD_CPUTIME_ID = 3
-const MW_CHAIN_BLOCK_BITS = 12
-const MW_CONFLICT = 0x4d57
-const MW_CONFLICT_READ = 0x4d59
-const MW_CONFLICT_SCHEMA = 0x4d58
-const MW_FORMAT_FEATURES = "0ull"
-const MW_FORMAT_VERSION = "1u"
-const MW_KNOB_UNSET = "INT_MIN"
-const MW_MP_PROCS = 1024
-const MW_MP_SLOTS = 8192
-const MW_RELOC_NA = 0x4d5a
-const MW_SHM_MAX_REGIONS = 1024
-const MW_SHM_REGION_BYTES = 32768
-const MW_SIZE_RING = 1024
-const MW_SPEC_RING = 1024
-const MW_SPEC_SCAN = 256
-const MW_STRIPES = 256
-const MW_VIS_SLOTS = 256
-const NSIG = 23
-const OLD_P_OVERLAY = "_OLD_P_OVERLAY"
-const PTHREAD_BARRIER_SERIAL_THREAD = 1
-const PTHREAD_CANCEL_ASYNCHRONOUS = 0x02
-const PTHREAD_CANCEL_DEFERRED = 0
-const PTHREAD_CANCEL_DISABLE = 0
-const PTHREAD_CANCEL_ENABLE = 0x01
-const PTHREAD_CREATE_DETACHED = 0x04
-const PTHREAD_CREATE_JOINABLE = 0
-const PTHREAD_DEFAULT_ATTR = "PTHREAD_CANCEL_ENABLE"
-const PTHREAD_DEFAULT_MUTEX_INITIALIZER = "PTHREAD_NORMAL_MUTEX_INITIALIZER"
-const PTHREAD_DESTRUCTOR_ITERATIONS = 256
-const PTHREAD_EXPLICIT_SCHED = 0
-const PTHREAD_INHERIT_SCHED = 0x08
-const PTHREAD_MUTEX_ADAPTIVE_NP = "PTHREAD_MUTEX_FAST_NP"
-const PTHREAD_MUTEX_DEFAULT = "PTHREAD_MUTEX_NORMAL"
-const PTHREAD_MUTEX_ERRORCHECK = 1
-const PTHREAD_MUTEX_ERRORCHECK_NP = "PTHREAD_MUTEX_ERRORCHECK"
-const PTHREAD_MUTEX_FAST_NP = "PTHREAD_MUTEX_NORMAL"
-const PTHREAD_MUTEX_NORMAL = 0
-const PTHREAD_MUTEX_PRIVATE = 0
-const PTHREAD_MUTEX_RECURSIVE = 2
-const PTHREAD_MUTEX_RECURSIVE_NP = "PTHREAD_MUTEX_RECURSIVE"
-const PTHREAD_MUTEX_SHARED = 1
-const PTHREAD_MUTEX_TIMED_NP = "PTHREAD_MUTEX_FAST_NP"
-const PTHREAD_ONCE_INIT = 0
-const PTHREAD_PRIO_INHERIT = 8
-const PTHREAD_PRIO_MULT = 32
-const PTHREAD_PRIO_NONE = 0
-const PTHREAD_PRIO_PROTECT = 16
-const PTHREAD_PROCESS_PRIVATE = 0
-const PTHREAD_PROCESS_SHARED = 1
-const PTHREAD_SCOPE_PROCESS = 0
-const PTHREAD_SCOPE_SYSTEM = 0x10
-const P_DETACH = "_P_DETACH"
-const P_NOWAIT = "_P_NOWAIT"
-const P_NOWAITO = "_P_NOWAITO"
-const P_OVERLAY = "_P_OVERLAY"
-const P_WAIT = "_P_WAIT"
-const RWLS_PER_THREAD = 8
-const SCHED_FIFO = 1
-const SCHED_MAX = "SCHED_RR"
-const SCHED_MIN = "SCHED_OTHER"
-const SCHED_OTHER = 0
-const SCHED_RR = 2
-const SIGABRT = 22
-const SIGABRT2 = 22
-const SIGABRT_COMPAT = 6
-const SIGBREAK = 21
-const SIGFPE = 8
-const SIGILL = 4
-const SIGINT = 2
-const SIGSEGV = 11
-const SIGTERM = 15
-const SIG_BLOCK = 0
-const SIG_SETMASK = 2
-const SIG_UNBLOCK = 1
-const SIZE_MAX1 = "_UI64_MAX"
-const SQLITE_DETERMINISTIC1 = 0x000000800
-const TIMER_ABSTIME = 1
-const WAIT_CHILD = "_WAIT_CHILD"
-const WAIT_GRANDCHILD = "_WAIT_GRANDCHILD"
-const WINPTHREADS_INLINE = "__inline__"
-const WINPTHREADS_TIME_BITS = 64
-const _GTHREAD_USE_MUTEX_INIT_FUNC = 1
-const _OLD_P_OVERLAY = 2
-const _POSIX_CPUTIME = 200809
-const _POSIX_MONOTONIC_CLOCK = 200809
-const _POSIX_THREAD_CPUTIME = 200809
-const _POSIX_TIMERS = 200809
-const _P_DETACH = 4
-const _P_NOWAIT = 1
-const _P_NOWAITO = 3
-const _P_OVERLAY = 2
-const _P_WAIT = 0
-const _WAIT_CHILD = 0
-const _WAIT_GRANDCHILD = 1
-const __INT_MAX__1 = 2147483647
-const __STDC_VERSION_STDATOMIC_H__ = 202311
-const __WINPTHREADS_VERSION = 0x00050000
-const __WINPTHREADS_VERSION_MAJOR = 0
-const __WINPTHREADS_VERSION_MINOR = 5
-const __WINPTHREADS_VERSION_PATCHLEVEL = 0
-const __bool_true_false_are_defined = 1
-const __clockid_t_defined = 1
-const _ftime = "_ftime64"
-const _ftime_s = "_ftime64_s"
-const _timeb = "__timeb64"
-
 type _ino_t = uint16
 
 type ino_t = uint16
@@ -2381,6 +2298,115 @@ type atomic_uintmax_t = uint64
 type atomic_flag = struct {
 	F__val uint8
 }
+
+func sql_version(tls *libc.TLS, ctx uintptr, argc int32, argv uintptr) {
+	_ = argc
+	_ = argv
+	(*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fresult_text})))(tls, ctx, __ccgo_ts, -int32(1), libc.UintptrFromInt32(0))
+}
+
+func sql_version_number(tls *libc.TLS, ctx uintptr, argc int32, argv uintptr) {
+	_ = argc
+	_ = argv
+	(*(*func(*libc.TLS, uintptr, int32))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fresult_int})))(tls, ctx, libc.Int32FromInt32(MW_VERSION_MAJOR)*libc.Int32FromInt32(1000000)+libc.Int32FromInt32(MW_VERSION_MINOR)*libc.Int32FromInt32(1000)+libc.Int32FromInt32(MW_VERSION_PATCH))
+}
+
+var mw_load_once = int32(PTHREAD_ONCE_INIT)
+var mw_load_mu pthread_mutex_t
+var mw_loaded_mode = int32(0) // 0 = none, 1 = registered, 2 = registered as default
+func mw_load_mu_init(tls *libc.TLS) {
+	libc.Xpthread_mutex_init(tls, uintptr(unsafe.Pointer(&mw_load_mu)), libc.UintptrFromInt32(0))
+}
+
+func load(tls *libc.TLS, db uintptr, err uintptr, api uintptr, make_default int32) (r int32) {
+	bp := tls.Alloc(32)
+	defer tls.Free(32)
+	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_store_ptr uintptr
+	var rc, vrc, want, v1, v2 int32
+	var _ /* __atomic_load_tmp at bp+0 */ int32
+	var _ /* __atomic_load_tmp at bp+4 */ int32
+	var _ /* __atomic_store_tmp at bp+8 */ int32
+	_, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_store_ptr, rc, vrc, want, v1, v2
+	if make_default != 0 {
+		v1 = int32(2)
+	} else {
+		v1 = int32(1)
+	}
+	want = v1
+	{
+		__atomic_load_ptr = uintptr(unsafe.Pointer(&mw_loaded_mode))
+		libc.X__atomic_loadInt32(tls, __atomic_load_ptr, bp, int32(memory_order_acquire))
+		v2 = *(*int32)(__ccgo_ptr(bp))
+	}
+	if v2 < want {
+		pthread_once(tls, uintptr(unsafe.Pointer(&mw_load_once)), __ccgo_fp(mw_load_mu_init))
+		libc.Xpthread_mutex_lock(tls, uintptr(unsafe.Pointer(&mw_load_mu)))
+		if !(Xsqlite3_api != 0) {
+			Xsqlite3_api = api
+		}
+		{
+			__atomic_load_ptr1 = uintptr(unsafe.Pointer(&mw_loaded_mode))
+			libc.X__atomic_loadInt32(tls, __atomic_load_ptr1, bp+4, int32(memory_order_relaxed))
+			v1 = *(*int32)(__ccgo_ptr(bp + 4))
+		}
+		if v1 < want {
+			vrc = Xmw_vfs_register(tls, make_default) // (idempotent; promotes to default when make_default != 0)
+			if vrc != SQLITE_OK {
+				libc.Xpthread_mutex_unlock(tls, uintptr(unsafe.Pointer(&mw_load_mu)))
+				if err != 0 {
+					*(*uintptr)(__ccgo_ptr(err)) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+6, libc.VaList(bp+24, vrc))
+				}
+				return vrc
+			}
+			{
+				__atomic_store_ptr = uintptr(unsafe.Pointer(&mw_loaded_mode))
+				*(*int32)(__ccgo_ptr(bp + 8)) = want
+				libc.X__atomic_storeInt32(tls, __atomic_store_ptr, bp+8, int32(memory_order_release))
+			}
+		}
+		libc.Xpthread_mutex_unlock(tls, uintptr(unsafe.Pointer(&mw_load_mu)))
+	}
+	rc = (*(*func(*libc.TLS, uintptr, uintptr, int32, int32, uintptr, uintptr, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fcreate_function})))(tls, db, __ccgo_ts+48, 0, libc.Int32FromInt32(SQLITE_UTF8)|libc.Int32FromInt32(SQLITE_DETERMINISTIC), libc.UintptrFromInt32(0), __ccgo_fp(sql_version), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
+	if rc == SQLITE_OK {
+		rc = (*(*func(*libc.TLS, uintptr, uintptr, int32, int32, uintptr, uintptr, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fcreate_function})))(tls, db, __ccgo_ts+59, 0, libc.Int32FromInt32(SQLITE_UTF8)|libc.Int32FromInt32(SQLITE_DETERMINISTIC), libc.UintptrFromInt32(0), __ccgo_fp(sql_version_number), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
+	}
+	if rc == SQLITE_OK {
+		v1 = libc.Int32FromInt32(SQLITE_OK) | libc.Int32FromInt32(1)<<libc.Int32FromInt32(8)
+	} else {
+		v1 = rc
+	}
+	return v1 // (the VFS lives in this library: it must never be unloaded)
+}
+
+func Xsqlite3_multiwriter_init(tls *libc.TLS, db uintptr, err uintptr, api uintptr) (r int32) {
+	return load(tls, db, err, api, 0)
+}
+
+func Xsqlite3_multiwriter_default_init(tls *libc.TLS, db uintptr, err uintptr, api uintptr) (r int32) {
+	return load(tls, db, err, api, int32(1))
+}
+
+const MW_CHAIN_BLOCK_BITS = 12
+const MW_CONFLICT = 0x4d57
+const MW_CONFLICT_READ = 0x4d59
+const MW_CONFLICT_SCHEMA = 0x4d58
+const MW_FORMAT_FEATURES = "0ull"
+const MW_FORMAT_VERSION = "1u"
+const MW_KNOB_UNSET = "INT_MIN"
+const MW_MP_PROCS = 1024
+const MW_MP_SLOTS = 8192
+const MW_RELOC_NA = 0x4d5a
+const MW_SHM_MAX_REGIONS = 1024
+const MW_SHM_REGION_BYTES = 32768
+const MW_SIZE_RING = 1024
+const MW_SPEC_RING = 1024
+const MW_SPEC_SCAN = 256
+const MW_STRIPES = 256
+const MW_VIS_SLOTS = 256
+const SIZE_MAX1 = "_UI64_MAX"
+const SQLITE_DETERMINISTIC1 = 0x000000800
+const __INT_MAX__1 = 2147483647
+const __bool_true_false_are_defined = 1
 
 type shidx_params = struct {
 	Fmax_pages_log2 uint32_t
@@ -2936,15 +2962,15 @@ type mw_rext = struct {
 	Flen1  uint32_t
 }
 
-func rd32(tls *libc.TLS, p unsafe.Pointer) (r uint32_t) {
-	return uint32(*(*uint8_t)(p))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(unsafe.Add(p, 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(unsafe.Add(p, 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(unsafe.Add(p, 3)))
+func rd32(tls *libc.TLS, p uintptr) (r uint32_t) {
+	return uint32(*(*uint8_t)(__ccgo_ptr(p)))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(__ccgo_ptr(p + 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(__ccgo_ptr(p + 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(__ccgo_ptr(p + 3)))
 }
 
-func rd16(tls *libc.TLS, p unsafe.Pointer) (r uint16_t) {
-	return uint16(uint32(*(*uint8_t)(p))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(unsafe.Add(p, 1))))
+func rd16(tls *libc.TLS, p uintptr) (r uint16_t) {
+	return uint16(uint32(*(*uint8_t)(__ccgo_ptr(p)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(__ccgo_ptr(p + 1))))
 }
 
-func rd_varint(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.Pointer) (r int32) {
+func rd_varint(tls *libc.TLS, p uintptr, end uintptr, out unsafe.Pointer) (r int32) {
 	var i int32
 	var v uint64_t
 	_, _ = i, v
@@ -2954,11 +2980,11 @@ func rd_varint(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.P
 		if !(i < int32(8)) {
 			break
 		}
-		if uintptr(unsafe.Add(p, uintptr(i))) >= uintptr(end) {
+		if p+uintptr(i) >= end {
 			return 0
 		}
-		v = v<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(unsafe.Add(p, uintptr(i))))&libc.Int32FromInt32(0x7f))
-		if !(int32(*(*uint8_t)(unsafe.Add(p, uintptr(i))))&libc.Int32FromInt32(0x80) != 0) {
+		v = v<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))&libc.Int32FromInt32(0x7f))
+		if !(int32(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))&libc.Int32FromInt32(0x80) != 0) {
 			*(*uint64_t)(out) = v
 			return i + int32(1)
 		}
@@ -2967,10 +2993,10 @@ func rd_varint(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.P
 		;
 		i = i + 1
 	}
-	if uintptr(unsafe.Add(p, 8)) >= uintptr(end) {
+	if p+uintptr(8) >= end {
 		return 0
 	}
-	*(*uint64_t)(out) = v<<libc.Int32FromInt32(8) | uint64(*(*uint8_t)(unsafe.Add(p, 8)))
+	*(*uint64_t)(out) = v<<libc.Int32FromInt32(8) | uint64(*(*uint8_t)(__ccgo_ptr(p + 8)))
 	return int32(9)
 }
 
@@ -2992,8 +3018,7 @@ type inode = struct {
 //	// Parses an interior page: the child pointer and the key bytes of every cell (plus the right-most child). False if it is not a well-formed interior page.
 func parse_interior(tls *libc.TLS, pg uintptr, pgsz int32, reserved int32, out unsafe.Pointer) (r uint8) {
 	var U, i, len1, local, maxLocal, minLocal, n, ncell, off, v1 int32
-	var cp, k uintptr
-	var end unsafe.Pointer
+	var cp, end, k uintptr
 	var type1 uint8_t
 	var v uint64_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = U, cp, end, i, k, len1, local, maxLocal, minLocal, n, ncell, off, type1, v, v1
@@ -3002,13 +3027,13 @@ func parse_interior(tls *libc.TLS, pg uintptr, pgsz int32, reserved int32, out u
 	if int32(type1) != int32(0x02) && int32(type1) != int32(0x05) {
 		return libc.BoolUint8(false1 != 0)
 	}
-	ncell = int32(rd16(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(3))))
+	ncell = int32(rd16(tls, pg+uintptr(3)))
 	if int32(12)+int32(2)*ncell > pgsz {
 		return libc.BoolUint8(false1 != 0)
 	}
 	*(*uint8_t)(out) = type1
 	*(*int32)(unsafe.Add(out, 4)) = ncell
-	*(*uint32_t)(unsafe.Add(out, 8)) = rd32(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(8)))
+	*(*uint32_t)(unsafe.Add(out, 8)) = rd32(tls, pg+uintptr(8))
 	if ncell != 0 {
 		v1 = ncell
 	} else {
@@ -3021,23 +3046,23 @@ func parse_interior(tls *libc.TLS, pg uintptr, pgsz int32, reserved int32, out u
 	U = pgsz - reserved
 	minLocal = (U-int32(12))*int32(32)/int32(255) - int32(23)
 	maxLocal = (U-int32(12))*int32(64)/int32(255) - int32(23)
-	end = unsafe.Pointer(pg + uintptr(pgsz))
+	end = pg + uintptr(pgsz)
 	i = 0
 	for {
 		if !(i < ncell) {
 			break
 		}
-		off = int32(rd16(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(12)+uintptr(libc.Int32FromInt32(2)*i))))
+		off = int32(rd16(tls, pg+uintptr(12)+uintptr(int32(2)*i)))
 		if off < int32(12)+int32(2)*ncell || off+int32(5) > pgsz {
 			libc.Xfree(tls, *(*uintptr)(unsafe.Add(out, 16)))
 			*(*uintptr)(unsafe.Add(out, 16)) = libc.UintptrFromInt32(0)
 			return libc.BoolUint8(false1 != 0)
 		}
 		cp = pg + uintptr(off)
-		(*(*icell)(__ccgo_ptr(*(*uintptr)(unsafe.Add(out, 16)) + uintptr(i)*24))).Fchild = rd32(tls, unsafe.Pointer(cp))
+		(*(*icell)(__ccgo_ptr(*(*uintptr)(unsafe.Add(out, 16)) + uintptr(i)*24))).Fchild = rd32(tls, cp)
 		k = cp + uintptr(4)
 		v = uint64(0)
-		n = rd_varint(tls, unsafe.Pointer(k), end, unsafe.Pointer(&v))
+		n = rd_varint(tls, k, end, unsafe.Pointer(&v))
 		if !(n != 0) {
 			libc.Xfree(tls, *(*uintptr)(unsafe.Add(out, 16)))
 			*(*uintptr)(unsafe.Add(out, 16)) = libc.UintptrFromInt32(0)
@@ -3055,7 +3080,7 @@ func parse_interior(tls *libc.TLS, pg uintptr, pgsz int32, reserved int32, out u
 			}
 			len1 = n + local
 		}
-		if k+uintptr(len1) > uintptr(end) {
+		if k+uintptr(len1) > end {
 			libc.Xfree(tls, *(*uintptr)(unsafe.Add(out, 16)))
 			*(*uintptr)(unsafe.Add(out, 16)) = libc.UintptrFromInt32(0)
 			return libc.BoolUint8(false1 != 0)
@@ -3071,8 +3096,8 @@ func parse_interior(tls *libc.TLS, pg uintptr, pgsz int32, reserved int32, out u
 	return libc.BoolUint8(true1 != 0)
 }
 
-func same_key(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r uint8) {
-	return libc.BoolUint8(*(*int32)(unsafe.Add(a, 16)) == *(*int32)(unsafe.Add(b, 16)) && libc.Xmemcmp(tls, *(*uintptr)(unsafe.Add(a, 8)), *(*uintptr)(unsafe.Add(b, 8)), uint64(*(*int32)(unsafe.Add(a, 16)))) == 0)
+func same_key(tls *libc.TLS, a uintptr, b uintptr) (r uint8) {
+	return libc.BoolUint8((*icell)(unsafe.Pointer(a)).Fkeylen == (*icell)(unsafe.Pointer(b)).Fkeylen && libc.Xmemcmp(tls, (*icell)(unsafe.Pointer(a)).Fkey, (*icell)(unsafe.Pointer(b)).Fkey, uint64((*icell)(unsafe.Pointer(a)).Fkeylen)) == 0)
 }
 
 // C documentation
@@ -3105,7 +3130,7 @@ func find_child(tls *libc.TLS, nd unsafe.Pointer, c uint32_t) (r int32) {
 // C documentation
 //
 //	// True if the newer version `nw` of an interior page routes every child of `used` (sorted page numbers) that `old` lists exactly as `old` did.
-func mw_interior_routes_same__ccgo_gp(tls *libc.TLS, old uintptr, nw uintptr, pgsz int32, reserved int32, used unsafe.Pointer, nused int32) (r uint8) {
+func Xmw_interior_routes_same(tls *libc.TLS, old uintptr, nw uintptr, pgsz int32, reserved int32, used uintptr, nused int32) (r uint8) {
 	var a, b inode
 	var a_has_hi, a_has_lo, any1, b_has_hi, b_has_lo, ok uint8
 	var c uint32_t
@@ -3140,11 +3165,11 @@ func mw_interior_routes_same__ccgo_gp(tls *libc.TLS, old uintptr, nw uintptr, pg
 		hit = 0 // is this child one the transaction went through?
 		for lo <= hi {
 			mid = (lo + hi) / int32(2)
-			if *(*uint32_t)(unsafe.Add(used, uintptr(mid)*4)) == c {
+			if *(*uint32_t)(__ccgo_ptr(used + uintptr(mid)*4)) == c {
 				hit = int32(1)
 				break
 			}
-			if *(*uint32_t)(unsafe.Add(used, uintptr(mid)*4)) < c {
+			if *(*uint32_t)(__ccgo_ptr(used + uintptr(mid)*4)) < c {
 				lo = mid + int32(1)
 			} else {
 				hi = mid - int32(1)
@@ -3168,11 +3193,11 @@ func mw_interior_routes_same__ccgo_gp(tls *libc.TLS, old uintptr, nw uintptr, pg
 			ok = libc.BoolUint8(false1 != 0)
 			break
 		}
-		if a_has_lo != 0 && !(same_key(tls, unsafe.Pointer(a.Fcells+uintptr(i-int32(1))*24), unsafe.Pointer(b.Fcells+uintptr(j-int32(1))*24)) != 0) {
+		if a_has_lo != 0 && !(same_key(tls, a.Fcells+uintptr(i-int32(1))*24, b.Fcells+uintptr(j-int32(1))*24) != 0) {
 			ok = libc.BoolUint8(false1 != 0)
 			break
 		}
-		if a_has_hi != 0 && !(same_key(tls, unsafe.Pointer(a.Fcells+uintptr(i)*24), unsafe.Pointer(b.Fcells+uintptr(j)*24)) != 0) {
+		if a_has_hi != 0 && !(same_key(tls, a.Fcells+uintptr(i)*24, b.Fcells+uintptr(j)*24) != 0) {
 			ok = libc.BoolUint8(false1 != 0)
 			break
 		}
@@ -3184,10 +3209,6 @@ func mw_interior_routes_same__ccgo_gp(tls *libc.TLS, old uintptr, nw uintptr, pg
 	libc.Xfree(tls, a.Fcells)
 	libc.Xfree(tls, b.Fcells)
 	return libc.BoolUint8(ok != 0 && any1 != 0)
-}
-
-func Xmw_interior_routes_same(tls *libc.TLS, old uintptr, nw uintptr, pgsz int32, reserved int32, used uintptr, nused int32) uint8 {
-	return mw_interior_routes_same__ccgo_gp(tls, old, nw, pgsz, reserved, unsafe.Pointer(used), nused)
 }
 
 // ---------------------------------------------------------------------------------------------------------------------------------------------------
@@ -3216,50 +3237,49 @@ type mcell = struct {
 // C documentation
 //
 //	// Parses an interior table page into `n+1` entries (cells, then the right-most child as +infinity). Returns the count or -1.
-func parse_table_interior(tls *libc.TLS, pg uintptr, pgsz int32, out unsafe.Pointer, cap1 int32) (r int32) {
-	var cp uintptr
-	var end unsafe.Pointer
+func parse_table_interior(tls *libc.TLS, pg uintptr, pgsz int32, out uintptr, cap1 int32) (r int32) {
+	var cp, end uintptr
 	var i, n, ncell, off int32
 	var v uint64_t
 	_, _, _, _, _, _, _ = cp, end, i, n, ncell, off, v
 	if int32(*(*uint8_t)(__ccgo_ptr(pg))) != int32(0x05) {
 		return -int32(1)
 	}
-	ncell = int32(rd16(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(3))))
+	ncell = int32(rd16(tls, pg+uintptr(3)))
 	if int32(12)+int32(2)*ncell > pgsz || ncell+int32(1) > cap1 {
 		return -int32(1)
 	}
-	end = unsafe.Pointer(pg + uintptr(pgsz))
+	end = pg + uintptr(pgsz)
 	i = 0
 	for {
 		if !(i < ncell) {
 			break
 		}
-		off = int32(rd16(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(12)+uintptr(libc.Int32FromInt32(2)*i))))
+		off = int32(rd16(tls, pg+uintptr(12)+uintptr(int32(2)*i)))
 		if off < int32(12)+int32(2)*ncell || off+int32(5) > pgsz {
 			return -int32(1)
 		}
 		cp = pg + uintptr(off)
 		v = uint64(0)
-		n = rd_varint(tls, unsafe.Pointer(cp+libc.UintptrFromInt32(4)), end, unsafe.Pointer(&v))
+		n = rd_varint(tls, cp+uintptr(4), end, unsafe.Pointer(&v))
 		if !(n != 0) {
 			return -int32(1)
 		}
-		*(*uint32_t)(unsafe.Add(out, uintptr(i)*40)) = rd32(tls, unsafe.Pointer(cp))
-		*(*int64_t)(unsafe.Add(unsafe.Add(out, uintptr(i)*40), 8)) = int64(v)
-		*(*uint8)(unsafe.Add(unsafe.Add(out, uintptr(i)*40), 16)) = libc.BoolUint8(false1 != 0)
-		*(*uintptr)(unsafe.Add(unsafe.Add(out, uintptr(i)*40), 24)) = cp + uintptr(4)
-		*(*int32)(unsafe.Add(unsafe.Add(out, uintptr(i)*40), 32)) = n
+		(*(*mcell)(__ccgo_ptr(out + uintptr(i)*40))).Fchild = rd32(tls, cp)
+		(*(*mcell)(__ccgo_ptr(out + uintptr(i)*40))).Fkey = int64(v)
+		(*(*mcell)(__ccgo_ptr(out + uintptr(i)*40))).Finf = libc.BoolUint8(false1 != 0)
+		(*(*mcell)(__ccgo_ptr(out + uintptr(i)*40))).Fkb = cp + uintptr(4)
+		(*(*mcell)(__ccgo_ptr(out + uintptr(i)*40))).Fkl = n
 		goto _1
 	_1:
 		;
 		i = i + 1
 	}
-	*(*uint32_t)(unsafe.Add(out, uintptr(ncell)*40)) = rd32(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(8)))
-	*(*int64_t)(unsafe.Add(unsafe.Add(out, uintptr(ncell)*40), 8)) = 0
-	*(*uint8)(unsafe.Add(unsafe.Add(out, uintptr(ncell)*40), 16)) = libc.BoolUint8(true1 != 0)
-	*(*uintptr)(unsafe.Add(unsafe.Add(out, uintptr(ncell)*40), 24)) = libc.UintptrFromInt32(0)
-	*(*int32)(unsafe.Add(unsafe.Add(out, uintptr(ncell)*40), 32)) = 0
+	(*(*mcell)(__ccgo_ptr(out + uintptr(ncell)*40))).Fchild = rd32(tls, pg+uintptr(8))
+	(*(*mcell)(__ccgo_ptr(out + uintptr(ncell)*40))).Fkey = 0
+	(*(*mcell)(__ccgo_ptr(out + uintptr(ncell)*40))).Finf = libc.BoolUint8(true1 != 0)
+	(*(*mcell)(__ccgo_ptr(out + uintptr(ncell)*40))).Fkb = libc.UintptrFromInt32(0)
+	(*(*mcell)(__ccgo_ptr(out + uintptr(ncell)*40))).Fkl = 0
 	return ncell + int32(1)
 }
 
@@ -3272,7 +3292,7 @@ type chmap = struct {
 	Fcap1 uint32_t
 }
 
-func chmap_build(tls *libc.TLS, m unsafe.Pointer, c unsafe.Pointer, n int32) (r uint8) {
+func chmap_build(tls *libc.TLS, m unsafe.Pointer, c uintptr, n int32) (r uint8) {
 	var cap1, k uint32_t
 	var i int32
 	_, _, _ = cap1, i, k
@@ -3291,14 +3311,14 @@ func chmap_build(tls *libc.TLS, m unsafe.Pointer, c unsafe.Pointer, n int32) (r 
 		if !(i < n) {
 			break
 		}
-		k = *(*uint32_t)(unsafe.Add(c, uintptr(i)*40)) * uint32(2654435761) & (cap1 - uint32(1))
+		k = (*(*mcell)(__ccgo_ptr(c + uintptr(i)*40))).Fchild * uint32(2654435761) & (cap1 - uint32(1))
 		for *(*uint32_t)(__ccgo_ptr(*(*uintptr)(m) + uintptr(k)*4)) != 0 {
-			if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(m) + uintptr(k)*4)) == *(*uint32_t)(unsafe.Add(c, uintptr(i)*40)) {
+			if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(m) + uintptr(k)*4)) == (*(*mcell)(__ccgo_ptr(c + uintptr(i)*40))).Fchild {
 				return libc.BoolUint8(false1 != 0)
 			}
 			k = (k + uint32(1)) & (cap1 - uint32(1))
 		} // (a child listed twice: malformed)
-		*(*uint32_t)(__ccgo_ptr(*(*uintptr)(m) + uintptr(k)*4)) = *(*uint32_t)(unsafe.Add(c, uintptr(i)*40))
+		*(*uint32_t)(__ccgo_ptr(*(*uintptr)(m) + uintptr(k)*4)) = (*(*mcell)(__ccgo_ptr(c + uintptr(i)*40))).Fchild
 		*(*int32)(__ccgo_ptr(*(*uintptr)(unsafe.Add(m, 8)) + uintptr(k)*4)) = i
 		goto _1
 	_1:
@@ -3328,39 +3348,34 @@ func chmap_free(tls *libc.TLS, m unsafe.Pointer) {
 	*(*uintptr)(unsafe.Add(m, 8)) = libc.UintptrFromInt32(0)
 }
 
-func same_hi(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r uint8) {
-	return libc.BoolUint8(int32(*(*uint8)(unsafe.Add(a, 16))) == int32(*(*uint8)(unsafe.Add(b, 16))) && (*(*uint8)(unsafe.Add(a, 16)) != 0 || *(*int32)(unsafe.Add(a, 32)) == *(*int32)(unsafe.Add(b, 32)) && libc.Xmemcmp(tls, *(*uintptr)(unsafe.Add(a, 24)), *(*uintptr)(unsafe.Add(b, 24)), uint64(*(*int32)(unsafe.Add(a, 32)))) == 0))
+func same_hi(tls *libc.TLS, a uintptr, b uintptr) (r uint8) {
+	return libc.BoolUint8(int32((*mcell)(unsafe.Pointer(a)).Finf) == int32((*mcell)(unsafe.Pointer(b)).Finf) && ((*mcell)(unsafe.Pointer(a)).Finf != 0 || (*mcell)(unsafe.Pointer(a)).Fkl == (*mcell)(unsafe.Pointer(b)).Fkl && libc.Xmemcmp(tls, (*mcell)(unsafe.Pointer(a)).Fkb, (*mcell)(unsafe.Pointer(b)).Fkb, uint64((*mcell)(unsafe.Pointer(a)).Fkl)) == 0))
 }
 
-func cmp_mcell__ccgo_gp(tls *libc.TLS, pa unsafe.Pointer, pb unsafe.Pointer) (r int32) {
-	var a, b unsafe.Pointer
+func cmp_mcell(tls *libc.TLS, pa uintptr, pb uintptr) (r int32) {
+	var a, b uintptr
 	var v1 int32
 	_, _, _ = a, b, v1
 	a = pa
 	b = pb
-	if int32(*(*uint8)(unsafe.Add(a, 16))) != int32(*(*uint8)(unsafe.Add(b, 16))) {
-		if *(*uint8)(unsafe.Add(a, 16)) != 0 {
+	if int32((*mcell)(unsafe.Pointer(a)).Finf) != int32((*mcell)(unsafe.Pointer(b)).Finf) {
+		if (*mcell)(unsafe.Pointer(a)).Finf != 0 {
 			v1 = int32(1)
 		} else {
 			v1 = -int32(1)
 		}
 		return v1
 	}
-	if *(*int64_t)(unsafe.Add(a, 8)) < *(*int64_t)(unsafe.Add(b, 8)) {
+	if (*mcell)(unsafe.Pointer(a)).Fkey < (*mcell)(unsafe.Pointer(b)).Fkey {
 		v1 = -int32(1)
 	} else {
-		v1 = libc.BoolInt32(*(*int64_t)(unsafe.Add(a, 8)) > *(*int64_t)(unsafe.Add(b, 8)))
+		v1 = libc.BoolInt32((*mcell)(unsafe.Pointer(a)).Fkey > (*mcell)(unsafe.Pointer(b)).Fkey)
 	}
 	return v1
 }
 
-func cmp_mcell(tls *libc.TLS, pa uintptr, pb uintptr) int32 {
-	return cmp_mcell__ccgo_gp(tls, unsafe.Pointer(pa), unsafe.Pointer(pb))
-}
-
 func Xmw_interior_merge(tls *libc.TLS, base uintptr, ours uintptr, theirs uintptr, pgsz int32, reserved int32, out uintptr) (r1 uint8) {
-	var B, M, v1, v2 uintptr
-	var H, O unsafe.Pointer
+	var B, H, M, O, v1, v2 uintptr
 	var c mcell
 	var cap1, content, i, i1, i2, i3, ib, ih, inf, j, j1, nb, ncell, nh, nm, no, pos, sz, total, usable, v5 int32
 	var ch, r uint32_t
@@ -3374,13 +3389,13 @@ func Xmw_interior_merge(tls *libc.TLS, base uintptr, ours uintptr, theirs uintpt
 	} else {
 		v1 = libc.UintptrFromInt32(0)
 	}
-	O = unsafe.Pointer(v1)
+	O = v1
 	if B != 0 {
 		v2 = B + uintptr(int32(2)*cap1)*40
 	} else {
 		v2 = libc.UintptrFromInt32(0)
 	}
-	H = unsafe.Pointer(v2)
+	H = v2
 	M = libc.Xmalloc(tls, uint64(2)*uint64(cap1)*uint64(40))
 	mb = chmap{}
 	mh = chmap{}
@@ -3390,13 +3405,13 @@ func Xmw_interior_merge(tls *libc.TLS, base uintptr, ours uintptr, theirs uintpt
 	nh = 0
 	nm = 0
 	if ok != 0 {
-		nb = parse_table_interior(tls, base, pgsz, unsafe.Pointer(B), cap1)
+		nb = parse_table_interior(tls, base, pgsz, B, cap1)
 		no = parse_table_interior(tls, ours, pgsz, O, cap1)
 		nh = parse_table_interior(tls, theirs, pgsz, H, cap1)
 		ok = libc.BoolUint8(nb > 0 && no > 0 && nh > 0)
 	}
 	if ok != 0 {
-		ok = libc.BoolUint8(chmap_build(tls, unsafe.Pointer(&mb), unsafe.Pointer(B), nb) != 0 && chmap_build(tls, unsafe.Pointer(&mh), H, nh) != 0)
+		ok = libc.BoolUint8(chmap_build(tls, unsafe.Pointer(&mb), B, nb) != 0 && chmap_build(tls, unsafe.Pointer(&mh), H, nh) != 0)
 	}
 	mo = chmap{}
 	if ok != 0 {
@@ -3422,17 +3437,17 @@ func Xmw_interior_merge(tls *libc.TLS, base uintptr, ours uintptr, theirs uintpt
 		if !(ok != 0 && j < no) {
 			break
 		}
-		ib = chmap_find(tls, unsafe.Pointer(&mb), *(*uint32_t)(unsafe.Add(O, uintptr(j)*40)))
-		ih = chmap_find(tls, unsafe.Pointer(&mh), *(*uint32_t)(unsafe.Add(O, uintptr(j)*40)))
-		c = *(*mcell)(unsafe.Add(O, uintptr(j)*40))
+		ib = chmap_find(tls, unsafe.Pointer(&mb), (*(*mcell)(__ccgo_ptr(O + uintptr(j)*40))).Fchild)
+		ih = chmap_find(tls, unsafe.Pointer(&mh), (*(*mcell)(__ccgo_ptr(O + uintptr(j)*40))).Fchild)
+		c = *(*mcell)(__ccgo_ptr(O + uintptr(j)*40))
 		if ib >= 0 {
-			changed_o = libc.BoolUint8(!(same_hi(tls, unsafe.Add(O, uintptr(j)*40), unsafe.Pointer(B+uintptr(ib)*40)) != 0))
-			changed_h = libc.BoolUint8(ih >= 0 && !(same_hi(tls, unsafe.Add(H, uintptr(ih)*40), unsafe.Pointer(B+uintptr(ib)*40)) != 0))
+			changed_o = libc.BoolUint8(!(same_hi(tls, O+uintptr(j)*40, B+uintptr(ib)*40) != 0))
+			changed_h = libc.BoolUint8(ih >= 0 && !(same_hi(tls, H+uintptr(ih)*40, B+uintptr(ib)*40) != 0))
 			if changed_o != 0 && changed_h != 0 {
 				ok = libc.BoolUint8(false1 != 0)
 			} else {
 				if changed_h != 0 {
-					c = *(*mcell)(unsafe.Add(H, uintptr(ih)*40))
+					c = *(*mcell)(__ccgo_ptr(H + uintptr(ih)*40))
 				}
 			}
 		} else {
@@ -3454,13 +3469,13 @@ func Xmw_interior_merge(tls *libc.TLS, base uintptr, ours uintptr, theirs uintpt
 		if !(ok != 0 && j1 < nh) {
 			break
 		}
-		if chmap_find(tls, unsafe.Pointer(&mb), *(*uint32_t)(unsafe.Add(H, uintptr(j1)*40))) < 0 {
-			if chmap_find(tls, unsafe.Pointer(&mo), *(*uint32_t)(unsafe.Add(H, uintptr(j1)*40))) >= 0 {
+		if chmap_find(tls, unsafe.Pointer(&mb), (*(*mcell)(__ccgo_ptr(H + uintptr(j1)*40))).Fchild) < 0 {
+			if chmap_find(tls, unsafe.Pointer(&mo), (*(*mcell)(__ccgo_ptr(H + uintptr(j1)*40))).Fchild) >= 0 {
 				ok = libc.BoolUint8(false1 != 0)
 			} else {
 				v5 = nm
 				nm = nm + 1
-				*(*mcell)(__ccgo_ptr(M + uintptr(v5)*40)) = *(*mcell)(unsafe.Add(H, uintptr(j1)*40))
+				*(*mcell)(__ccgo_ptr(M + uintptr(v5)*40)) = *(*mcell)(__ccgo_ptr(H + uintptr(j1)*40))
 			}
 		}
 		goto _6
@@ -3479,7 +3494,7 @@ func Xmw_interior_merge(tls *libc.TLS, base uintptr, ours uintptr, theirs uintpt
 			if (*(*mcell)(__ccgo_ptr(M + uintptr(i1)*40))).Finf != 0 {
 				inf = inf + 1
 			}
-			if i1 > 0 && !((*(*mcell)(__ccgo_ptr(M + uintptr(i1)*40))).Finf != 0) && cmp_mcell__ccgo_gp(tls, unsafe.Pointer(M+uintptr(i1-int32(1))*40), unsafe.Pointer(M+uintptr(i1)*40)) >= 0 {
+			if i1 > 0 && !((*(*mcell)(__ccgo_ptr(M + uintptr(i1)*40))).Finf != 0) && cmp_mcell(tls, M+uintptr(i1-int32(1))*40, M+uintptr(i1)*40) >= 0 {
 				ok = libc.BoolUint8(false1 != 0)
 			} // keys strictly increasing
 			goto _8
@@ -30453,12 +30468,12 @@ type flock = struct {
 //  statements (in a scratch in-memory database), so generated columns, quoting and so on are never guessed.
 //
 
-func be32(tls *libc.TLS, p unsafe.Pointer) (r uint32_t) {
-	return uint32(*(*uint8_t)(p))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(unsafe.Add(p, 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(unsafe.Add(p, 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(unsafe.Add(p, 3)))
+func be32(tls *libc.TLS, p uintptr) (r uint32_t) {
+	return uint32(*(*uint8_t)(__ccgo_ptr(p)))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(__ccgo_ptr(p + 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(__ccgo_ptr(p + 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(__ccgo_ptr(p + 3)))
 }
 
-func be16(tls *libc.TLS, p unsafe.Pointer) (r int32) {
-	return int32(*(*uint8_t)(p))<<int32(8) | int32(*(*uint8_t)(unsafe.Add(p, 1)))
+func be16(tls *libc.TLS, p uintptr) (r int32) {
+	return int32(*(*uint8_t)(__ccgo_ptr(p)))<<int32(8) | int32(*(*uint8_t)(__ccgo_ptr(p + 1)))
 }
 
 type srow = struct {
@@ -30589,7 +30604,7 @@ func rec_col_text(tls *libc.TLS, rec uintptr, len1 uint32_t, col int32) (r uintp
 // C documentation
 //
 //	// the full payload of a schema cell: its local part, then the overflow chain
-func cell_payload(tls *libc.TLS, lane uintptr, cp uintptr, end unsafe.Pointer, pgsz uint32_t, outlen unsafe.Pointer) (r uintptr) {
+func cell_payload(tls *libc.TLS, lane uintptr, cp uintptr, end uintptr, pgsz uint32_t, outlen unsafe.Pointer) (r uintptr) {
 	var K, M, U, X, local, ovfl uint32_t
 	var P, rid uint64_t
 	var a, b int32
@@ -30603,7 +30618,7 @@ func cell_payload(tls *libc.TLS, lane uintptr, cp uintptr, end unsafe.Pointer, p
 	a = 0
 	b = 0
 	for {
-		if !(a < int32(9) && cp+uintptr(a) < uintptr(end)) {
+		if !(a < int32(9) && cp+uintptr(a) < end) {
 			break
 		}
 		P = P<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(__ccgo_ptr(cp + uintptr(a))))&libc.Int32FromInt32(0x7f))
@@ -30617,7 +30632,7 @@ func cell_payload(tls *libc.TLS, lane uintptr, cp uintptr, end unsafe.Pointer, p
 		a = a + 1
 	}
 	for {
-		if !(b < int32(9) && cp+uintptr(a)+uintptr(b) < uintptr(end)) {
+		if !(b < int32(9) && cp+uintptr(a)+uintptr(b) < end) {
 			break
 		}
 		rid = rid<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(__ccgo_ptr(cp + uintptr(a+b))))&libc.Int32FromInt32(0x7f))
@@ -30646,12 +30661,12 @@ func cell_payload(tls *libc.TLS, lane uintptr, cp uintptr, end unsafe.Pointer, p
 			v3 = M
 		}
 		local = v3
-		if cp+uintptr(a)+uintptr(b)+uintptr(local)+uintptr(4) > uintptr(end) {
+		if cp+uintptr(a)+uintptr(b)+uintptr(local)+uintptr(4) > end {
 			return libc.UintptrFromInt32(0)
 		}
-		ovfl = be32(tls, unsafe.Pointer(cp+uintptr(a)+uintptr(b)+uintptr(local)))
+		ovfl = be32(tls, cp+uintptr(a)+uintptr(b)+uintptr(local))
 	} else {
-		if cp+uintptr(a)+uintptr(b)+uintptr(local) > uintptr(end) {
+		if cp+uintptr(a)+uintptr(b)+uintptr(local) > end {
 			return libc.UintptrFromInt32(0)
 		}
 	}
@@ -30676,7 +30691,7 @@ func cell_payload(tls *libc.TLS, lane uintptr, cp uintptr, end unsafe.Pointer, p
 		take = v4
 		libc.Xmemcpy(tls, buf+uintptr(got), pg+uintptr(4), take)
 		got = got + take
-		ovfl = be32(tls, unsafe.Pointer(pg))
+		ovfl = be32(tls, pg)
 	}
 	libc.Xfree(tls, pg)
 	if got < P {
@@ -30713,7 +30728,7 @@ func schema_collect(tls *libc.TLS, lane uintptr, pgno uint32_t, pgsz uint32_t, o
 	}
 	base = uint32(v1)
 	if int32(*(*uint8_t)(__ccgo_ptr(pg + uintptr(base)))) == int32(0x0d) {
-		nc = be16(tls, unsafe.Pointer(pg+uintptr(base)+libc.UintptrFromInt32(3)))
+		nc = be16(tls, pg+uintptr(base)+uintptr(3))
 		if base+uint32(8)+uint32(2)*uint32(nc) > pgsz {
 			libc.Xfree(tls, pg)
 			return
@@ -30723,12 +30738,12 @@ func schema_collect(tls *libc.TLS, lane uintptr, pgno uint32_t, pgsz uint32_t, o
 			if !(i < nc) {
 				break
 			}
-			off = uint32(be16(tls, unsafe.Pointer(pg+uintptr(base)+libc.UintptrFromInt32(8)+uintptr(libc.Int32FromInt32(2)*i))))
+			off = uint32(be16(tls, pg+uintptr(base)+uintptr(8)+uintptr(int32(2)*i)))
 			if off >= pgsz {
 				goto _2
 			}
 			plen = uint32(0)
-			rec = cell_payload(tls, lane, pg+uintptr(off), unsafe.Pointer(pg+uintptr(pgsz)), pgsz, unsafe.Pointer(&plen))
+			rec = cell_payload(tls, lane, pg+uintptr(off), pg+uintptr(pgsz), pgsz, unsafe.Pointer(&plen))
 			if !(rec != 0) {
 				goto _2
 			}
@@ -30778,7 +30793,7 @@ func schema_collect(tls *libc.TLS, lane uintptr, pgno uint32_t, pgsz uint32_t, o
 		}
 	} else {
 		if int32(*(*uint8_t)(__ccgo_ptr(pg + uintptr(base)))) == int32(0x05) {
-			nc1 = be16(tls, unsafe.Pointer(pg+uintptr(base)+libc.UintptrFromInt32(3)))
+			nc1 = be16(tls, pg+uintptr(base)+uintptr(3))
 			if base+uint32(12)+uint32(2)*uint32(nc1) > pgsz {
 				libc.Xfree(tls, pg)
 				return
@@ -30788,16 +30803,16 @@ func schema_collect(tls *libc.TLS, lane uintptr, pgno uint32_t, pgsz uint32_t, o
 				if !(i1 < nc1) {
 					break
 				}
-				co = uint32(be16(tls, unsafe.Pointer(pg+uintptr(base)+libc.UintptrFromInt32(12)+uintptr(libc.Int32FromInt32(2)*i1))))
+				co = uint32(be16(tls, pg+uintptr(base)+uintptr(12)+uintptr(int32(2)*i1)))
 				if co+uint32(4) <= pgsz {
-					schema_collect(tls, lane, be32(tls, unsafe.Pointer(pg+uintptr(co))), pgsz, out, depth+int32(1))
+					schema_collect(tls, lane, be32(tls, pg+uintptr(co)), pgsz, out, depth+int32(1))
 				}
 				goto _9
 			_9:
 				;
 				i1 = i1 + 1
 			}
-			schema_collect(tls, lane, be32(tls, unsafe.Pointer(pg+uintptr(base)+libc.UintptrFromInt32(8))), pgsz, out, depth+int32(1))
+			schema_collect(tls, lane, be32(tls, pg+uintptr(base)+uintptr(8)), pgsz, out, depth+int32(1))
 		}
 	}
 	libc.Xfree(tls, pg)
@@ -30810,53 +30825,53 @@ func starts_ci(tls *libc.TLS, s uintptr, p uintptr) (r uint8) {
 	return libc.BoolUint8(strncasecmp(tls, s, p, libc.Xstrlen(tls, p)) == 0)
 }
 
-func tab_free(tls *libc.TLS, t unsafe.Pointer) {
+func tab_free(tls *libc.TLS, t uintptr) {
 	var i, i1, i2 int32
 	_, _, _ = i, i1, i2
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(t, 8)))
+	libc.Xfree(tls, (*mw_tab)(unsafe.Pointer(t)).Fname)
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(t, 28))) {
+		if !(i < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 			break
 		}
-		libc.Xfree(tls, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)))
-		if *(*uintptr)(unsafe.Add(t, 56)) != 0 {
-			libc.Xfree(tls, (*(*mw_val)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 56)) + uintptr(i)*40))).Fp)
+		libc.Xfree(tls, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)))
+		if (*mw_tab)(unsafe.Pointer(t)).Fdflt != 0 {
+			libc.Xfree(tls, (*(*mw_val)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Fdflt + uintptr(i)*40))).Fp)
 		}
 		goto _1
 	_1:
 		;
 		i = i + 1
 	}
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(t, 40)))
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(t, 56)))
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(t, 48)))
+	libc.Xfree(tls, (*mw_tab)(unsafe.Pointer(t)).Frec_name)
+	libc.Xfree(tls, (*mw_tab)(unsafe.Pointer(t)).Fdflt)
+	libc.Xfree(tls, (*mw_tab)(unsafe.Pointer(t)).Fnoaff)
 	i1 = 0
 	for {
-		if !(i1 < *(*int32)(unsafe.Add(t, 64))) {
+		if !(i1 < (*mw_tab)(unsafe.Pointer(t)).Fnfk) {
 			break
 		}
-		libc.Xfree(tls, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 72)) + uintptr(i1)*8)))
-		libc.Xfree(tls, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 80)) + uintptr(i1)*8)))
+		libc.Xfree(tls, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Ffk_parent + uintptr(i1)*8)))
+		libc.Xfree(tls, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Ffk_to + uintptr(i1)*8)))
 		goto _2
 	_2:
 		;
 		i1 = i1 + 1
 	}
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(t, 72)))
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(t, 80)))
+	libc.Xfree(tls, (*mw_tab)(unsafe.Pointer(t)).Ffk_parent)
+	libc.Xfree(tls, (*mw_tab)(unsafe.Pointer(t)).Ffk_to)
 	i2 = 0
 	for {
-		if !(i2 < *(*int32)(unsafe.Add(t, 120))) {
+		if !(i2 < (*mw_tab)(unsafe.Pointer(t)).Fnpk) {
 			break
 		}
-		libc.Xfree(tls, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 112)) + uintptr(i2)*8)))
+		libc.Xfree(tls, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Fpk_name + uintptr(i2)*8)))
 		goto _3
 	_3:
 		;
 		i2 = i2 + 1
 	}
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(t, 112)))
+	libc.Xfree(tls, (*mw_tab)(unsafe.Pointer(t)).Fpk_name)
 }
 
 // C documentation
@@ -31046,7 +31061,7 @@ _27:
 // C documentation
 //
 //	// understand one table with SQLite's help
-func tab_parse(tls *libc.TLS, scratch uintptr, r unsafe.Pointer, t uintptr) {
+func tab_parse(tls *libc.TLS, scratch uintptr, r uintptr, t uintptr) {
 	bp := tls.Alloc(80)
 	defer tls.Free(80)
 	var co, d, fq, iq, iq1, nm, org, org1, pkname, pt, q, to, ty, wq, xq, v1, v2, v3 uintptr
@@ -31070,16 +31085,16 @@ func tab_parse(tls *libc.TLS, scratch uintptr, r unsafe.Pointer, t uintptr) {
 	var _ /* xs at bp+40 */ uintptr
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = co, cols, d, fq, i, i1, i10, i2, i3, i4, i5, i6, i7, i8, i9, iq, iq1, j, j1, k, k1, n, nc, nm, no, npk, order, org, org1, pkname, plain, pos, pt, q, strict, strictcol, to, ty, wq, wrcol, xq, v1, v11, v2, v3
 	libc.Xmemset(tls, t, 0, uint64(128))
-	(*mw_tab)(unsafe.Pointer(t)).Froot = *(*uint32_t)(unsafe.Add(r, 16))
-	(*mw_tab)(unsafe.Pointer(t)).Fname = libc.Xstrdup(tls, *(*uintptr)(unsafe.Add(r, 8)))
+	(*mw_tab)(unsafe.Pointer(t)).Froot = (*srow)(unsafe.Pointer(r)).Froot
+	(*mw_tab)(unsafe.Pointer(t)).Fname = libc.Xstrdup(tls, (*srow)(unsafe.Pointer(r)).Fname)
 	(*mw_tab)(unsafe.Pointer(t)).Falias_rec = -int32(1)
-	if !(*(*uintptr)(unsafe.Add(r, 24)) != 0) || !(starts_ci(tls, *(*uintptr)(unsafe.Add(r, 24)), __ccgo_ts+134) != 0) || starts_ci(tls, *(*uintptr)(unsafe.Add(r, 24)), __ccgo_ts+147) != 0 {
+	if !((*srow)(unsafe.Pointer(r)).Fsql != 0) || !(starts_ci(tls, (*srow)(unsafe.Pointer(r)).Fsql, __ccgo_ts+134) != 0) || starts_ci(tls, (*srow)(unsafe.Pointer(r)).Fsql, __ccgo_ts+147) != 0 {
 		return
 	}
-	if strncasecmp(tls, *(*uintptr)(unsafe.Add(r, 8)), __ccgo_ts+162, uint64(7)) == 0 {
+	if strncasecmp(tls, (*srow)(unsafe.Pointer(r)).Fname, __ccgo_ts+162, uint64(7)) == 0 {
 		return
 	}
-	v1 = *(*uintptr)(unsafe.Add(r, 24))
+	v1 = (*srow)(unsafe.Pointer(r)).Fsql
 	v2 = __ccgo_ts + 170
 	n = libc.Xstrlen(tls, v2)
 	if !(n != 0) {
@@ -31104,13 +31119,13 @@ func tab_parse(tls *libc.TLS, scratch uintptr, r unsafe.Pointer, t uintptr) {
 _4:
 	(*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid = libc.BoolUint8(v3 != libc.UintptrFromInt32(0)) // (the text: a default or a comment that says so fools it, and so does a second blank; below, SQLite says it)
 	*(*uintptr)(__ccgo_ptr(bp)) = libc.UintptrFromInt32(0)
-	if (*(*func(*libc.TLS, uintptr, uintptr, sqlite3_callback, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fexec})))(tls, scratch, *(*uintptr)(unsafe.Add(r, 24)), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0), bp) != SQLITE_OK {
+	if (*(*func(*libc.TLS, uintptr, uintptr, sqlite3_callback, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fexec})))(tls, scratch, (*srow)(unsafe.Pointer(r)).Fsql, libc.UintptrFromInt32(0), libc.UintptrFromInt32(0), bp) != SQLITE_OK {
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(__ccgo_ptr(bp)))
 		return
 	}
 	strict = libc.BoolUint8(false1 != 0)
 	// SQLite 3.37 and later: PRAGMA table_list has columns wr and strict
-	wq = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+184, libc.VaList(bp+64, *(*uintptr)(unsafe.Add(r, 8))))
+	wq = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+184, libc.VaList(bp+64, (*srow)(unsafe.Pointer(r)).Fname))
 	*(*uintptr)(__ccgo_ptr(bp + 8)) = libc.UintptrFromInt32(0)
 	if wq != 0 && (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fprepare_v2})))(tls, scratch, wq, -int32(1), bp+8, libc.UintptrFromInt32(0)) == SQLITE_OK {
 		wrcol = -int32(1)
@@ -31134,7 +31149,7 @@ _4:
 		if wrcol >= 0 {
 			for (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fstep})))(tls, *(*uintptr)(__ccgo_ptr(bp + 8))) == int32(SQLITE_ROW) {
 				nm = (*(*func(*libc.TLS, uintptr, int32) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fcolumn_text})))(tls, *(*uintptr)(__ccgo_ptr(bp + 8)), int32(1))
-				if nm != 0 && !(libc.Xstrcasecmp(tls, nm, *(*uintptr)(unsafe.Add(r, 8))) != 0) {
+				if nm != 0 && !(libc.Xstrcasecmp(tls, nm, (*srow)(unsafe.Pointer(r)).Fname) != 0) {
 					(*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid = libc.BoolUint8((*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fcolumn_int})))(tls, *(*uintptr)(__ccgo_ptr(bp + 8)), wrcol) != 0)
 					strict = libc.BoolUint8(strictcol >= 0 && (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fcolumn_int})))(tls, *(*uintptr)(__ccgo_ptr(bp + 8)), strictcol) != 0)
 					break
@@ -31144,7 +31159,7 @@ _4:
 	}
 	(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, *(*uintptr)(__ccgo_ptr(bp + 8)))
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, wq)
-	q = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+218, libc.VaList(bp+64, *(*uintptr)(unsafe.Add(r, 8))))
+	q = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+218, libc.VaList(bp+64, (*srow)(unsafe.Pointer(r)).Fname))
 	*(*uintptr)(__ccgo_ptr(bp + 16)) = libc.UintptrFromInt32(0)
 	if (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fprepare_v2})))(tls, scratch, q, -int32(1), bp+16, libc.UintptrFromInt32(0)) != SQLITE_OK {
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, q)
@@ -31204,7 +31219,7 @@ _4:
 	}
 	if (*mw_tab)(unsafe.Pointer(t)).Falias_pk != 0 {
 		// `x INTEGER PRIMARY KEY DESC` is not an alias of the rowid: SQLite makes an index for the key (origin "pk"), and x is a column like the others, stored in the record
-		iq = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+252, libc.VaList(bp+64, *(*uintptr)(unsafe.Add(r, 8))))
+		iq = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+252, libc.VaList(bp+64, (*srow)(unsafe.Pointer(r)).Fname))
 		*(*uintptr)(__ccgo_ptr(bp + 24)) = libc.UintptrFromInt32(0)
 		if iq != 0 && (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fprepare_v2})))(tls, scratch, iq, -int32(1), bp+24, libc.UintptrFromInt32(0)) == SQLITE_OK {
 			for (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fstep})))(tls, *(*uintptr)(__ccgo_ptr(bp + 24))) == int32(SQLITE_ROW) {
@@ -31274,7 +31289,7 @@ _4:
 		}
 		// the key must compare as bytes would: the default collation (BINARY) and ascending, or the pages cannot be walked and the rows cannot be told apart by their key
 		plain = libc.BoolUint8(npk > 0)
-		iq1 = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+252, libc.VaList(bp+64, *(*uintptr)(unsafe.Add(r, 8))))
+		iq1 = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+252, libc.VaList(bp+64, (*srow)(unsafe.Pointer(r)).Fname))
 		*(*uintptr)(__ccgo_ptr(bp + 32)) = libc.UintptrFromInt32(0)
 		pkname = libc.UintptrFromInt32(0)
 		if iq1 != 0 && (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fprepare_v2})))(tls, scratch, iq1, -int32(1), bp+32, libc.UintptrFromInt32(0)) == SQLITE_OK {
@@ -31414,7 +31429,7 @@ _4:
 		i9 = i9 + 1
 	}
 	// foreign keys
-	fq = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+315, libc.VaList(bp+64, *(*uintptr)(unsafe.Add(r, 8))))
+	fq = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+315, libc.VaList(bp+64, (*srow)(unsafe.Pointer(r)).Fname))
 	*(*uintptr)(__ccgo_ptr(bp + 48)) = libc.UintptrFromInt32(0)
 	if fq != 0 && (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fprepare_v2})))(tls, scratch, fq, -int32(1), bp+48, libc.UintptrFromInt32(0)) == SQLITE_OK {
 		for (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fstep})))(tls, *(*uintptr)(__ccgo_ptr(bp + 48))) == int32(SQLITE_ROW) {
@@ -31458,19 +31473,19 @@ _4:
 // C documentation
 //
 //	// bit of a column among the writable columns of a table (as changed_mask of the rebase counts them), -1 if it has none
-func writable_bit(tls *libc.TLS, t unsafe.Pointer, name uintptr) (r int32) {
+func writable_bit(tls *libc.TLS, t uintptr, name uintptr) (r int32) {
 	var bit, i int32
 	_, _ = bit, i
 	bit = 0
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(t, 28))) {
+		if !(i < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 			break
 		}
-		if !(*(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)) != 0) || i == *(*int32)(unsafe.Add(t, 32)) {
+		if !(*(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)) != 0) || i == (*mw_tab)(unsafe.Pointer(t)).Falias_rec {
 			goto _1
 		}
-		if !(libc.Xstrcasecmp(tls, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)), name) != 0) {
+		if !(libc.Xstrcasecmp(tls, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)), name) != 0) {
 			return bit
 		}
 		bit = bit + 1
@@ -31489,7 +31504,7 @@ func writable_bit(tls *libc.TLS, t unsafe.Pointer, name uintptr) (r int32) {
 func fk_graph(tls *libc.TLS, c uintptr) {
 	var b, b1, i, i1, i2, i3, k, k1, q, r, round int32
 	var changed uint8
-	var p, p1, t, t1 unsafe.Pointer
+	var p, p1, t, t1 uintptr
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = b, b1, changed, i, i1, i2, i3, k, k1, p, p1, q, r, round, t, t1
 	i = 0
 	for {
@@ -31507,15 +31522,15 @@ func fk_graph(tls *libc.TLS, c uintptr) {
 		if !(i1 < (*mw_cat)(unsafe.Pointer(c)).Fn) {
 			break
 		}
-		t = unsafe.Pointer((*mw_cat)(unsafe.Pointer(c)).Ftabs + uintptr(i1)*128)
+		t = (*mw_cat)(unsafe.Pointer(c)).Ftabs + uintptr(i1)*128
 		k = 0
 		for {
-			if !(k < *(*int32)(unsafe.Add(t, 64))) {
+			if !(k < (*mw_tab)(unsafe.Pointer(t)).Fnfk) {
 				break
 			}
 			(*mw_cat)(unsafe.Pointer(c)).Fhas_fk = libc.BoolUint8(true1 != 0)
-			p = unsafe.Pointer(Xmw_cat_by_name(tls, c, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 72)) + uintptr(k)*8))))
-			if !(p != nil) {
+			p = Xmw_cat_by_name(tls, c, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Ffk_parent + uintptr(k)*8)))
+			if !(p != 0) {
 				goto _3
 			} // (a parent that does not exist: SQLite refuses the statement itself)
 			if p == t {
@@ -31523,21 +31538,21 @@ func fk_graph(tls *libc.TLS, c uintptr) {
 				(*mw_cat)(unsafe.Pointer(c)).Fwhy = __ccgo_ts + 345
 				return
 			}
-			*(*uint8)(unsafe.Add(p, 88)) = libc.BoolUint8(true1 != 0)
-			if *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 80)) + uintptr(k)*8)) != 0 {
-				b = writable_bit(tls, p, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 80)) + uintptr(k)*8)))
+			(*mw_tab)(unsafe.Pointer(p)).Fis_parent = libc.BoolUint8(true1 != 0)
+			if *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Ffk_to + uintptr(k)*8)) != 0 {
+				b = writable_bit(tls, p, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Ffk_to + uintptr(k)*8)))
 				if b >= 0 && b < int32(64) {
-					*(*uint64_t)(unsafe.Add(p, 96)) |= uint64(1) << b
+					*(*uint64_t)(__ccgo_ptr(p + 96)) |= uint64(1) << b
 				}
 			} else {
 				q = 0
 				for {
-					if !(q < *(*int32)(unsafe.Add(p, 120))) {
+					if !(q < (*mw_tab)(unsafe.Pointer(p)).Fnpk) {
 						break
 					}
-					b1 = writable_bit(tls, p, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(p, 112)) + uintptr(q)*8)))
+					b1 = writable_bit(tls, p, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(p)).Fpk_name + uintptr(q)*8)))
 					if b1 >= 0 && b1 < int32(64) {
-						*(*uint64_t)(unsafe.Add(p, 96)) |= uint64(1) << b1
+						*(*uint64_t)(__ccgo_ptr(p + 96)) |= uint64(1) << b1
 					}
 					goto _4
 				_4:
@@ -31566,24 +31581,24 @@ func fk_graph(tls *libc.TLS, c uintptr) {
 			if !(i2 < (*mw_cat)(unsafe.Pointer(c)).Fn) {
 				break
 			}
-			t1 = unsafe.Pointer((*mw_cat)(unsafe.Pointer(c)).Ftabs + uintptr(i2)*128)
+			t1 = (*mw_cat)(unsafe.Pointer(c)).Ftabs + uintptr(i2)*128
 			r = 0
 			k1 = 0
 			for {
-				if !(k1 < *(*int32)(unsafe.Add(t1, 64))) {
+				if !(k1 < (*mw_tab)(unsafe.Pointer(t1)).Fnfk) {
 					break
 				}
-				p1 = unsafe.Pointer(Xmw_cat_by_name(tls, c, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t1, 72)) + uintptr(k1)*8))))
-				if p1 != nil && *(*int32)(unsafe.Add(p1, 104))+int32(1) > r {
-					r = *(*int32)(unsafe.Add(p1, 104)) + int32(1)
+				p1 = Xmw_cat_by_name(tls, c, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t1)).Ffk_parent + uintptr(k1)*8)))
+				if p1 != 0 && (*mw_tab)(unsafe.Pointer(p1)).Frank+int32(1) > r {
+					r = (*mw_tab)(unsafe.Pointer(p1)).Frank + int32(1)
 				}
 				goto _7
 			_7:
 				;
 				k1 = k1 + 1
 			}
-			if r != *(*int32)(unsafe.Add(t1, 104)) {
-				*(*int32)(unsafe.Add(t1, 104)) = r
+			if r != (*mw_tab)(unsafe.Pointer(t1)).Frank {
+				(*mw_tab)(unsafe.Pointer(t1)).Frank = r
 				changed = libc.BoolUint8(true1 != 0)
 			}
 			goto _6
@@ -31622,10 +31637,9 @@ func fk_graph(tls *libc.TLS, c uintptr) {
 func Xmw_cat_build(tls *libc.TLS, lane uintptr) (r1 uintptr) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
-	var __atomic_store_ptr, c, p1 uintptr
+	var __atomic_store_ptr, c, p1, r uintptr
 	var i, i1, v1 int32
 	var pgsz uint32_t
-	var r unsafe.Pointer
 	var rows srows
 	var _ /* __atomic_store_tmp at bp+0 */ int32
 	var _ /* scratch at bp+8 */ uintptr
@@ -31644,8 +31658,8 @@ func Xmw_cat_build(tls *libc.TLS, lane uintptr) (r1 uintptr) {
 	(*mw_cat)(unsafe.Pointer(c)).Frebasable = libc.BoolUint8(true1 != 0)
 	p1 = libc.Xmalloc(tls, uint64(pgsz))
 	if p1 != 0 && Xmw_rd_snap_page(tls, lane, uint32(1), p1) != 0 {
-		(*mw_cat)(unsafe.Pointer(c)).Fcookie = be32(tls, unsafe.Pointer(p1+libc.UintptrFromInt32(40)))
-		if be32(tls, unsafe.Pointer(p1+libc.UintptrFromInt32(56))) != uint32(1) {
+		(*mw_cat)(unsafe.Pointer(c)).Fcookie = be32(tls, p1+uintptr(40))
+		if be32(tls, p1+uintptr(56)) != uint32(1) {
 			(*mw_cat)(unsafe.Pointer(c)).Frebasable = libc.BoolUint8(false1 != 0)
 			(*mw_cat)(unsafe.Pointer(c)).Fwhy = __ccgo_ts + 445
 		} else {
@@ -31670,13 +31684,13 @@ func Xmw_cat_build(tls *libc.TLS, lane uintptr) (r1 uintptr) {
 		if !(i < rows.Fn && (*mw_cat)(unsafe.Pointer(c)).Ftabs != 0 && *(*uintptr)(__ccgo_ptr(bp + 8)) != 0) {
 			break
 		}
-		r = unsafe.Pointer(rows.Frows + uintptr(i)*32)
-		if !(libc.Xstrcmp(tls, *(*uintptr)(r), __ccgo_ts+92) != 0) {
+		r = rows.Frows + uintptr(i)*32
+		if !(libc.Xstrcmp(tls, (*srow)(unsafe.Pointer(r)).Ftype1, __ccgo_ts+92) != 0) {
 			(*mw_cat)(unsafe.Pointer(c)).Frebasable = libc.BoolUint8(false1 != 0)
 			(*mw_cat)(unsafe.Pointer(c)).Fwhy = __ccgo_ts + 613
 			goto _2
 		}
-		if *(*uintptr)(unsafe.Add(r, 24)) != 0 && starts_ci(tls, *(*uintptr)(unsafe.Add(r, 24)), __ccgo_ts+147) != 0 {
+		if (*srow)(unsafe.Pointer(r)).Fsql != 0 && starts_ci(tls, (*srow)(unsafe.Pointer(r)).Fsql, __ccgo_ts+147) != 0 {
 			(*mw_cat)(unsafe.Pointer(c)).Frebasable = libc.BoolUint8(false1 != 0)
 			(*mw_cat)(unsafe.Pointer(c)).Fwhy = __ccgo_ts + 640
 		}
@@ -31735,7 +31749,7 @@ func Xmw_cat_free(tls *libc.TLS, c uintptr) {
 		if !(i < (*mw_cat)(unsafe.Pointer(c)).Fn) {
 			break
 		}
-		tab_free(tls, unsafe.Pointer((*mw_cat)(unsafe.Pointer(c)).Ftabs+uintptr(i)*128))
+		tab_free(tls, (*mw_cat)(unsafe.Pointer(c)).Ftabs+uintptr(i)*128)
 		goto _1
 	_1:
 		;
@@ -32078,12 +32092,12 @@ _1:
 	return uint64((*(*timespec)(__ccgo_ptr(bp))).Ftv_sec)*uint64(1000000000) + uint64((*(*timespec)(__ccgo_ptr(bp))).Ftv_nsec)
 }
 
-func cmp_u32c__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int32) {
+func cmp_u32c(tls *libc.TLS, a uintptr, b uintptr) (r int32) {
 	var x, y uint32_t
 	var v1 int32
 	_, _, _ = x, y, v1
-	x = *(*uint32_t)(a)
-	y = *(*uint32_t)(b)
+	x = *(*uint32_t)(__ccgo_ptr(a))
+	y = *(*uint32_t)(__ccgo_ptr(b))
 	if x < y {
 		v1 = -int32(1)
 	} else {
@@ -32092,16 +32106,11 @@ func cmp_u32c__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int
 	return v1
 }
 
-func cmp_u32c(tls *libc.TLS, a uintptr, b uintptr) int32 {
-	return cmp_u32c__ccgo_gp(tls, unsafe.Pointer(a), unsafe.Pointer(b))
-}
-
 func Xmw_db_compact(tls *libc.TLS, db uintptr, out uintptr) (r int32) {
 	bp := tls.Alloc(80)
 	defer tls.Free(80)
 	var T, base, du, t, t0, t01, v63, v64 uint64_t
-	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, mu, mu1, mu11, mu2, no, order, page, prep, run, st, v3, v8 uintptr
-	var c, c1, c11, c2, q unsafe.Pointer
+	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, c, c1, c11, c2, mu, mu1, mu11, mu2, no, order, page, prep, q, run, st, v3, v8 uintptr
 	var capg, detached, first, h1, h2, head, i1, npg, pgno, pgno1, size_pages, v7 uint32_t
 	var drop, e, e1, e2, hi, hi1, k, k1, lo, lo1, mid, mid1, n2, rc, v1, v18, v22, v24, v25 int32
 	var h, pgsz, v20 size_t
@@ -32232,7 +32241,7 @@ _4:
 		v7 = npg
 		npg = npg + 1
 		*(*uint32_t)(__ccgo_ptr(order + uintptr(v7)*4)) = h1 - uint32(1)
-		c = unsafe.Pointer(Xmw_store_chain(tls, st, h1-uint32(1)))
+		c = Xmw_store_chain(tls, st, h1-uint32(1))
 		mu = st + 8 + uintptr((h1-uint32(1))%uint32(MW_STRIPES))*72
 		v3 = mu
 		if Xmw_spin_ns != 0 {
@@ -32264,7 +32273,7 @@ _4:
 		libc.Xpthread_mutex_lock(tls, v3)
 	_9:
 		;
-		h1 = *(*uint32_t)(unsafe.Add(c, 16))
+		h1 = (*mw_chain)(unsafe.Pointer(c)).Fdirty_next
 		libc.Xpthread_mutex_unlock(tls, mu)
 		goto _6
 	_6:
@@ -32298,7 +32307,7 @@ _4:
 				break
 			}
 			mu1 = st + 8 + uintptr(pgno%uint32(MW_STRIPES))*72
-			c1 = unsafe.Pointer(Xmw_store_chain(tls, st, pgno))
+			c1 = Xmw_store_chain(tls, st, pgno)
 			v3 = mu1
 			if Xmw_spin_ns != 0 {
 				if libc.Xpthread_mutex_trylock(tls, v3) == libc.Int32FromInt32(0) {
@@ -32331,13 +32340,13 @@ _4:
 			;
 			k = -int32(1)
 			lo = 0
-			hi = *(*int32)(unsafe.Add(c1, 8)) - int32(1)
+			hi = (*mw_chain)(unsafe.Pointer(c1)).Fn - int32(1)
 			for {
 				if !(lo <= hi) {
 					break
 				}
 				mid = (lo + hi) / int32(2)
-				if (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c1) + uintptr(mid)*16))).Fepoch <= T {
+				if (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c1)).Fv + uintptr(mid)*16))).Fepoch <= T {
 					k = mid
 					lo = mid + int32(1)
 				} else {
@@ -32346,9 +32355,9 @@ _4:
 				goto _17
 			_17:
 			}
-			have = libc.BoolUint8(k >= 0 && (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c1) + uintptr(k)*16))).Fepoch > base)
+			have = libc.BoolUint8(k >= 0 && (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c1)).Fv + uintptr(k)*16))).Fepoch > base)
 			if have != 0 {
-				libc.Xmemcpy(tls, run+uintptr(uint64(n2)*pgsz), (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c1) + uintptr(k)*16))).Fdata, pgsz)
+				libc.Xmemcpy(tls, run+uintptr(uint64(n2)*pgsz), (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c1)).Fv + uintptr(k)*16))).Fdata, pgsz)
 			}
 			libc.Xpthread_mutex_unlock(tls, mu1)
 			if !(have != 0) {
@@ -32430,8 +32439,8 @@ done_pages:
 	// process's oldest snapshot, and local GC may already have pruned the record <= T (a stale fallback truncated
 	// the file below pages that were still needed). Unknown => leave the file size alone.
 	size_pages = uint32(0)
-	c11 = unsafe.Pointer(Xmw_store_chain(tls, st, uint32(1)))
-	if c11 != nil {
+	c11 = Xmw_store_chain(tls, st, uint32(1))
+	if c11 != 0 {
 		mu11 = st + 8 + uintptr(libc.Int32FromInt32(1)%libc.Int32FromInt32(MW_STRIPES))*72
 		v3 = mu11
 		if Xmw_spin_ns != 0 {
@@ -32465,13 +32474,13 @@ done_pages:
 		;
 		k1 = -int32(1)
 		lo1 = 0
-		hi1 = *(*int32)(unsafe.Add(c11, 8)) - int32(1)
+		hi1 = (*mw_chain)(unsafe.Pointer(c11)).Fn - int32(1)
 		for {
 			if !(lo1 <= hi1) {
 				break
 			}
 			mid1 = (lo1 + hi1) / int32(2)
-			if (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c11) + uintptr(mid1)*16))).Fepoch <= T {
+			if (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c11)).Fv + uintptr(mid1)*16))).Fepoch <= T {
 				k1 = mid1
 				lo1 = mid1 + int32(1)
 			} else {
@@ -32481,8 +32490,8 @@ done_pages:
 		_32:
 		}
 		if k1 >= 0 {
-			q = unsafe.Pointer((*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c11) + uintptr(k1)*16))).Fdata + libc.UintptrFromInt32(28))
-			size_pages = uint32(*(*uint8_t)(q))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(unsafe.Add(q, 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(unsafe.Add(q, 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(unsafe.Add(q, 3)))
+			q = (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c11)).Fv + uintptr(k1)*16))).Fdata + uintptr(28)
+			size_pages = uint32(*(*uint8_t)(__ccgo_ptr(q)))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(__ccgo_ptr(q + 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(__ccgo_ptr(q + 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(__ccgo_ptr(q + 3)))
 		}
 		libc.Xpthread_mutex_unlock(tls, mu11)
 	}
@@ -32561,7 +32570,7 @@ done_pages:
 		}
 		pgno1 = h2 - uint32(1)
 		mu2 = st + 8 + uintptr(pgno1%uint32(MW_STRIPES))*72
-		c2 = unsafe.Pointer(Xmw_store_chain(tls, st, pgno1))
+		c2 = Xmw_store_chain(tls, st, pgno1)
 		v3 = mu2
 		if Xmw_spin_ns != 0 {
 			if libc.Xpthread_mutex_trylock(tls, v3) == libc.Int32FromInt32(0) {
@@ -32592,8 +32601,8 @@ done_pages:
 		libc.Xpthread_mutex_lock(tls, v3)
 	_51:
 		;
-		h2 = *(*uint32_t)(unsafe.Add(c2, 16))
-		if rc != SQLITE_OK || *(*int32)(unsafe.Add(c2, 8)) > 0 && (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c2) + uintptr(*(*int32)(unsafe.Add(c2, 8))-int32(1))*16))).Fepoch > T {
+		h2 = (*mw_chain)(unsafe.Pointer(c2)).Fdirty_next
+		if rc != SQLITE_OK || (*mw_chain)(unsafe.Pointer(c2)).Fn > 0 && (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c2)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c2)).Fn-int32(1))*16))).Fepoch > T {
 			v3 = st + 30776
 			if Xmw_spin_ns != 0 {
 				if libc.Xpthread_mutex_trylock(tls, v3) == libc.Int32FromInt32(0) {
@@ -32624,15 +32633,15 @@ done_pages:
 			libc.Xpthread_mutex_lock(tls, v3)
 		_54:
 			;
-			*(*uint32_t)(unsafe.Add(c2, 16)) = (*mw_store)(unsafe.Pointer(st)).Fdirty_head
+			(*mw_chain)(unsafe.Pointer(c2)).Fdirty_next = (*mw_store)(unsafe.Pointer(st)).Fdirty_head
 			(*mw_store)(unsafe.Pointer(st)).Fdirty_head = pgno1 + uint32(1)
 			libc.Xpthread_mutex_unlock(tls, st+30776)
 		} else {
-			*(*uint8_t)(unsafe.Add(c2, 24)) = uint8(0)
+			(*mw_chain)(unsafe.Pointer(c2)).Fdirty = uint8(0)
 			// now in the real file: a page written only once (an appended page) has a single version and never became a GC candidate
 			// (candidates were queued when a 2nd version arrived): queue it, so the collector can drop the copy held in memory
-			if *(*int32)(unsafe.Add(c2, 8)) > 0 && !(*(*uint8_t)(unsafe.Add(c2, 25)) != 0) {
-				*(*uint8_t)(unsafe.Add(c2, 25)) = uint8(1)
+			if (*mw_chain)(unsafe.Pointer(c2)).Fn > 0 && !((*mw_chain)(unsafe.Pointer(c2)).Fqueued != 0) {
+				(*mw_chain)(unsafe.Pointer(c2)).Fqueued = uint8(1)
 				v3 = st + 30776
 				if Xmw_spin_ns != 0 {
 					if libc.Xpthread_mutex_trylock(tls, v3) == libc.Int32FromInt32(0) {
@@ -32663,7 +32672,7 @@ done_pages:
 				libc.Xpthread_mutex_lock(tls, v3)
 			_57:
 				;
-				*(*uint32_t)(unsafe.Add(c2, 20)) = (*mw_store)(unsafe.Pointer(st)).Fcand_head
+				(*mw_chain)(unsafe.Pointer(c2)).Fcand_next = (*mw_store)(unsafe.Pointer(st)).Fcand_head
 				(*mw_store)(unsafe.Pointer(st)).Fcand_head = pgno1 + uint32(1)
 				libc.Xpthread_mutex_unlock(tls, st+30776)
 			}
@@ -33019,25 +33028,25 @@ func mw_atfork_parent(tls *libc.TLS) {
 }
 
 func mw_atfork_child(tls *libc.TLS) {
-	var d unsafe.Pointer
+	var d uintptr
 	_ = d
-	d = unsafe.Pointer(mw_dbs)
+	d = mw_dbs
 	for {
-		if !(d != nil) {
+		if !(d != 0) {
 			break
 		}
-		*(*uint8)(unsafe.Add(d, 2905)) = libc.BoolUint8(true1 != 0)
+		(*mw_db)(unsafe.Pointer(d)).Forphaned = libc.BoolUint8(true1 != 0)
 		goto _1
 	_1:
 		;
-		d = unsafe.Pointer(*(*uintptr)(unsafe.Add(d, 16)))
+		d = (*mw_db)(unsafe.Pointer(d)).Fnext
 	}
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_leave})))(tls, (*(*func(*libc.TLS, int32) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_alloc})))(tls, int32(SQLITE_MUTEX_STATIC_MAIN)))
 }
 
 var mw_atfork_done int32
 
-func mw_db_acquire__ccgo_gp(tls *libc.TLS, path uintptr, mode int32, mp uint8, err unsafe.Pointer) (r uintptr) {
+func Xmw_db_acquire(tls *libc.TLS, path uintptr, mode int32, mp uint8, err uintptr) (r uintptr) {
 	bp := tls.Alloc(80)
 	defer tls.Free(80)
 	var __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, db, g, v4 uintptr
@@ -33049,7 +33058,7 @@ func mw_db_acquire__ccgo_gp(tls *libc.TLS, path uintptr, mode int32, mp uint8, e
 	var _ /* __atomic_store_tmp at bp+32 */ uint64_t
 	var _ /* __atomic_store_tmp at bp+8 */ uint64_t
 	_, _, _, _, _, _, _, _, _, _, _, _ = __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, db, g, i, v2, v3, v4
-	*(*int32)(err) = int32(SQLITE_NOMEM)
+	*(*int32)(__ccgo_ptr(err)) = int32(SQLITE_NOMEM)
 	g = (*(*func(*libc.TLS, int32) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_alloc})))(tls, int32(SQLITE_MUTEX_STATIC_MAIN))
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_enter})))(tls, g)
 	if !(mw_atfork_done != 0) {
@@ -33084,7 +33093,7 @@ func mw_db_acquire__ccgo_gp(tls *libc.TLS, path uintptr, mode int32, mp uint8, e
 				v3 = 0
 			}
 			(*(*func(*libc.TLS, int32, uintptr, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Flog})))(tls, int32(SQLITE_CANTOPEN), __ccgo_ts+699, libc.VaList(bp+48, path, v2, v3))
-			*(*int32)(err) = int32(SQLITE_CANTOPEN)
+			*(*int32)(__ccgo_ptr(err)) = int32(SQLITE_CANTOPEN)
 			db = libc.UintptrFromInt32(0)
 		} else {
 			(*mw_db)(unsafe.Pointer(db)).Frefs = (*mw_db)(unsafe.Pointer(db)).Frefs + 1
@@ -33179,10 +33188,6 @@ func mw_db_acquire__ccgo_gp(tls *libc.TLS, path uintptr, mode int32, mp uint8, e
 	return db
 }
 
-func Xmw_db_acquire(tls *libc.TLS, path uintptr, mode int32, mp uint8, err uintptr) uintptr {
-	return mw_db_acquire__ccgo_gp(tls, path, mode, mp, unsafe.Pointer(err))
-}
-
 // C documentation
 //
 //	// The path of one of the files the processes of the shared mode map and lock together (suffix "mwidx", "mwrow", "mwown", "mwlock", "mwlk"). They are sparse files of some hundred MB of which a few
@@ -33192,8 +33197,7 @@ func Xmw_db_acquire(tls *libc.TLS, path uintptr, mode int32, mp uint8, err uintp
 func Xmw_sidecar_path(tls *libc.TLS, dbpath uintptr, suffix uintptr) (r uintptr) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
-	var c unsafe.Pointer
-	var dir uintptr
+	var c, dir uintptr
 	var h uint64_t
 	_, _, _ = c, dir, h
 	dir = libc.Xgetenv(tls, __ccgo_ts+786)
@@ -33204,17 +33208,17 @@ func Xmw_sidecar_path(tls *libc.TLS, dbpath uintptr, suffix uintptr) (r uintptr)
 		return (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+804, libc.VaList(bp+8, dbpath, suffix))
 	}
 	h = uint64(1469598103934665603)
-	c = unsafe.Pointer(dbpath)
+	c = dbpath
 	for {
-		if !(*(*int8)(c) != 0) {
+		if !(*(*int8)(__ccgo_ptr(c)) != 0) {
 			break
 		}
-		h = h ^ uint64(uint8(*(*int8)(c)))
+		h = h ^ uint64(uint8(*(*int8)(__ccgo_ptr(c))))
 		h = h * uint64(1099511628211)
 		goto _1
 	_1:
 		;
-		c = unsafe.Add(c, 1)
+		c = c + 1
 	}
 	return (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+810, libc.VaList(bp+8, dir, h, suffix))
 }
@@ -33226,10 +33230,9 @@ func Xmw_sidecar_path(tls *libc.TLS, dbpath uintptr, suffix uintptr) (r uintptr)
 func Xmw_db_release(tls *libc.TLS, db uintptr) {
 	bp := tls.Alloc(96)
 	defer tls.Free(96)
-	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_store_ptr, e, g, v2 uintptr
+	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_store_ptr, e, g, pp, pp1, v2 uintptr
 	var clean uint8
 	var i, i1, i2, tries, us, v, v1, v5, v6 int32
-	var pp, pp1 unsafe.Pointer
 	var v14, v17, v9 bool
 	var v15, v16, v20 uint64_t
 	var _ /* __atomic_load_tmp at bp+0 */ int32
@@ -33254,19 +33257,19 @@ func Xmw_db_release(tls *libc.TLS, db uintptr) {
 	v1 = *(*int32)(unsafe.Pointer(v2))
 	if v1 == 0 {
 		if (*mw_db)(unsafe.Pointer(db)).Forphaned != 0 { // (inherited through fork(): unlinked from the registry, deliberately leaked)
-			pp = unsafe.Pointer(&mw_dbs)
+			pp = uintptr(unsafe.Pointer(&mw_dbs))
 			for {
-				if !(*(*uintptr)(pp) != 0) {
+				if !(*(*uintptr)(__ccgo_ptr(pp)) != 0) {
 					break
 				}
-				if *(*uintptr)(pp) == db {
-					*(*uintptr)(pp) = (*mw_db)(unsafe.Pointer(db)).Fnext
+				if *(*uintptr)(__ccgo_ptr(pp)) == db {
+					*(*uintptr)(__ccgo_ptr(pp)) = (*mw_db)(unsafe.Pointer(db)).Fnext
 					break
 				}
 				goto _3
 			_3:
 				;
-				pp = unsafe.Pointer(*(*uintptr)(pp) + 16)
+				pp = *(*uintptr)(__ccgo_ptr(pp)) + 16
 			}
 			(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_leave})))(tls, g)
 			return
@@ -33470,19 +33473,19 @@ func Xmw_db_release(tls *libc.TLS, db uintptr) {
 		libc.Xpthread_mutex_destroy(tls, db+104)
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_free})))(tls, (*mw_db)(unsafe.Pointer(db)).Fmu)
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_enter})))(tls, g)
-		pp1 = unsafe.Pointer(&mw_dbs)
+		pp1 = uintptr(unsafe.Pointer(&mw_dbs))
 		for {
-			if !(*(*uintptr)(pp1) != 0) {
+			if !(*(*uintptr)(__ccgo_ptr(pp1)) != 0) {
 				break
 			}
-			if *(*uintptr)(pp1) == db {
-				*(*uintptr)(pp1) = (*mw_db)(unsafe.Pointer(db)).Fnext
+			if *(*uintptr)(__ccgo_ptr(pp1)) == db {
+				*(*uintptr)(__ccgo_ptr(pp1)) = (*mw_db)(unsafe.Pointer(db)).Fnext
 				break
 			}
 			goto _27
 		_27:
 			;
-			pp1 = unsafe.Pointer(*(*uintptr)(pp1) + 16)
+			pp1 = *(*uintptr)(__ccgo_ptr(pp1)) + 16
 		}
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_leave})))(tls, g)
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_db)(unsafe.Pointer(db)).Fpath) // (after it is out of the list: an open of a database walks the list comparing the paths, and it finds this one while it is closing)
@@ -33572,8 +33575,8 @@ var lane_main_io sqlite3_io_methods
 var lane_wal_io sqlite3_io_methods
 var pass_io uintptr
 
-func be321(tls *libc.TLS, p unsafe.Pointer) (r uint32_t) {
-	return uint32(*(*uint8_t)(p))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(unsafe.Add(p, 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(unsafe.Add(p, 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(unsafe.Add(p, 3)))
+func be321(tls *libc.TLS, p uintptr) (r uint32_t) {
+	return uint32(*(*uint8_t)(__ccgo_ptr(p)))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(__ccgo_ptr(p + 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(__ccgo_ptr(p + 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(__ccgo_ptr(p + 3)))
 }
 
 type pe_t = struct {
@@ -33581,38 +33584,34 @@ type pe_t = struct {
 	Fep uint64_t
 }
 
-func cmp_pe__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int32) {
-	var x, y unsafe.Pointer
+func cmp_pe(tls *libc.TLS, a uintptr, b uintptr) (r int32) {
+	var x, y uintptr
 	var v1 int32
 	_, _, _ = x, y, v1
 	x = a
 	y = b
-	if *(*uint32_t)(x) != *(*uint32_t)(y) {
-		if *(*uint32_t)(x) < *(*uint32_t)(y) {
+	if (*pe_t)(unsafe.Pointer(x)).Fpg != (*pe_t)(unsafe.Pointer(y)).Fpg {
+		if (*pe_t)(unsafe.Pointer(x)).Fpg < (*pe_t)(unsafe.Pointer(y)).Fpg {
 			v1 = -int32(1)
 		} else {
 			v1 = int32(1)
 		}
 		return v1
 	}
-	if *(*uint64_t)(unsafe.Add(x, 8)) > *(*uint64_t)(unsafe.Add(y, 8)) {
+	if (*pe_t)(unsafe.Pointer(x)).Fep > (*pe_t)(unsafe.Pointer(y)).Fep {
 		v1 = -int32(1)
 	} else {
-		v1 = libc.BoolInt32(*(*uint64_t)(unsafe.Add(x, 8)) < *(*uint64_t)(unsafe.Add(y, 8)))
+		v1 = libc.BoolInt32((*pe_t)(unsafe.Pointer(x)).Fep < (*pe_t)(unsafe.Pointer(y)).Fep)
 	}
 	return v1
 }
 
-func cmp_pe(tls *libc.TLS, a uintptr, b uintptr) int32 {
-	return cmp_pe__ccgo_gp(tls, unsafe.Pointer(a), unsafe.Pointer(b))
-}
-
-func cmp_u32(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int32) {
+func cmp_u32(tls *libc.TLS, a uintptr, b uintptr) (r int32) {
 	var x, y uint32_t
 	var v1 int32
 	_, _, _ = x, y, v1
-	x = *(*uint32_t)(a)
-	y = *(*uint32_t)(b)
+	x = *(*uint32_t)(__ccgo_ptr(a))
+	y = *(*uint32_t)(__ccgo_ptr(b))
 	if x < y {
 		v1 = -int32(1)
 	} else {
@@ -33630,7 +33629,7 @@ func ws_slot(tls *libc.TLS, pgno uint32_t, cap1 uint32_t) (r uint32_t) {
 	return pgno * uint32(2654435761) & (cap1 - uint32(1))
 }
 
-func ws_hash_rebuild(tls *libc.TLS, lane unsafe.Pointer, cap1 uint32_t) (r int32) {
+func ws_hash_rebuild(tls *libc.TLS, lane uintptr, cap1 uint32_t) (r int32) {
 	var h uintptr
 	var i int32
 	var k uint32_t
@@ -33642,10 +33641,10 @@ func ws_hash_rebuild(tls *libc.TLS, lane unsafe.Pointer, cap1 uint32_t) (r int32
 	libc.Xmemset(tls, h, 0, uint64(cap1)*uint64(4))
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(lane, 8656))) {
+		if !(i < (*mw_lane)(unsafe.Pointer(lane)).Fws_n) {
 			break
 		}
-		k = ws_slot(tls, *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i)*4)), cap1)
+		k = ws_slot(tls, *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i)*4)), cap1)
 		for *(*int32)(__ccgo_ptr(h + uintptr(k)*4)) != 0 {
 			k = (k + uint32(1)) & (cap1 - uint32(1))
 		}
@@ -33655,27 +33654,26 @@ func ws_hash_rebuild(tls *libc.TLS, lane unsafe.Pointer, cap1 uint32_t) (r int32
 		;
 		i = i + 1
 	}
-	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(lane, 8672)))
-	*(*uintptr)(unsafe.Add(lane, 8672)) = h
-	*(*uint32_t)(unsafe.Add(lane, 8680)) = cap1
+	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fws_hash)
+	(*mw_lane)(unsafe.Pointer(lane)).Fws_hash = h
+	(*mw_lane)(unsafe.Pointer(lane)).Fws_hash_cap = cap1
 	return SQLITE_OK
 }
 
-func ws_add(tls *libc.TLS, lane unsafe.Pointer, pgno uint32_t, frame int32) (r int32) {
+func ws_add(tls *libc.TLS, lane uintptr, pgno uint32_t, frame int32) (r int32) {
 	var cap1, hk uint32_t
 	var cap11, i, rc, v2 int32
-	var p, q uintptr
+	var p, q, v4 uintptr
 	var v1 uint32
-	var v4 unsafe.Pointer
 	_, _, _, _, _, _, _, _, _, _ = cap1, cap11, hk, i, p, q, rc, v1, v2, v4
-	if uint32(*(*int32)(unsafe.Add(lane, 8656))+libc.Int32FromInt32(1))*uint32(2) > *(*uint32_t)(unsafe.Add(lane, 8680)) {
-		if *(*uint32_t)(unsafe.Add(lane, 8680)) != 0 {
-			v1 = *(*uint32_t)(unsafe.Add(lane, 8680))
+	if uint32((*mw_lane)(unsafe.Pointer(lane)).Fws_n+libc.Int32FromInt32(1))*uint32(2) > (*mw_lane)(unsafe.Pointer(lane)).Fws_hash_cap {
+		if (*mw_lane)(unsafe.Pointer(lane)).Fws_hash_cap != 0 {
+			v1 = (*mw_lane)(unsafe.Pointer(lane)).Fws_hash_cap
 		} else {
 			v1 = uint32(64)
 		}
 		cap1 = v1
-		for cap1 < uint32(*(*int32)(unsafe.Add(lane, 8656))+libc.Int32FromInt32(1))*uint32(4) {
+		for cap1 < uint32((*mw_lane)(unsafe.Pointer(lane)).Fws_n+libc.Int32FromInt32(1))*uint32(4) {
 			cap1 = cap1 * uint32(2)
 		}
 		rc = ws_hash_rebuild(tls, lane, cap1)
@@ -33683,63 +33681,62 @@ func ws_add(tls *libc.TLS, lane unsafe.Pointer, pgno uint32_t, frame int32) (r i
 			return rc
 		}
 	}
-	hk = ws_slot(tls, pgno, *(*uint32_t)(unsafe.Add(lane, 8680)))
-	for *(*int32)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8672)) + uintptr(hk)*4)) != 0 {
-		i = *(*int32)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8672)) + uintptr(hk)*4)) - int32(1)
-		if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i)*4)) == pgno {
-			*(*int32)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8752)) + uintptr(i)*4)) = frame
+	hk = ws_slot(tls, pgno, (*mw_lane)(unsafe.Pointer(lane)).Fws_hash_cap)
+	for *(*int32)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_hash + uintptr(hk)*4)) != 0 {
+		i = *(*int32)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_hash + uintptr(hk)*4)) - int32(1)
+		if *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i)*4)) == pgno {
+			*(*int32)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_frame + uintptr(i)*4)) = frame
 			return SQLITE_OK
 		}
-		hk = (hk + uint32(1)) & (*(*uint32_t)(unsafe.Add(lane, 8680)) - uint32(1))
+		hk = (hk + uint32(1)) & ((*mw_lane)(unsafe.Pointer(lane)).Fws_hash_cap - uint32(1))
 	}
-	if *(*int32)(unsafe.Add(lane, 8656)) == *(*int32)(unsafe.Add(lane, 8660)) {
-		if *(*int32)(unsafe.Add(lane, 8660)) != 0 {
-			v2 = *(*int32)(unsafe.Add(lane, 8660)) * int32(2)
+	if (*mw_lane)(unsafe.Pointer(lane)).Fws_n == (*mw_lane)(unsafe.Pointer(lane)).Fws_cap {
+		if (*mw_lane)(unsafe.Pointer(lane)).Fws_cap != 0 {
+			v2 = (*mw_lane)(unsafe.Pointer(lane)).Fws_cap * int32(2)
 		} else {
 			v2 = int32(16)
 		}
 		cap11 = v2
-		p = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, *(*uintptr)(unsafe.Add(lane, 8648)), uint64(cap11)*uint64(4))
+		p = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos, uint64(cap11)*uint64(4))
 		if !(p != 0) {
 			return int32(SQLITE_NOMEM)
 		}
-		*(*uintptr)(unsafe.Add(lane, 8648)) = p
-		q = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, *(*uintptr)(unsafe.Add(lane, 8752)), uint64(cap11)*uint64(4))
+		(*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos = p
+		q = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fws_frame, uint64(cap11)*uint64(4))
 		if !(q != 0) {
 			return int32(SQLITE_NOMEM)
 		}
-		*(*uintptr)(unsafe.Add(lane, 8752)) = q
-		*(*int32)(unsafe.Add(lane, 8660)) = cap11
+		(*mw_lane)(unsafe.Pointer(lane)).Fws_frame = q
+		(*mw_lane)(unsafe.Pointer(lane)).Fws_cap = cap11
 	}
-	*(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(*(*int32)(unsafe.Add(lane, 8656)))*4)) = pgno
-	v4 = unsafe.Add(lane, 8656)
-	v2 = *(*int32)(v4)
-	*(*int32)(v4) = *(*int32)(v4) + 1
-	*(*int32)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8752)) + uintptr(v2)*4)) = frame
-	*(*int32)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8672)) + uintptr(hk)*4)) = *(*int32)(unsafe.Add(lane, 8656))
+	*(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr((*mw_lane)(unsafe.Pointer(lane)).Fws_n)*4)) = pgno
+	v4 = lane + 8656
+	v2 = *(*int32)(unsafe.Pointer(v4))
+	*(*int32)(unsafe.Pointer(v4)) = *(*int32)(unsafe.Pointer(v4)) + 1
+	*(*int32)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_frame + uintptr(v2)*4)) = frame
+	*(*int32)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_hash + uintptr(hk)*4)) = (*mw_lane)(unsafe.Pointer(lane)).Fws_n
 	return SQLITE_OK
 }
 
 // C documentation
 //
 //	// Schema cookie (page 1, bytes 40..43) as seen at the lane's snapshot.
-func lane_schema_cookie(tls *libc.TLS, lane unsafe.Pointer) (r uint32_t) {
+func lane_schema_cookie(tls *libc.TLS, lane uintptr) (r uint32_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
-	var f unsafe.Pointer
+	var f, st uintptr
 	var rr int32
-	var st uintptr
 	var _ /* c at bp+0 */ [4]uint8_t
 	_, _, _ = f, rr, st
 	*(*[4]uint8_t)(__ccgo_ptr(bp)) = [4]uint8_t{}
-	st = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore
-	rr = Xmw_store_read(tls, st, uint32(1), *(*uint64_t)(unsafe.Add(lane, 272)), uint32(40), uint32(4), bp)
+	st = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore
+	rr = Xmw_store_read(tls, st, uint32(1), (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch, uint32(40), uint32(4), bp)
 	if rr < 0 {
 		libc.Xmemset(tls, bp, int32(0xFF), uint64(4))
 	} else {
 		if rr == 0 {
-			f = unsafe.Pointer(*(*uintptr)(unsafe.Add(lane, 8)))
-			(*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods)).FxRead})))(tls, *(*uintptr)(unsafe.Add(f, 8)), bp, int32(4), int64(40))
+			f = (*mw_lane)(unsafe.Pointer(lane)).Ffile
+			(*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods)).FxRead})))(tls, (*mw_file)(unsafe.Pointer(f)).Freal1, bp, int32(4), int64(40))
 		}
 	}
 	return uint32((*(*[4]uint8_t)(__ccgo_ptr(bp)))[0])<<libc.Int32FromInt32(24) | uint32((*(*[4]uint8_t)(__ccgo_ptr(bp)))[int32(1)])<<libc.Int32FromInt32(16) | uint32((*(*[4]uint8_t)(__ccgo_ptr(bp)))[int32(2)])<<libc.Int32FromInt32(8) | uint32((*(*[4]uint8_t)(__ccgo_ptr(bp)))[int32(3)])
@@ -33764,7 +33761,7 @@ type bc_op = struct {
 	Fp2   int32
 }
 
-func bc_in(tls *libc.TLS, op uintptr, set unsafe.Pointer, n size_t) (r uint8) {
+func bc_in(tls *libc.TLS, op uintptr, set uintptr, n size_t) (r uint8) {
 	var i size_t
 	_ = i
 	i = uint64(0)
@@ -33772,7 +33769,7 @@ func bc_in(tls *libc.TLS, op uintptr, set unsafe.Pointer, n size_t) (r uint8) {
 		if !(i < n) {
 			break
 		}
-		if libc.Xstrcmp(tls, op, *(*uintptr)(unsafe.Add(set, uintptr(i)*8))) == 0 {
+		if libc.Xstrcmp(tls, op, *(*uintptr)(__ccgo_ptr(set + uintptr(i)*8))) == 0 {
 			return libc.BoolUint8(true1 != 0)
 		}
 		goto _1
@@ -33850,7 +33847,7 @@ func bytecode_is_point(tls *libc.TLS, db uintptr, sql uintptr) (r uint8) {
 			break
 		}
 		op1 = ops + uintptr(i1)*36
-		if bc_in(tls, op1, unsafe.Pointer(&deny), libc.Uint64FromInt64(128)/libc.Uint64FromInt64(8)) != 0 {
+		if bc_in(tls, op1, uintptr(unsafe.Pointer(&deny)), libc.Uint64FromInt64(128)/libc.Uint64FromInt64(8)) != 0 {
 			point = libc.BoolUint8(false1 != 0)
 			break
 		}
@@ -33860,7 +33857,7 @@ func bytecode_is_point(tls *libc.TLS, db uintptr, sql uintptr) (r uint8) {
 				if !(k < n && (*(*bc_op)(__ccgo_ptr(ops + uintptr(k)*36))).Faddr < (*(*bc_op)(__ccgo_ptr(ops + uintptr(i1)*36))).Fp2) {
 					break
 				}
-				if !(bc_in(tls, ops+uintptr(k)*36, unsafe.Pointer(&constop), libc.Uint64FromInt64(248)/libc.Uint64FromInt64(8)) != 0) {
+				if !(bc_in(tls, ops+uintptr(k)*36, uintptr(unsafe.Pointer(&constop)), libc.Uint64FromInt64(248)/libc.Uint64FromInt64(8)) != 0) {
 					point = libc.BoolUint8(false1 != 0)
 					break
 				}
@@ -33922,7 +33919,7 @@ func bytecode_is_point(tls *libc.TLS, db uintptr, sql uintptr) (r uint8) {
 				if !(k3 < j) {
 					break
 				}
-				if !(bc_in(tls, ops+uintptr(k3)*36, unsafe.Pointer(&fkbody), libc.Uint64FromInt64(224)/libc.Uint64FromInt64(8)) != 0) {
+				if !(bc_in(tls, ops+uintptr(k3)*36, uintptr(unsafe.Pointer(&fkbody)), libc.Uint64FromInt64(224)/libc.Uint64FromInt64(8)) != 0) {
 					point = libc.BoolUint8(false1 != 0)
 					break
 				}
@@ -34152,7 +34149,7 @@ _4:
 	return libc.BoolUint8(false1 != 0)
 }
 
-func stmt_is_point(tls *libc.TLS, lane unsafe.Pointer, st uintptr, sql uintptr) (r uint8) {
+func stmt_is_point(tls *libc.TLS, lane uintptr, st uintptr, sql uintptr) (r uint8) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var __atomic_load_ptr, c, head, next, v1, v3, v5, v7 uintptr
@@ -34160,9 +34157,8 @@ func stmt_is_point(tls *libc.TLS, lane unsafe.Pointer, st uintptr, sql uintptr) 
 	var i, slot, v12 int32
 	var point uint8
 	var v10 uint32_t
-	var v13 unsafe.Pointer
 	var _ /* __atomic_load_tmp at bp+0 */ uint32_t
-	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, c, gen, head, i, next, point, slot, v1, v10, v12, v13, v3, v5, v7
+	_, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, c, gen, head, i, next, point, slot, v1, v10, v12, v3, v5, v7
 	v1 = sql
 	for {
 		for int32(*(*int8)(__ccgo_ptr(v1))) == int32(' ') || int32(*(*int8)(__ccgo_ptr(v1))) == int32('\t') || int32(*(*int8)(__ccgo_ptr(v1))) == int32('\n') || int32(*(*int8)(__ccgo_ptr(v1))) == int32('\r') || int32(*(*int8)(__ccgo_ptr(v1))) == int32('\f') {
@@ -34230,10 +34226,10 @@ _4:
 	if (*(*func(*libc.TLS, uintptr, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstrnicmp})))(tls, head, __ccgo_ts+1451, int32(6)) == 0 && has_word(tls, head, __ccgo_ts+1476) != 0 {
 		return libc.BoolUint8(false1 != 0)
 	}
-	c = *(*uintptr)(unsafe.Add(lane, 88))
+	c = (*mw_lane)(unsafe.Pointer(lane)).Frd_cache
 	if !(c != 0) {
 		v1 = (*(*func(*libc.TLS, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmalloc64})))(tls, uint64(RD_CACHE)*libc.Uint64FromInt64(24))
-		*(*uintptr)(unsafe.Add(lane, 88)) = v1
+		(*mw_lane)(unsafe.Pointer(lane)).Frd_cache = v1
 		c = v1
 		if !(c != 0) {
 			return libc.BoolUint8(false1 != 0)
@@ -34241,7 +34237,7 @@ _4:
 		libc.Xmemset(tls, c, 0, uint64(RD_CACHE)*libc.Uint64FromInt64(24))
 	}
 	{
-		__atomic_load_ptr = *(*uintptr)(lane) + 80
+		__atomic_load_ptr = (*mw_lane)(unsafe.Pointer(lane)).Fdb + 80
 		libc.X__atomic_loadUint32(tls, __atomic_load_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 		v10 = *(*uint32_t)(__ccgo_ptr(bp))
 	}
@@ -34271,9 +34267,9 @@ _4:
 	} // (after the lookup: a statement that is repeated pays nothing; one that is new every time is not kept)
 	point = bytecode_is_point(tls, (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st), sql)
 	if slot < 0 {
-		v13 = unsafe.Add(lane, 76)
-		v12 = *(*int32)(v13)
-		*(*int32)(v13) = *(*int32)(v13) + 1
+		v1 = lane + 76
+		v12 = *(*int32)(unsafe.Pointer(v1))
+		*(*int32)(unsafe.Pointer(v1)) = *(*int32)(unsafe.Pointer(v1)) + 1
 		slot = v12 % int32(RD_CACHE)
 	}
 	if !((*(*rd_ent)(__ccgo_ptr(c + uintptr(slot)*24))).Fsql != 0) || libc.Xstrcmp(tls, (*(*rd_ent)(__ccgo_ptr(c + uintptr(slot)*24))).Fsql, sql) != 0 {
@@ -34422,15 +34418,15 @@ _4:
 	return libc.BoolUint8((*(*func(*libc.TLS, uintptr, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstrnicmp})))(tls, sql, __ccgo_ts+1492, int32(6)) == 0 || (*(*func(*libc.TLS, uintptr, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstrnicmp})))(tls, sql, __ccgo_ts+1499, int32(4)) == 0 || (*(*func(*libc.TLS, uintptr, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstrnicmp})))(tls, sql, __ccgo_ts+1504, int32(6)) == 0)
 }
 
-func mw_lane_stmt_note__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, n unsafe.Pointer) {
+func Xmw_lane_stmt_note(tls *libc.TLS, lane uintptr, n uintptr) {
 	var sql, st, v1, v3 uintptr
 	var v5 bool
 	_, _, _, _, _ = sql, st, v1, v3, v5
-	st = *(*uintptr)(unsafe.Add(n, 8))
-	if !(*(*int32)(n) != 0) {
-		if *(*int32)(unsafe.Add(n, 4)) != 0 {
-			*(*uint8)(unsafe.Add(lane, 80)) = libc.BoolUint8(false1 != 0)
-			*(*int32)(unsafe.Add(lane, 104)) = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ftotal_changes})))(tls, (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st))
+	st = (*mw_stmt_note)(unsafe.Pointer(n)).Fstmt
+	if !((*mw_stmt_note)(unsafe.Pointer(n)).Fending != 0) {
+		if (*mw_stmt_note)(unsafe.Pointer(n)).Fautocommit != 0 {
+			(*mw_lane)(unsafe.Pointer(lane)).Frd_dep = libc.BoolUint8(false1 != 0)
+			(*mw_lane)(unsafe.Pointer(lane)).Frd_chg_base = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ftotal_changes})))(tls, (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st))
 		} // (this statement starts a transaction)
 		sql = (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fsql})))(tls, st)
 		if v5 = sql != 0; v5 {
@@ -34465,28 +34461,24 @@ func mw_lane_stmt_note__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, n unsafe.Poi
 		if v5 && (*(*func(*libc.TLS, uintptr, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstrnicmp})))(tls, v3, __ccgo_ts+1511, int32(7)) == 0 {
 			return
 		} // (our own: the bytecode of a statement is looked at from inside the hook)
-		*(*uintptr)(unsafe.Add(lane, 96)) = (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st)
+		(*mw_lane)(unsafe.Pointer(lane)).Frd_db = (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st)
 		if stmt_reads(tls, sql) != 0 || sql != 0 && has_word(tls, sql, __ccgo_ts+1458) != 0 {
-			*(*uint8)(unsafe.Add(lane, 80)) = libc.BoolUint8(true1 != 0)
+			(*mw_lane)(unsafe.Pointer(lane)).Frd_dep = libc.BoolUint8(true1 != 0)
 		} // (REPLACE deletes rows that no change counter counts)
-		*(*uintptr)(unsafe.Add(lane, 64)) = st
-		*(*int32)(unsafe.Add(lane, 72)) = stmt_kind(tls, sql)
-		if *(*int32)(unsafe.Add(lane, 72)) == int32(RD_DML) && !(*(*uint8)(unsafe.Add(lane, 80)) != 0) && !(stmt_is_point(tls, lane, st, sql) != 0) {
-			*(*uint8)(unsafe.Add(lane, 80)) = libc.BoolUint8(true1 != 0)
+		(*mw_lane)(unsafe.Pointer(lane)).Frd_cur = st
+		(*mw_lane)(unsafe.Pointer(lane)).Frd_cur_kind = stmt_kind(tls, sql)
+		if (*mw_lane)(unsafe.Pointer(lane)).Frd_cur_kind == int32(RD_DML) && !((*mw_lane)(unsafe.Pointer(lane)).Frd_dep != 0) && !(stmt_is_point(tls, lane, st, sql) != 0) {
+			(*mw_lane)(unsafe.Pointer(lane)).Frd_dep = libc.BoolUint8(true1 != 0)
 		} // (already known to depend: the answer would change nothing)
 		return
 	}
-	if *(*uintptr)(unsafe.Add(lane, 64)) != st {
+	if (*mw_lane)(unsafe.Pointer(lane)).Frd_cur != st {
 		return
 	} // (also the EXPLAIN of the hook itself)
-	*(*uintptr)(unsafe.Add(lane, 64)) = libc.UintptrFromInt32(0)
-	if *(*int32)(unsafe.Add(lane, 72)) == int32(RD_DML) && !((*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstmt_readonly})))(tls, st) != 0) && (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fchanges})))(tls, (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st)) == 0 {
-		*(*uint8)(unsafe.Add(lane, 80)) = libc.BoolUint8(true1 != 0)
+	(*mw_lane)(unsafe.Pointer(lane)).Frd_cur = libc.UintptrFromInt32(0)
+	if (*mw_lane)(unsafe.Pointer(lane)).Frd_cur_kind == int32(RD_DML) && !((*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstmt_readonly})))(tls, st) != 0) && (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fchanges})))(tls, (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st)) == 0 {
+		(*mw_lane)(unsafe.Pointer(lane)).Frd_dep = libc.BoolUint8(true1 != 0)
 	} // (an UPDATE or DELETE that found nothing has read that the row is absent)
-}
-
-func Xmw_lane_stmt_note(tls *libc.TLS, lane uintptr, n uintptr) {
-	mw_lane_stmt_note__ccgo_gp(tls, unsafe.Pointer(lane), unsafe.Pointer(n))
 }
 
 // C documentation
@@ -34496,30 +34488,30 @@ func Xmw_lane_stmt_note(tls *libc.TLS, lane uintptr, n uintptr) {
 //	// replaces it, and then no statement is seen. A commit happens inside a statement (COMMIT, or the write itself in autocommit mode), and the hook has seen that one if it is the statement that is running
 //	// now on the connection. If it is not, the hook was replaced (at any time: even in the middle of the transaction the statement that commits is not seen): the transaction is treated as one that
 //	// read, no rebase, never a wrong one.
-func mw_lane_reads_unchanged__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, nnet int32) (r uint8) {
+func Xmw_lane_reads_unchanged(tls *libc.TLS, lane uintptr, nnet int32) (r uint8) {
 	var alive uint8
 	var counted int32
 	var st uintptr
 	_, _, _ = alive, counted, st
-	if *(*uint8)(unsafe.Add(lane, 80)) != 0 {
+	if (*mw_lane)(unsafe.Pointer(lane)).Frd_dep != 0 {
 		return libc.BoolUint8(true1 != 0)
 	}
-	if !(*(*uintptr)(unsafe.Add(lane, 64)) != 0) || !(*(*uintptr)(unsafe.Add(lane, 96)) != 0) {
+	if !((*mw_lane)(unsafe.Pointer(lane)).Frd_cur != 0) || !((*mw_lane)(unsafe.Pointer(lane)).Frd_db != 0) {
 		return libc.BoolUint8(true1 != 0)
 	}
 	alive = libc.BoolUint8(false1 != 0)
-	st = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fnext_stmt})))(tls, *(*uintptr)(unsafe.Add(lane, 96)), libc.UintptrFromInt32(0))
+	st = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fnext_stmt})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Frd_db, libc.UintptrFromInt32(0))
 	for {
 		if !(st != 0) {
 			break
 		}
-		if st == *(*uintptr)(unsafe.Add(lane, 64)) && (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstmt_busy})))(tls, st) != 0 {
+		if st == (*mw_lane)(unsafe.Pointer(lane)).Frd_cur && (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstmt_busy})))(tls, st) != 0 {
 			alive = libc.BoolUint8(true1 != 0)
 		}
 		goto _1
 	_1:
 		;
-		st = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fnext_stmt})))(tls, *(*uintptr)(unsafe.Add(lane, 96)), st)
+		st = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fnext_stmt})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Frd_db, st)
 	}
 	if !(alive != 0) {
 		return libc.BoolUint8(true1 != 0)
@@ -34528,38 +34520,33 @@ func mw_lane_reads_unchanged__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, nnet i
 	// row it read (and wrote, as it thought) goes unchecked. The changes that the statements counted (sqlite3_total_changes: the rows of the statements and of the foreign key actions, not the rows that
 	// REPLACE deletes: those transactions are excluded above) must be exactly the net row changes found in the pages: every counted change is then a row that changed, and no row changed twice or back.
 	// (The committing statement itself is not counted yet: an autocommit point statement changes one row, or it would have written no page.)
-	counted = int32(uint32((*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ftotal_changes})))(tls, *(*uintptr)(unsafe.Add(lane, 96)))) - uint32(*(*int32)(unsafe.Add(lane, 104))))
-	if *(*int32)(unsafe.Add(lane, 72)) == int32(RD_DML) {
+	counted = int32(uint32((*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ftotal_changes})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Frd_db)) - uint32((*mw_lane)(unsafe.Pointer(lane)).Frd_chg_base))
+	if (*mw_lane)(unsafe.Pointer(lane)).Frd_cur_kind == int32(RD_DML) {
 		counted = counted + 1
 	}
 	return libc.BoolUint8(counted != nnet)
-}
-
-func Xmw_lane_reads_unchanged(tls *libc.TLS, lane uintptr, nnet int32) uint8 {
-	return mw_lane_reads_unchanged__ccgo_gp(tls, unsafe.Pointer(lane), nnet)
 }
 
 // C documentation
 //
 //	// A conflicting transaction can be rebased (multiwriter_rebase.c: its row changes are replayed at the latest snapshot) only if the connection asked for it (URI mw_rebase=1), it is not itself a
 //	// rebase helper, it is the first commit of its snapshot (a later one would be missing the pages of the earlier one) and it changed no schema (its page 1 carries the snapshot's cookie).
-func lane_can_rebase(tls *libc.TLS, lane unsafe.Pointer, pg1 uintptr, snapshot_cookie uint32_t) (r uint8) {
+func lane_can_rebase(tls *libc.TLS, lane uintptr, pg1 uintptr, snapshot_cookie uint32_t) (r uint8) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var c uint32_t
-	var f unsafe.Pointer
+	var f, st uintptr
 	var hr int32
-	var st uintptr
 	var _ /* h at bp+0 */ [28]uint8_t
 	_, _, _, _ = c, f, hr, st
-	if *(*uint8)(unsafe.Add(lane, 56)) != 0 || !(*(*uint8)(unsafe.Add(lane, 59)) != 0) {
+	if (*mw_lane)(unsafe.Pointer(lane)).Fnorebase != 0 || !((*mw_lane)(unsafe.Pointer(lane)).Frebase_on != 0) {
 		return libc.BoolUint8(false1 != 0)
 	}
-	if *(*int32)(unsafe.Add(lane, 8684)) > 0 {
+	if (*mw_lane)(unsafe.Pointer(lane)).Fcommit_base > 0 {
 		return libc.BoolUint8(false1 != 0)
 	}
-	if *(*int32)(unsafe.Add(lane, 112)) > 0 {
-		*(*int32)(unsafe.Add(lane, 112)) = *(*int32)(unsafe.Add(lane, 112)) - 1
+	if (*mw_lane)(unsafe.Pointer(lane)).Frb_skip > 0 {
+		(*mw_lane)(unsafe.Pointer(lane)).Frb_skip = (*mw_lane)(unsafe.Pointer(lane)).Frb_skip - 1
 		return libc.BoolUint8(false1 != 0)
 	}
 	if pg1 != 0 {
@@ -34570,14 +34557,14 @@ func lane_can_rebase(tls *libc.TLS, lane unsafe.Pointer, pg1 uintptr, snapshot_c
 		// The replay has the row changes only: a change of a field of the header that the application can set (schema format, default cache size, largest root page, text encoding, user_version,
 		// incremental vacuum, application_id: bytes 44..71) would be lost, and the commit reported as done.
 		*(*[28]uint8_t)(__ccgo_ptr(bp)) = [28]uint8_t{}
-		st = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore
-		hr = Xmw_store_read(tls, st, uint32(1), *(*uint64_t)(unsafe.Add(lane, 272)), uint32(44), uint32(28), bp)
+		st = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore
+		hr = Xmw_store_read(tls, st, uint32(1), (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch, uint32(44), uint32(28), bp)
 		if hr < 0 {
 			return libc.BoolUint8(false1 != 0)
 		}
 		if hr == 0 {
-			f = unsafe.Pointer(*(*uintptr)(unsafe.Add(lane, 8)))
-			if (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods)).FxRead})))(tls, *(*uintptr)(unsafe.Add(f, 8)), bp, int32(28), int64(44)) != SQLITE_OK {
+			f = (*mw_lane)(unsafe.Pointer(lane)).Ffile
+			if (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods)).FxRead})))(tls, (*mw_file)(unsafe.Pointer(f)).Freal1, bp, int32(28), int64(44)) != SQLITE_OK {
 				return libc.BoolUint8(false1 != 0)
 			}
 		}
@@ -34594,7 +34581,7 @@ func lane_can_rebase(tls *libc.TLS, lane unsafe.Pointer, pg1 uintptr, snapshot_c
 //	// Consecutive refusals after which a long transaction takes the turn (MW_LONG_STARVE).
 //	// Refusals in a row before a short transaction takes the turn (MW_SHORT_STARVE). With speculative snapshots the turn is given back when the commit is installed, so the next holder does not wait for
 //	// the fsync and the turn costs little: it is taken at the first refusal (appends with the rowid that SQLite picks: 145 -> 7 retries per 100 tx with 24 writers). Without them, and in the processes mode, after 16.
-func short_starve(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
+func short_starve(tls *libc.TLS, lane uintptr) (r int32) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr, __atomic_store_ptr, e, v11 uintptr
@@ -34630,7 +34617,7 @@ _5:
 	if v1 > 0 {
 		v6 = v1
 	} else {
-		if *(*uint8)(unsafe.Add(lane, 57)) != 0 && !((*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fmp != 0) {
+		if (*mw_lane)(unsafe.Pointer(lane)).Fspec_on != 0 && !((*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fmp != 0) {
 			v7 = int32(1)
 		} else {
 			v7 = int32(16)
@@ -34742,13 +34729,12 @@ func lane_publish(tls *libc.TLS, lane uintptr) (r int32) {
 func lane_publish_inner(tls *libc.TLS, lane uintptr) (r int32) {
 	bp := tls.Alloc(2208)
 	defer tls.Free(2208)
-	var __atomic_exchange_ptr, __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, db, imgs, pg1, ro, v4 uintptr
+	var __atomic_exchange_ptr, __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, db, imgs, pg1, ro, w, v4 uintptr
 	var cookie, snap_size uint32_t
 	var d, tp0, tr0, tw0 uint64_t
 	var fs size_t
 	var i, i1, i2, i3, i4, i5, nro, o, rc, rr, v, v1, v6 int32
 	var long_tx, mp_hold, starving, v11 uint8
-	var w unsafe.Pointer
 	var v14 uint64
 	var _ /* __atomic_exchange_tmp at bp+12 */ int32
 	var _ /* __atomic_exchange_val at bp+8 */ int32
@@ -34775,8 +34761,8 @@ func lane_publish_inner(tls *libc.TLS, lane uintptr) (r int32) {
 		}
 		return int32(SQLITE_IOERR)
 	}
-	w = unsafe.Pointer(lane + 408)
-	fs = uint64(*(*int32)(unsafe.Add(w, 24))) + uint64(24)
+	w = lane + 408
+	fs = uint64((*mw_memwal)(unsafe.Pointer(w)).Fpgsz) + uint64(24)
 	imgs = libc.Xmalloc(tls, uint64((*mw_lane)(unsafe.Pointer(lane)).Fws_n)*uint64(8))
 	if !(imgs != 0) {
 		return int32(SQLITE_NOMEM)
@@ -34787,7 +34773,7 @@ func lane_publish_inner(tls *libc.TLS, lane uintptr) (r int32) {
 		if !(i < (*mw_lane)(unsafe.Pointer(lane)).Fws_n) {
 			break
 		}
-		*(*uintptr)(__ccgo_ptr(imgs + uintptr(i)*8)) = *(*uintptr)(w) + uintptr(32) + uintptr(uint64(*(*int32)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_frame + uintptr(i)*4)))*fs) + uintptr(24)
+		*(*uintptr)(__ccgo_ptr(imgs + uintptr(i)*8)) = (*mw_memwal)(unsafe.Pointer(w)).Fbuf + uintptr(32) + uintptr(uint64(*(*int32)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_frame + uintptr(i)*4)))*fs) + uintptr(24)
 		if *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i)*4)) == uint32(1) {
 			pg1 = *(*uintptr)(__ccgo_ptr(imgs + uintptr(i)*8))
 		}
@@ -34808,7 +34794,7 @@ func lane_publish_inner(tls *libc.TLS, lane uintptr) (r int32) {
 		return libc.Int32FromInt32(SQLITE_BUSY) | libc.Int32FromInt32(2)<<libc.Int32FromInt32(8)
 	}
 	snap_size = (*mw_lane)(unsafe.Pointer(lane)).Fdsz_val
-	cookie = lane_schema_cookie(tls, unsafe.Pointer(lane))
+	cookie = lane_schema_cookie(tls, lane)
 	// pages read but not written: mark the write set in the (sorted) bitmap, walk the read list
 	ro = libc.UintptrFromInt32(0)
 	nro = 0
@@ -34955,7 +34941,7 @@ _12:
 				if !(i5 < (*mw_lane)(unsafe.Pointer(lane)).Fws_n) {
 					break
 				}
-				*(*uint64_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fpre_ch + uintptr(i5)*8)) = Xmw_seglog_content_hash(tls, *(*uintptr)(__ccgo_ptr(imgs + uintptr(i5)*8)), uint64(*(*int32)(unsafe.Add(w, 24))))
+				*(*uint64_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fpre_ch + uintptr(i5)*8)) = Xmw_seglog_content_hash(tls, *(*uintptr)(__ccgo_ptr(imgs + uintptr(i5)*8)), uint64((*mw_memwal)(unsafe.Pointer(w)).Fpgsz))
 				goto _18
 			_18:
 				;
@@ -35098,7 +35084,7 @@ _12:
 				if rr != int32(MW_RELOC_NA1) {
 					rc = rr
 				} else {
-					if lane_can_rebase(tls, unsafe.Pointer(lane), pg1, cookie) != 0 {
+					if lane_can_rebase(tls, lane, pg1, cookie) != 0 {
 						// 2. Physical conflict only on pages that it wrote (mw_rebase=1): discard its pages and replay its row changes at the latest snapshot; stock SQLite regenerates the pages.
 						rc = Xmw_lane_rebase(tls, lane, imgs, cookie, bp+2136)
 						if rc == SQLITE_OK {
@@ -35150,7 +35136,7 @@ _12:
 		if long_tx != 0 {
 			v1 = long_starve(tls)
 		} else {
-			v1 = short_starve(tls, unsafe.Pointer(lane))
+			v1 = short_starve(tls, lane)
 		}
 		starving = libc.BoolUint8((*mw_lane)(unsafe.Pointer(lane)).Fconsec_aborts >= v1) // (a long transaction that lost twice in a row takes the turn and keeps it for hot_credit*16 transactions: FIFO queue, bounded tail)
 		if !((*mw_lane)(unsafe.Pointer(lane)).Fnorebase != 0) && rc != int32(MW_CONFLICT_SCHEMA1) && rc != int32(MW_CONFLICT_READ1) && starving != 0 {
@@ -35189,12 +35175,11 @@ func lane_commit_frame(tls *libc.TLS, lane uintptr, k int32, dbsize uint32_t) (r
 	var cap1, dup, i, i1, i2, i3, j, j1, k1, nn, no, rc, rc1 int32
 	var ce uint64_t
 	var fs, off size_t
-	var p, pe, t, v2 uintptr
-	var w unsafe.Pointer
+	var p, pe, t, w, v2 uintptr
 	var _ /* tb at bp+0 */ [64]pe_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = cap1, ce, dup, fs, i, i1, i2, i3, j, j1, k1, nn, no, off, p, pe, rc, rc1, t, w, v2
-	w = unsafe.Pointer(lane + 408)
-	fs = uint64(*(*int32)(unsafe.Add(w, 24))) + uint64(24)
+	w = lane + 408
+	fs = uint64((*mw_memwal)(unsafe.Pointer(w)).Fpgsz) + uint64(24)
 	if (*mw_lane)(unsafe.Pointer(lane)).Fws_hash_cap > uint32(4096) && uint32((*mw_lane)(unsafe.Pointer(lane)).Fws_n)*uint32(16) < (*mw_lane)(unsafe.Pointer(lane)).Fws_hash_cap {
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fws_hash)
 		(*mw_lane)(unsafe.Pointer(lane)).Fws_hash = libc.UintptrFromInt32(0)
@@ -35215,10 +35200,10 @@ func lane_commit_frame(tls *libc.TLS, lane uintptr, k int32, dbsize uint32_t) (r
 			break
 		}
 		off = uint64(32) + uint64(i)*fs
-		if off+fs > *(*size_t)(unsafe.Add(w, 8)) {
+		if off+fs > (*mw_memwal)(unsafe.Pointer(w)).Fsize {
 			return int32(SQLITE_IOERR)
 		}
-		rc = ws_add(tls, unsafe.Pointer(lane), be321(tls, unsafe.Pointer(*(*uintptr)(w)+uintptr(off))), i)
+		rc = ws_add(tls, lane, be321(tls, (*mw_memwal)(unsafe.Pointer(w)).Fbuf+uintptr(off)), i)
 		if rc != SQLITE_OK {
 			return rc
 		}
@@ -35227,7 +35212,7 @@ func lane_commit_frame(tls *libc.TLS, lane uintptr, k int32, dbsize uint32_t) (r
 		;
 		i = i + 1
 	}
-	*(*uint8)(unsafe.Add(w, 28)) = libc.BoolUint8(true1 != 0)
+	(*mw_memwal)(unsafe.Pointer(w)).Fcommit_seen = libc.BoolUint8(true1 != 0)
 	(*mw_lane)(unsafe.Pointer(lane)).Ftx.Fws_pages = uint32((*mw_lane)(unsafe.Pointer(lane)).Fws_n)
 	(*mw_lane)(unsafe.Pointer(lane)).Ftx.Fstate = int32(MW_TX_PREPARED)
 	rc1 = lane_publish(tls, lane)
@@ -35348,23 +35333,23 @@ func wal_close(tls *libc.TLS, pf uintptr) (r int32) {
 
 func wal_read(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64) (r int32) {
 	var avail, take size_t
-	var w unsafe.Pointer
+	var w uintptr
 	var v1 uint64
 	_, _, _, _ = avail, take, w, v1
-	w = unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Flane + 408)
+	w = (*mw_file)(unsafe.Pointer(pf)).Flane + 408
 	Xmw_ev(tls, int32(MW_EV_READ), pf, off, int64(n), int32(1))
-	if uint64(off) >= *(*size_t)(unsafe.Add(w, 8)) {
+	if uint64(off) >= (*mw_memwal)(unsafe.Pointer(w)).Fsize {
 		libc.Xmemset(tls, buf, 0, uint64(n))
 		return libc.Int32FromInt32(SQLITE_IOERR) | libc.Int32FromInt32(2)<<libc.Int32FromInt32(8)
 	}
-	avail = *(*size_t)(unsafe.Add(w, 8)) - uint64(off)
+	avail = (*mw_memwal)(unsafe.Pointer(w)).Fsize - uint64(off)
 	if avail < uint64(n) {
 		v1 = avail
 	} else {
 		v1 = uint64(n)
 	}
 	take = v1
-	libc.Xmemcpy(tls, buf, *(*uintptr)(w)+uintptr(off), take)
+	libc.Xmemcpy(tls, buf, (*mw_memwal)(unsafe.Pointer(w)).Fbuf+uintptr(off), take)
 	if take < uint64(n) {
 		libc.Xmemset(tls, buf+uintptr(take), 0, uint64(n)-take)
 		return libc.Int32FromInt32(SQLITE_IOERR) | libc.Int32FromInt32(2)<<libc.Int32FromInt32(8)
@@ -35375,18 +35360,17 @@ func wal_read(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64
 func wal_write(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64) (r int32) {
 	var cap1, end size_t
 	var k int32
-	var lane, p uintptr
+	var lane, p, w uintptr
 	var ntrunc uint32_t
-	var w unsafe.Pointer
 	var v1 uint64
 	_, _, _, _, _, _, _, _ = cap1, end, k, lane, ntrunc, p, w, v1
 	lane = (*mw_file)(unsafe.Pointer(pf)).Flane
-	w = unsafe.Pointer(lane + 408)
+	w = lane + 408
 	Xmw_ev(tls, int32(MW_EV_WRITE), pf, off, int64(n), int32(1))
 	end = uint64(off) + uint64(n)
-	if end > *(*size_t)(unsafe.Add(w, 16)) {
-		if *(*size_t)(unsafe.Add(w, 16)) != 0 {
-			v1 = *(*size_t)(unsafe.Add(w, 16))
+	if end > (*mw_memwal)(unsafe.Pointer(w)).Fcap1 {
+		if (*mw_memwal)(unsafe.Pointer(w)).Fcap1 != 0 {
+			v1 = (*mw_memwal)(unsafe.Pointer(w)).Fcap1
 		} else {
 			v1 = uint64(65536)
 		}
@@ -35394,52 +35378,48 @@ func wal_write(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int6
 		for cap1 < end {
 			cap1 = cap1 * uint64(2)
 		}
-		p = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, *(*uintptr)(w), cap1)
+		p = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, (*mw_memwal)(unsafe.Pointer(w)).Fbuf, cap1)
 		if !(p != 0) {
 			return int32(SQLITE_NOMEM)
 		}
-		*(*uintptr)(w) = p
-		*(*size_t)(unsafe.Add(w, 16)) = cap1
+		(*mw_memwal)(unsafe.Pointer(w)).Fbuf = p
+		(*mw_memwal)(unsafe.Pointer(w)).Fcap1 = cap1
 	}
-	libc.Xmemcpy(tls, *(*uintptr)(w)+uintptr(off), buf, uint64(n))
-	if end > *(*size_t)(unsafe.Add(w, 8)) {
-		*(*size_t)(unsafe.Add(w, 8)) = end
+	libc.Xmemcpy(tls, (*mw_memwal)(unsafe.Pointer(w)).Fbuf+uintptr(off), buf, uint64(n))
+	if end > (*mw_memwal)(unsafe.Pointer(w)).Fsize {
+		(*mw_memwal)(unsafe.Pointer(w)).Fsize = end
 	}
 	// WAL layout: 32-byte header, then frames of (24-byte header + page). SQLite writes the
 	// header and the page of a frame with two calls (walWriteOneFrame); the page write ends it.
 	if off == 0 && n == int32(32) {
-		*(*int32)(unsafe.Add(w, 24)) = int32(be321(tls, unsafe.Pointer(*(*uintptr)(w)+libc.UintptrFromInt32(8))))
+		(*mw_memwal)(unsafe.Pointer(w)).Fpgsz = int32(be321(tls, (*mw_memwal)(unsafe.Pointer(w)).Fbuf+uintptr(8)))
 		return SQLITE_OK
 	}
 	if n == int32(24) {
 		return SQLITE_OK
 	} // frame header, or checksum rewrite of one
-	if *(*uint8)(unsafe.Add(w, 28)) != 0 && *(*int32)(unsafe.Add(w, 24)) != 0 && n < *(*int32)(unsafe.Add(w, 24)) {
+	if (*mw_memwal)(unsafe.Pointer(w)).Fcommit_seen != 0 && (*mw_memwal)(unsafe.Pointer(w)).Fpgsz != 0 && n < (*mw_memwal)(unsafe.Pointer(w)).Fpgsz {
 		return SQLITE_OK
 	} // (padding after the commit frame: a device that is not power-safe makes SQLite pad the WAL to a sector boundary with a frame header and part of a page; a VFS stacked over this one can say so)
-	if *(*int32)(unsafe.Add(w, 24)) == 0 || n != *(*int32)(unsafe.Add(w, 24)) || off < int64(32) || (uint64(off)-uint64(32))%(uint64(*(*int32)(unsafe.Add(w, 24)))+uint64(24)) != uint64(24) {
+	if (*mw_memwal)(unsafe.Pointer(w)).Fpgsz == 0 || n != (*mw_memwal)(unsafe.Pointer(w)).Fpgsz || off < int64(32) || (uint64(off)-uint64(32))%(uint64((*mw_memwal)(unsafe.Pointer(w)).Fpgsz)+uint64(24)) != uint64(24) {
 		return libc.Int32FromInt32(SQLITE_IOERR) | libc.Int32FromInt32(3)<<libc.Int32FromInt32(8)
 	} // unexpected layout: fail loudly
-	k = int32((uint64(off) - libc.Uint64FromInt32(32)) / (uint64(*(*int32)(unsafe.Add(w, 24))) + libc.Uint64FromInt32(24)))
-	ntrunc = be321(tls, unsafe.Pointer(*(*uintptr)(w)+libc.UintptrFromInt32(32)+uintptr(uint64(k)*(uint64(*(*int32)(unsafe.Add(w, 24)))+libc.Uint64FromInt32(24)))+libc.UintptrFromInt32(4)))
+	k = int32((uint64(off) - libc.Uint64FromInt32(32)) / (uint64((*mw_memwal)(unsafe.Pointer(w)).Fpgsz) + libc.Uint64FromInt32(24)))
+	ntrunc = be321(tls, (*mw_memwal)(unsafe.Pointer(w)).Fbuf+uintptr(32)+uintptr(uint64(k)*(uint64((*mw_memwal)(unsafe.Pointer(w)).Fpgsz)+uint64(24)))+uintptr(4))
 	if ntrunc != uint32(0) {
 		return lane_commit_frame(tls, lane, k, ntrunc)
 	} // commit frame complete
 	return SQLITE_OK
 }
 
-func wal_truncate__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, size sqlite3_int64) (r int32) {
-	var w unsafe.Pointer
+func wal_truncate(tls *libc.TLS, pf uintptr, size sqlite3_int64) (r int32) {
+	var w uintptr
 	_ = w
-	w = unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 24)) + 408)
-	if uint64(size) < *(*size_t)(unsafe.Add(w, 8)) {
-		*(*size_t)(unsafe.Add(w, 8)) = uint64(size)
+	w = (*mw_file)(unsafe.Pointer(pf)).Flane + 408
+	if uint64(size) < (*mw_memwal)(unsafe.Pointer(w)).Fsize {
+		(*mw_memwal)(unsafe.Pointer(w)).Fsize = uint64(size)
 	}
 	return SQLITE_OK
-}
-
-func wal_truncate(tls *libc.TLS, pf uintptr, size sqlite3_int64) int32 {
-	return wal_truncate__ccgo_gp(tls, unsafe.Pointer(pf), size)
 }
 
 func wal_sync(tls *libc.TLS, pf uintptr, flags int32) (r int32) {
@@ -35447,57 +35427,33 @@ func wal_sync(tls *libc.TLS, pf uintptr, flags int32) (r int32) {
 	return SQLITE_OK
 }
 
-func wal_filesize__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, size unsafe.Pointer) (r int32) {
-	*(*sqlite3_int64)(size) = int64((*mw_lane)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 24)))).Fwal.Fsize)
+func wal_filesize(tls *libc.TLS, pf uintptr, size uintptr) (r int32) {
+	*(*sqlite3_int64)(__ccgo_ptr(size)) = int64((*mw_lane)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Flane)).Fwal.Fsize)
 	return SQLITE_OK
 }
 
-func wal_filesize(tls *libc.TLS, pf uintptr, size uintptr) int32 {
-	return wal_filesize__ccgo_gp(tls, unsafe.Pointer(pf), unsafe.Pointer(size))
-}
-
-func wal_nolock__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, l int32) (r int32) {
+func wal_nolock(tls *libc.TLS, pf uintptr, l int32) (r int32) {
 	return SQLITE_OK
 }
 
-func wal_nolock(tls *libc.TLS, pf uintptr, l int32) int32 {
-	return wal_nolock__ccgo_gp(tls, unsafe.Pointer(pf), l)
-}
-
-func wal_check_reserved__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, out unsafe.Pointer) (r int32) {
-	*(*int32)(out) = 0
+func wal_check_reserved(tls *libc.TLS, pf uintptr, out uintptr) (r int32) {
+	*(*int32)(__ccgo_ptr(out)) = 0
 	return SQLITE_OK
 }
 
-func wal_check_reserved(tls *libc.TLS, pf uintptr, out uintptr) int32 {
-	return wal_check_reserved__ccgo_gp(tls, unsafe.Pointer(pf), unsafe.Pointer(out))
-}
-
-func wal_file_control__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, op int32, arg unsafe.Pointer) (r int32) {
+func wal_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) (r int32) {
 	return int32(SQLITE_NOTFOUND)
 }
 
-func wal_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) int32 {
-	return wal_file_control__ccgo_gp(tls, unsafe.Pointer(pf), op, unsafe.Pointer(arg))
-}
-
-func wal_sector_size__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer) (r int32) {
+func wal_sector_size(tls *libc.TLS, pf uintptr) (r int32) {
 	return int32(512)
 }
 
-func wal_sector_size(tls *libc.TLS, pf uintptr) int32 {
-	return wal_sector_size__ccgo_gp(tls, unsafe.Pointer(pf))
-}
-
-func wal_device_char__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer) (r int32) {
+func wal_device_char(tls *libc.TLS, pf uintptr) (r int32) {
 	return 0
 }
 
-func wal_device_char(tls *libc.TLS, pf uintptr) int32 {
-	return wal_device_char__ccgo_gp(tls, unsafe.Pointer(pf))
-}
-
-func mw_lane_open_wal__ccgo_gp(tls *libc.TLS, f unsafe.Pointer, name uintptr) (r int32) {
+func Xmw_lane_open_wal(tls *libc.TLS, f uintptr, name uintptr) (r int32) {
 	var lane uintptr
 	var pn size_t
 	_, _ = lane, pn
@@ -35509,16 +35465,12 @@ func mw_lane_open_wal__ccgo_gp(tls *libc.TLS, f unsafe.Pointer, name uintptr) (r
 	if libc.Xstrncmp(tls, name, (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fpath, pn) != 0 || libc.Xstrcmp(tls, name+uintptr(pn), __ccgo_ts+893) != 0 {
 		return int32(SQLITE_CANTOPEN)
 	} // not the lane we think
-	*(*uintptr)(unsafe.Add(f, 24)) = lane
-	*(*int32)(unsafe.Add(f, 32)) = int32(1)
+	(*mw_file)(unsafe.Pointer(f)).Flane = lane
+	(*mw_file)(unsafe.Pointer(f)).Fis_wal = int32(1)
 	(*mw_lane)(unsafe.Pointer(lane)).Fwal_bound = libc.BoolUint8(true1 != 0)
 	(*mw_lane)(unsafe.Pointer(lane)).Fwal.Fsize = uint64(0)
-	*(*uintptr)(f) = uintptr(unsafe.Pointer(&lane_wal_io))
+	(*mw_file)(unsafe.Pointer(f)).Fbase.FpMethods = uintptr(unsafe.Pointer(&lane_wal_io))
 	return SQLITE_OK
-}
-
-func Xmw_lane_open_wal(tls *libc.TLS, f uintptr, name uintptr) int32 {
-	return mw_lane_open_wal__ccgo_gp(tls, unsafe.Pointer(f), name)
 }
 
 // MARK: - lane reset -
@@ -35528,20 +35480,16 @@ func Xmw_lane_open_wal(tls *libc.TLS, f uintptr, name uintptr) int32 {
 //	// Header copies live at bytes 0..95 of the first wal-index region. An all-zero header has
 //	// isInit == 0, which SQLite treats as "malformed": it takes the (private) write lock, runs
 //	// walIndexRecover over the (now empty) WAL and reports changed=1 => page cache reset.
-func mw_lane_reset__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, keep_header uint8) {
-	*(*int32)(unsafe.Add(lane, 8684)) = 0
-	*(*int32)(unsafe.Add(lane, 8696)) = 0
-	*(*uint8)(unsafe.Add(lane, 8744)) = libc.BoolUint8(false1 != 0)
-	*(*size_t)(unsafe.Add(lane, 416)) = uint64(0)
-	*(*uint8)(unsafe.Add(lane, 436)) = libc.BoolUint8(false1 != 0)
-	*(*int32)(unsafe.Add(lane, 432)) = 0
-	if !(keep_header != 0) && *(*int32)(unsafe.Add(lane, 8640)) > 0 && *(*uintptr)(unsafe.Add(lane, 448)) != 0 {
-		libc.Xmemset(tls, *(*uintptr)(unsafe.Add(lane, 448)), 0, uint64(96))
-	}
-}
-
 func Xmw_lane_reset(tls *libc.TLS, lane uintptr, keep_header uint8) {
-	mw_lane_reset__ccgo_gp(tls, unsafe.Pointer(lane), keep_header)
+	(*mw_lane)(unsafe.Pointer(lane)).Fcommit_base = 0
+	(*mw_lane)(unsafe.Pointer(lane)).Fown_n = 0
+	(*mw_lane)(unsafe.Pointer(lane)).Fpoisoned = libc.BoolUint8(false1 != 0)
+	(*mw_lane)(unsafe.Pointer(lane)).Fwal.Fsize = uint64(0)
+	(*mw_lane)(unsafe.Pointer(lane)).Fwal.Fcommit_seen = libc.BoolUint8(false1 != 0)
+	(*mw_lane)(unsafe.Pointer(lane)).Fwal.Fpgsz = 0
+	if !(keep_header != 0) && (*mw_lane)(unsafe.Pointer(lane)).Fnshm > 0 && *(*uintptr)(__ccgo_ptr(lane + 448)) != 0 {
+		libc.Xmemset(tls, *(*uintptr)(__ccgo_ptr(lane + 448)), 0, uint64(96))
+	}
 }
 
 // C documentation
@@ -35549,38 +35497,34 @@ func Xmw_lane_reset(tls *libc.TLS, lane uintptr, keep_header uint8) {
 //	// A connection that ran one big transaction kept what it grew to for as long as it lived (the buffer of the frames, the lists of pages: 66 MB of heap after a transaction of 600000 rows and 50
 //	// small ones, for each connection that ever did that). What is above these sizes is given back when the next snapshot begins, with nothing in use; below them a connection keeps its buffers
 //	// (they are what makes the small transactions cheap).
-func mw_lane_trim__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
-	if *(*size_t)(unsafe.Add(lane, 416)) == uint64(0) && *(*size_t)(unsafe.Add(lane, 424)) > libc.Uint64FromInt32(16)<<libc.Int32FromInt32(20) {
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(lane, 408)))
-		*(*uintptr)(unsafe.Add(lane, 408)) = libc.UintptrFromInt32(0)
-		*(*size_t)(unsafe.Add(lane, 424)) = uint64(0)
-	}
-	if *(*int32)(unsafe.Add(lane, 8656)) == 0 && *(*int32)(unsafe.Add(lane, 8660)) > int32(MW_TRIM_LIST) {
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(lane, 8648)))
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(lane, 8752)))
-		*(*uintptr)(unsafe.Add(lane, 8648)) = libc.UintptrFromInt32(0)
-		*(*uintptr)(unsafe.Add(lane, 8752)) = libc.UintptrFromInt32(0)
-		*(*int32)(unsafe.Add(lane, 8660)) = 0
-	}
-	if *(*int32)(unsafe.Add(lane, 8696)) == 0 && *(*int32)(unsafe.Add(lane, 8700)) > int32(MW_TRIM_LIST) {
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(lane, 8688)))
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(lane, 8712)))
-		*(*uintptr)(unsafe.Add(lane, 8688)) = libc.UintptrFromInt32(0)
-		*(*uintptr)(unsafe.Add(lane, 8712)) = libc.UintptrFromInt32(0)
-		*(*int32)(unsafe.Add(lane, 8700)) = 0
-	}
-	if *(*int32)(unsafe.Add(lane, 48)) == 0 && !(*(*uint8)(unsafe.Add(lane, 240)) != 0) && (*(*int32)(unsafe.Add(lane, 52)) > int32(MW_TRIM_LIST) || *(*size_t)(unsafe.Add(lane, 32)) > libc.Uint64FromInt32(4)<<libc.Int32FromInt32(20)) { // (the bytes are all zero when nothing is in the list)
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(lane, 40)))
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(lane, 24)))
-		*(*uintptr)(unsafe.Add(lane, 40)) = libc.UintptrFromInt32(0)
-		*(*uintptr)(unsafe.Add(lane, 24)) = libc.UintptrFromInt32(0)
-		*(*int32)(unsafe.Add(lane, 52)) = 0
-		*(*size_t)(unsafe.Add(lane, 32)) = uint64(0)
-	}
-}
-
 func Xmw_lane_trim(tls *libc.TLS, lane uintptr) {
-	mw_lane_trim__ccgo_gp(tls, unsafe.Pointer(lane))
+	if (*mw_lane)(unsafe.Pointer(lane)).Fwal.Fsize == uint64(0) && (*mw_lane)(unsafe.Pointer(lane)).Fwal.Fcap1 > libc.Uint64FromInt32(16)<<libc.Int32FromInt32(20) {
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fwal.Fbuf)
+		(*mw_lane)(unsafe.Pointer(lane)).Fwal.Fbuf = libc.UintptrFromInt32(0)
+		(*mw_lane)(unsafe.Pointer(lane)).Fwal.Fcap1 = uint64(0)
+	}
+	if (*mw_lane)(unsafe.Pointer(lane)).Fws_n == 0 && (*mw_lane)(unsafe.Pointer(lane)).Fws_cap > int32(MW_TRIM_LIST) {
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos)
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fws_frame)
+		(*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos = libc.UintptrFromInt32(0)
+		(*mw_lane)(unsafe.Pointer(lane)).Fws_frame = libc.UintptrFromInt32(0)
+		(*mw_lane)(unsafe.Pointer(lane)).Fws_cap = 0
+	}
+	if (*mw_lane)(unsafe.Pointer(lane)).Fown_n == 0 && (*mw_lane)(unsafe.Pointer(lane)).Fown_cap > int32(MW_TRIM_LIST) {
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fown_pg)
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Fown_ep)
+		(*mw_lane)(unsafe.Pointer(lane)).Fown_pg = libc.UintptrFromInt32(0)
+		(*mw_lane)(unsafe.Pointer(lane)).Fown_ep = libc.UintptrFromInt32(0)
+		(*mw_lane)(unsafe.Pointer(lane)).Fown_cap = 0
+	}
+	if (*mw_lane)(unsafe.Pointer(lane)).Frs_n == 0 && !((*mw_lane)(unsafe.Pointer(lane)).Frs_overflow != 0) && ((*mw_lane)(unsafe.Pointer(lane)).Frs_cap > int32(MW_TRIM_LIST) || (*mw_lane)(unsafe.Pointer(lane)).Frs_bits_cap > libc.Uint64FromInt32(4)<<libc.Int32FromInt32(20)) { // (the bytes are all zero when nothing is in the list)
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Frs_list)
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Frs_bits)
+		(*mw_lane)(unsafe.Pointer(lane)).Frs_list = libc.UintptrFromInt32(0)
+		(*mw_lane)(unsafe.Pointer(lane)).Frs_bits = libc.UintptrFromInt32(0)
+		(*mw_lane)(unsafe.Pointer(lane)).Frs_cap = 0
+		(*mw_lane)(unsafe.Pointer(lane)).Frs_bits_cap = uint64(0)
+	}
 }
 
 func Xmw_lane_free(tls *libc.TLS, lane uintptr) {
@@ -35640,16 +35584,15 @@ func Xmw_lane_free(tls *libc.TLS, lane uintptr) {
 //	// Read set: every page fetched through xRead during the snapshot (page 1 excluded: its schema cookie is
 //	// validated separately, and it changes with every file growth). Complete because each transaction
 //	// starts with a cold page cache (see the header comment).
-func rs_mark(tls *libc.TLS, lane unsafe.Pointer, pgno uint32_t) {
+func rs_mark(tls *libc.TLS, lane uintptr, pgno uint32_t) {
 	var cap1 size_t
 	var cap11, v2 int32
-	var p, p1 uintptr
+	var p, p1, v4 uintptr
 	var v1 uint64
-	var v4 unsafe.Pointer
 	_, _, _, _, _, _, _ = cap1, cap11, p, p1, v1, v2, v4
-	if uint64(pgno) >= *(*size_t)(unsafe.Add(lane, 32)) {
-		if *(*size_t)(unsafe.Add(lane, 32)) != 0 {
-			v1 = *(*size_t)(unsafe.Add(lane, 32))
+	if uint64(pgno) >= (*mw_lane)(unsafe.Pointer(lane)).Frs_bits_cap {
+		if (*mw_lane)(unsafe.Pointer(lane)).Frs_bits_cap != 0 {
+			v1 = (*mw_lane)(unsafe.Pointer(lane)).Frs_bits_cap
 		} else {
 			v1 = uint64(4096)
 		}
@@ -35657,41 +35600,41 @@ func rs_mark(tls *libc.TLS, lane unsafe.Pointer, pgno uint32_t) {
 		for cap1 <= uint64(pgno) {
 			cap1 = cap1 * uint64(2)
 		}
-		p = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, *(*uintptr)(unsafe.Add(lane, 24)), cap1)
+		p = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Frs_bits, cap1)
 		if !(p != 0) {
-			*(*uint8)(unsafe.Add(lane, 240)) = libc.BoolUint8(true1 != 0)
+			(*mw_lane)(unsafe.Pointer(lane)).Frs_overflow = libc.BoolUint8(true1 != 0)
 			return
 		} // cannot track: the commit fails with SQLITE_NOMEM
-		libc.Xmemset(tls, p+uintptr(*(*size_t)(unsafe.Add(lane, 32))), 0, cap1-*(*size_t)(unsafe.Add(lane, 32)))
-		*(*uintptr)(unsafe.Add(lane, 24)) = p
-		*(*size_t)(unsafe.Add(lane, 32)) = cap1
+		libc.Xmemset(tls, p+uintptr((*mw_lane)(unsafe.Pointer(lane)).Frs_bits_cap), 0, cap1-(*mw_lane)(unsafe.Pointer(lane)).Frs_bits_cap)
+		(*mw_lane)(unsafe.Pointer(lane)).Frs_bits = p
+		(*mw_lane)(unsafe.Pointer(lane)).Frs_bits_cap = cap1
 	}
-	if *(*uint8_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 24)) + uintptr(pgno))) != 0 {
+	if *(*uint8_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Frs_bits + uintptr(pgno))) != 0 {
 		return
 	}
-	if *(*int32)(unsafe.Add(lane, 48)) == *(*int32)(unsafe.Add(lane, 52)) {
-		if *(*int32)(unsafe.Add(lane, 52)) != 0 {
-			v2 = *(*int32)(unsafe.Add(lane, 52)) * int32(2)
+	if (*mw_lane)(unsafe.Pointer(lane)).Frs_n == (*mw_lane)(unsafe.Pointer(lane)).Frs_cap {
+		if (*mw_lane)(unsafe.Pointer(lane)).Frs_cap != 0 {
+			v2 = (*mw_lane)(unsafe.Pointer(lane)).Frs_cap * int32(2)
 		} else {
 			v2 = int32(64)
 		}
 		cap11 = v2
-		p1 = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, *(*uintptr)(unsafe.Add(lane, 40)), uint64(cap11)*uint64(4))
+		p1 = (*(*func(*libc.TLS, uintptr, sqlite3_uint64) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frealloc64})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Frs_list, uint64(cap11)*uint64(4))
 		if !(p1 != 0) {
-			*(*uint8)(unsafe.Add(lane, 240)) = libc.BoolUint8(true1 != 0)
+			(*mw_lane)(unsafe.Pointer(lane)).Frs_overflow = libc.BoolUint8(true1 != 0)
 			return
 		}
-		*(*uintptr)(unsafe.Add(lane, 40)) = p1
-		*(*int32)(unsafe.Add(lane, 52)) = cap11
+		(*mw_lane)(unsafe.Pointer(lane)).Frs_list = p1
+		(*mw_lane)(unsafe.Pointer(lane)).Frs_cap = cap11
 	}
-	*(*uint8_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 24)) + uintptr(pgno))) = uint8(1)
-	v4 = unsafe.Add(lane, 48)
-	v2 = *(*int32)(v4)
-	*(*int32)(v4) = *(*int32)(v4) + 1
-	*(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 40)) + uintptr(v2)*4)) = pgno
+	*(*uint8_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Frs_bits + uintptr(pgno))) = uint8(1)
+	v4 = lane + 48
+	v2 = *(*int32)(unsafe.Pointer(v4))
+	*(*int32)(unsafe.Pointer(v4)) = *(*int32)(unsafe.Pointer(v4)) + 1
+	*(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Frs_list + uintptr(v2)*4)) = pgno
 }
 
-func lane_snapshot(tls *libc.TLS, lane unsafe.Pointer) (r uint64_t) {
+func lane_snapshot(tls *libc.TLS, lane uintptr) (r uint64_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr, v2 uintptr
@@ -35699,10 +35642,10 @@ func lane_snapshot(tls *libc.TLS, lane unsafe.Pointer) (r uint64_t) {
 	var v3, v6 uint64_t
 	var _ /* __atomic_load_tmp at bp+0 */ uint64_t
 	_, _, _, _, _, _ = __atomic_load_ptr, v1, v2, v3, v5, v6
-	if *(*uint8)(unsafe.Add(lane, 378)) != 0 {
-		v1 = *(*uint64_t)(unsafe.Add(lane, 272))
+	if (*mw_lane)(unsafe.Pointer(lane)).Fsnapshot_held != 0 {
+		v1 = (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch
 	} else {
-		v2 = *(*uintptr)(lane)
+		v2 = (*mw_lane)(unsafe.Pointer(lane)).Fdb
 		if (*mw_db)(unsafe.Pointer(v2)).Fmp_req != 0 {
 			v5 = Xmw_shared_visible_epoch(tls, v2)
 		} else {
@@ -35740,7 +35683,7 @@ func lm_read(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64)
 	mw_tls_lane_set(tls, lane)
 	Xmw_ev(tls, int32(MW_EV_READ), pf, off, int64(n), int32(2))
 	st = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore
-	snap = lane_snapshot(tls, unsafe.Pointer(lane))
+	snap = lane_snapshot(tls, lane)
 	if v2 = (*mw_lane)(unsafe.Pointer(lane)).Fspec != 0; v2 {
 		{
 			__atomic_load_ptr1 = (*mw_lane)(unsafe.Pointer(lane)).Fdb + 11160
@@ -35762,7 +35705,7 @@ func lm_read(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64)
 			take = uint32(remaining)
 		}
 		if (*mw_lane)(unsafe.Pointer(lane)).Freadcheck != 0 && (*mw_lane)(unsafe.Pointer(lane)).Fsnapshot_held != 0 && pgno != uint32(1) {
-			rs_mark(tls, unsafe.Pointer(lane), pgno)
+			rs_mark(tls, lane, pgno)
 		}
 		sr = Xmw_store_read(tls, st, pgno, snap, poff, take, dst)
 		if sr < 0 {
@@ -35805,51 +35748,35 @@ func lm_read(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64)
 	return SQLITE_OK
 }
 
-func lm_write__ccgo_gp(tls *libc.TLS, pf uintptr, buf unsafe.Pointer, n int32, off sqlite3_int64) (r int32) {
+func lm_write(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64) (r int32) {
 	Xmw_ev(tls, int32(MW_EV_WRITE), pf, off, int64(n), int32(2)) // swallowed: only the compactor writes the real file
 	return SQLITE_OK
 }
 
-func lm_write(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64) int32 {
-	return lm_write__ccgo_gp(tls, pf, unsafe.Pointer(buf), n, off)
-}
-
-func lm_truncate__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, size sqlite3_int64) (r int32) {
+func lm_truncate(tls *libc.TLS, pf uintptr, size sqlite3_int64) (r int32) {
 	return SQLITE_OK
 }
 
-func lm_truncate(tls *libc.TLS, pf uintptr, size sqlite3_int64) int32 {
-	return lm_truncate__ccgo_gp(tls, unsafe.Pointer(pf), size)
-}
-
-func lm_sync__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, flags int32) (r int32) {
+func lm_sync(tls *libc.TLS, pf uintptr, flags int32) (r int32) {
 	return SQLITE_OK
 }
 
-func lm_sync(tls *libc.TLS, pf uintptr, flags int32) int32 {
-	return lm_sync__ccgo_gp(tls, unsafe.Pointer(pf), flags)
-}
-
-func lm_filesize__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, size unsafe.Pointer) (r int32) {
+func lm_filesize(tls *libc.TLS, pf uintptr, size uintptr) (r int32) {
 	var lane uintptr
 	var pages uint32_t
 	var snap uint64_t
 	_, _, _ = lane, pages, snap
-	lane = *(*uintptr)(unsafe.Add(pf, 24))
+	lane = (*mw_file)(unsafe.Pointer(pf)).Flane
 	mw_tls_lane_set(tls, lane)
-	snap = lane_snapshot(tls, unsafe.Pointer(lane))
+	snap = lane_snapshot(tls, lane)
 	if !((*mw_lane)(unsafe.Pointer(lane)).Fdsz_valid != 0) || (*mw_lane)(unsafe.Pointer(lane)).Fdsz_epoch != snap {
 		(*mw_lane)(unsafe.Pointer(lane)).Fdsz_val = Xmw_store_dbsize(tls, (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore, snap)
 		(*mw_lane)(unsafe.Pointer(lane)).Fdsz_epoch = snap
 		(*mw_lane)(unsafe.Pointer(lane)).Fdsz_valid = libc.BoolUint8(true1 != 0)
 	}
 	pages = (*mw_lane)(unsafe.Pointer(lane)).Fdsz_val
-	*(*sqlite3_int64)(size) = int64(pages) * int64((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore)).Fpgsz)
+	*(*sqlite3_int64)(__ccgo_ptr(size)) = int64(pages) * int64((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore)).Fpgsz)
 	return SQLITE_OK
-}
-
-func lm_filesize(tls *libc.TLS, pf uintptr, size uintptr) int32 {
-	return lm_filesize__ccgo_gp(tls, unsafe.Pointer(pf), unsafe.Pointer(size))
 }
 
 // C documentation
@@ -35873,13 +35800,9 @@ func lm_unlock(tls *libc.TLS, pf uintptr, l int32) (r int32) {
 	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer(pass_io)).FxUnlock})))(tls, pf, l)
 }
 
-func lm_check_reserved__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, out unsafe.Pointer) (r int32) {
-	*(*int32)(out) = 0
+func lm_check_reserved(tls *libc.TLS, pf uintptr, out uintptr) (r int32) {
+	*(*int32)(__ccgo_ptr(out)) = 0
 	return SQLITE_OK
-}
-
-func lm_check_reserved(tls *libc.TLS, pf uintptr, out uintptr) int32 {
-	return lm_check_reserved__ccgo_gp(tls, unsafe.Pointer(pf), unsafe.Pointer(out))
 }
 
 // C documentation
@@ -35913,9 +35836,8 @@ func pragma_is(tls *libc.TLS, name uintptr, want uintptr) (r int32) {
 func lm_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) (r1 int32) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
-	var az, ws unsafe.Pointer
+	var az, lane, name, r, val, ws uintptr
 	var base, i, lv, v2, v3 int32
-	var lane, name, r, val uintptr
 	var n uint32
 	_, _, _, _, _, _, _, _, _, _, _, _ = az, base, i, lane, lv, n, name, r, val, ws, v2, v3
 	{
@@ -35934,14 +35856,14 @@ func lm_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) (r1 int32
 			goto _1
 		}
 		if op == int32(MW_FCNTL_WRITESET1) {
-			ws = unsafe.Pointer(arg)
-			*(*int32)(unsafe.Add(ws, 12)) = (*mw_lane)(unsafe.Pointer(lane)).Fws_n
+			ws = arg
+			(*mw_writeset)(unsafe.Pointer(ws)).Fn = (*mw_lane)(unsafe.Pointer(lane)).Fws_n
 			i = 0
 			for {
-				if !(i < (*mw_lane)(unsafe.Pointer(lane)).Fws_n && i < *(*int32)(unsafe.Add(ws, 8))) {
+				if !(i < (*mw_lane)(unsafe.Pointer(lane)).Fws_n && i < (*mw_writeset)(unsafe.Pointer(ws)).Fcap1) {
 					break
 				}
-				*(*uint32_t)(__ccgo_ptr(*(*uintptr)(ws) + uintptr(i)*4)) = *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i)*4))
+				*(*uint32_t)(__ccgo_ptr((*mw_writeset)(unsafe.Pointer(ws)).Fpgnos + uintptr(i)*4)) = *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i)*4))
 				goto _2
 			_2:
 				;
@@ -35956,7 +35878,7 @@ func lm_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) (r1 int32
 			goto _1
 		}
 		if op == int32(MW_FCNTL_STMT1) {
-			mw_lane_stmt_note__ccgo_gp(tls, unsafe.Pointer(lane), unsafe.Pointer(arg))
+			Xmw_lane_stmt_note(tls, lane, arg)
 			r1 = SQLITE_OK
 			goto _1
 		}
@@ -36002,21 +35924,21 @@ func lm_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) (r1 int32
 			goto _1
 		} // we never grow the real file from a lane
 		if op == int32(SQLITE_FCNTL_PRAGMA) {
-			az = unsafe.Pointer(arg)
-			name = *(*uintptr)(unsafe.Add(az, 8))
-			val = *(*uintptr)(unsafe.Add(az, 16))
+			az = arg
+			name = *(*uintptr)(__ccgo_ptr(az + 1*8))
+			val = *(*uintptr)(__ccgo_ptr(az + 2*8))
 			if pragma_is(tls, name, __ccgo_ts+1719) != 0 && val != 0 && (*(*func(*libc.TLS, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstricmp})))(tls, val, __ccgo_ts+1732) != 0 {
-				*(*uintptr)(az) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+1736, libc.VaList(bp+8, val))
+				*(*uintptr)(__ccgo_ptr(az)) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+1736, libc.VaList(bp+8, val))
 				r1 = int32(SQLITE_ERROR)
 				goto _1
 			}
 			if pragma_is(tls, name, __ccgo_ts+1793) != 0 && val != 0 && (*(*func(*libc.TLS, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstricmp})))(tls, val, __ccgo_ts+1806) == 0 {
-				*(*uintptr)(az) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+1816, 0)
+				*(*uintptr)(__ccgo_ptr(az)) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+1816, 0)
 				r1 = int32(SQLITE_ERROR)
 				goto _1
 			}
 			if pragma_is(tls, name, __ccgo_ts+1869) != 0 && val != 0 && !(auto_vacuum_is_none(tls, val) != 0) {
-				*(*uintptr)(az) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+1881, libc.VaList(bp+8, val))
+				*(*uintptr)(__ccgo_ptr(az)) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+1881, libc.VaList(bp+8, val))
 				r1 = int32(SQLITE_ERROR)
 				goto _1
 			}
@@ -36068,7 +35990,7 @@ func lm_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) (r1 int32
 				goto _1
 			}
 			if pragma_is(tls, name, __ccgo_ts+1969) != 0 && val != 0 {
-				*(*uintptr)(az) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+82, 0)
+				*(*uintptr)(__ccgo_ptr(az)) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+82, 0)
 				r1 = SQLITE_OK
 				goto _1
 			} // normalised to 0
@@ -36139,22 +36061,14 @@ func lm_shm_unmap(tls *libc.TLS, pf uintptr, del int32) (r int32) {
 	return SQLITE_OK // regions are freed with the lane
 }
 
-func lm_fetch__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, off sqlite3_int64, n int32, pp unsafe.Pointer) (r int32) {
-	*(*uintptr)(pp) = libc.UintptrFromInt32(0)
+func lm_fetch(tls *libc.TLS, pf uintptr, off sqlite3_int64, n int32, pp uintptr) (r int32) {
+	*(*uintptr)(__ccgo_ptr(pp)) = libc.UintptrFromInt32(0)
 	return SQLITE_OK
-}
-
-func lm_fetch(tls *libc.TLS, pf uintptr, off sqlite3_int64, n int32, pp uintptr) int32 {
-	return lm_fetch__ccgo_gp(tls, unsafe.Pointer(pf), off, n, unsafe.Pointer(pp))
 }
 
 // no mmap
-func lm_unfetch__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, off sqlite3_int64, p unsafe.Pointer) (r int32) {
+func lm_unfetch(tls *libc.TLS, pf uintptr, off sqlite3_int64, p uintptr) (r int32) {
 	return SQLITE_OK
-}
-
-func lm_unfetch(tls *libc.TLS, pf uintptr, off sqlite3_int64, p uintptr) int32 {
-	return lm_unfetch__ccgo_gp(tls, unsafe.Pointer(pf), off, unsafe.Pointer(p))
 }
 
 func Xmw_lane_methods_init(tls *libc.TLS, pass uintptr) {
@@ -36775,7 +36689,7 @@ func Xmw_io_fault_calls(tls *libc.TLS) (r int32) {
 	return v1
 }
 
-func mw_io_fault__ccgo_gp(tls *libc.TLS, kind int32, partial unsafe.Pointer) (r int32) {
+func Xmw_io_fault(tls *libc.TLS, kind int32, partial uintptr) (r int32) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_store_ptr uintptr
@@ -36834,7 +36748,7 @@ func mw_io_fault__ccgo_gp(tls *libc.TLS, kind int32, partial unsafe.Pointer) (r 
 		*(*int32)(__ccgo_ptr(bp + 16)) = int32(1)
 		libc.X__atomic_storeInt32(tls, __atomic_store_ptr, bp+16, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	}
-	if v8 = partial != nil; v8 {
+	if v8 = partial != 0; v8 {
 		{
 			__atomic_load_ptr4 = uintptr(unsafe.Pointer(&io_short))
 			libc.X__atomic_loadInt32(tls, __atomic_load_ptr4, bp+20, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -36842,7 +36756,7 @@ func mw_io_fault__ccgo_gp(tls *libc.TLS, kind int32, partial unsafe.Pointer) (r 
 		}
 	}
 	if v8 && v1 != 0 {
-		*(*size_t)(partial) = uint64(1)
+		*(*size_t)(__ccgo_ptr(partial)) = uint64(1)
 	}
 	if kind == int32(MW_IO_MAP) {
 		v1 = int32(ENOMEM)
@@ -36855,10 +36769,6 @@ func mw_io_fault__ccgo_gp(tls *libc.TLS, kind int32, partial unsafe.Pointer) (r 
 		v1 = v2
 	}
 	return v1
-}
-
-func Xmw_io_fault(tls *libc.TLS, kind int32, partial uintptr) int32 {
-	return mw_io_fault__ccgo_gp(tls, kind, unsafe.Pointer(partial))
 }
 
 // MARK: - checksums and I/O helpers -
@@ -36904,9 +36814,8 @@ func fnv64(tls *libc.TLS, h uint64_t, p uintptr, n size_t) (r uint64_t) {
 func sync_dir_of(tls *libc.TLS, path uintptr) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
-	var a, b, dir, v1, v2, v4 uintptr
+	var a, b, dir, sl, v1, v2, v4 uintptr
 	var fd1 int32
-	var sl unsafe.Pointer
 	_, _, _, _, _, _, _, _ = a, b, dir, fd1, sl, v1, v2, v4
 	dir = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+783, libc.VaList(bp+8, path))
 	if !(dir != 0) {
@@ -36923,12 +36832,12 @@ func sync_dir_of(tls *libc.TLS, path uintptr) {
 	v2 = v4
 	goto _3
 _3:
-	sl = unsafe.Pointer(v2)
-	if sl != nil {
-		if uintptr(sl) == dir {
-			*(*int8)(unsafe.Add(sl, 1)) = 0
+	sl = v2
+	if sl != 0 {
+		if sl == dir {
+			*(*int8)(__ccgo_ptr(sl + 1)) = 0
 		} else {
-			*(*int8)(sl) = 0
+			*(*int8)(__ccgo_ptr(sl)) = 0
 		}
 	} else {
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, dir)
@@ -36973,7 +36882,7 @@ func pwrite_all(tls *libc.TLS, fd1 int32, buf uintptr, n1 size_t, off1 off_t) (r
 			v8 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v8 != 0 {
-			v7 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_WRITE), unsafe.Pointer(bp+8))
+			v7 = Xmw_io_fault(tls, int32(MW_IO_WRITE), bp+8)
 		} else {
 			v7 = 0
 		}
@@ -37041,7 +36950,7 @@ func pread_all(tls *libc.TLS, fd1 int32, buf uintptr, n1 size_t, off1 off_t) (r1
 			v4 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v4 != 0 {
-			v3 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_READ), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v3 = Xmw_io_fault(tls, int32(MW_IO_READ), libc.UintptrFromInt32(0))
 		} else {
 			v3 = 0
 		}
@@ -37083,7 +36992,7 @@ func hdr_cksum(tls *libc.TLS, h unsafe.Pointer) (r uint64_t) {
 	return fnv64(tls, uint64(1469598103934665603), bp, uint64(64))
 }
 
-func hdr_write(tls *libc.TLS, db unsafe.Pointer, pgsz uint32_t, base uint64_t, salt uint64_t) (r int32) {
+func hdr_write(tls *libc.TLS, db uintptr, pgsz uint32_t, base uint64_t, salt uint64_t) (r int32) {
 	bp := tls.Alloc(80)
 	defer tls.Free(80)
 	var __atomic_load_ptr uintptr
@@ -37100,7 +37009,7 @@ func hdr_write(tls *libc.TLS, db unsafe.Pointer, pgsz uint32_t, base uint64_t, s
 	(*(*log_hdr)(__ccgo_ptr(bp + 8))).Fbase_epoch = base
 	(*(*log_hdr)(__ccgo_ptr(bp + 8))).Fsalt = salt
 	(*(*log_hdr)(__ccgo_ptr(bp + 8))).Fcksum = hdr_cksum(tls, __ccgo_ptr(bp+8))
-	rc = pwrite_all(tls, *(*int32)(unsafe.Add(db, 312)), bp+8, uint64(64), 0)
+	rc = pwrite_all(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd, bp+8, uint64(64), 0)
 	if v9 = rc == SQLITE_OK; v9 {
 		{
 			__atomic_load_ptr = uintptr(unsafe.Pointer(&Xmw_io_armed))
@@ -37108,7 +37017,7 @@ func hdr_write(tls *libc.TLS, db unsafe.Pointer, pgsz uint32_t, base uint64_t, s
 			v4 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v4 != 0 {
-			v3 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_SYNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v3 = Xmw_io_fault(tls, int32(MW_IO_SYNC), libc.UintptrFromInt32(0))
 		} else {
 			v3 = 0
 		}
@@ -37121,7 +37030,7 @@ func hdr_write(tls *libc.TLS, db unsafe.Pointer, pgsz uint32_t, base uint64_t, s
 			v5 = -int32(1)
 			goto _6
 		}
-		v7 = Xmw_win_fsync(tls, *(*int32)(unsafe.Add(db, 312)))
+		v7 = Xmw_win_fsync(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd)
 		goto _8
 	_8:
 		v5 = v7
@@ -37146,34 +37055,33 @@ func rec_cksum(tls *libc.TLS, salt uint64_t, h unsafe.Pointer, body uintptr, bod
 	return fnv64(tls, x, body, body_len)
 }
 
-func mw_recovered_ext_add__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t, ext uintptr, len1 uint32_t) (r int32) {
-	var c, n uintptr
+func Xmw_recovered_ext_add(tls *libc.TLS, db uintptr, epoch uint64_t, ext uintptr, len1 uint32_t) (r int32) {
+	var c, n, v3 uintptr
 	var nc, v1 int32
-	var v3 unsafe.Pointer
 	_, _, _, _, _ = c, n, nc, v1, v3
-	if *(*int32)(unsafe.Add(db, 328)) == *(*int32)(unsafe.Add(db, 332)) {
-		if *(*int32)(unsafe.Add(db, 332)) != 0 {
-			v1 = *(*int32)(unsafe.Add(db, 332)) * int32(2)
+	if (*mw_db)(unsafe.Pointer(db)).Fnrext == (*mw_db)(unsafe.Pointer(db)).Fcaprext {
+		if (*mw_db)(unsafe.Pointer(db)).Fcaprext != 0 {
+			v1 = (*mw_db)(unsafe.Pointer(db)).Fcaprext * int32(2)
 		} else {
 			v1 = int32(16)
 		}
 		nc = v1
-		n = libc.Xrealloc(tls, *(*uintptr)(unsafe.Add(db, 320)), uint64(nc)*uint64(24))
+		n = libc.Xrealloc(tls, (*mw_db)(unsafe.Pointer(db)).Frext, uint64(nc)*uint64(24))
 		if !(n != 0) {
 			return int32(SQLITE_NOMEM)
 		}
-		*(*uintptr)(unsafe.Add(db, 320)) = n
-		*(*int32)(unsafe.Add(db, 332)) = nc
+		(*mw_db)(unsafe.Pointer(db)).Frext = n
+		(*mw_db)(unsafe.Pointer(db)).Fcaprext = nc
 	}
 	c = libc.Xmalloc(tls, uint64(len1))
 	if !(c != 0) {
 		return int32(SQLITE_NOMEM)
 	}
 	libc.Xmemcpy(tls, c, ext, uint64(len1))
-	v3 = unsafe.Add(db, 328)
-	v1 = *(*int32)(v3)
-	*(*int32)(v3) = *(*int32)(v3) + 1
-	*(*mw_rext)(__ccgo_ptr(*(*uintptr)(unsafe.Add(db, 320)) + uintptr(v1)*24)) = mw_rext{
+	v3 = db + 328
+	v1 = *(*int32)(unsafe.Pointer(v3))
+	*(*int32)(unsafe.Pointer(v3)) = *(*int32)(unsafe.Pointer(v3)) + 1
+	*(*mw_rext)(__ccgo_ptr((*mw_db)(unsafe.Pointer(db)).Frext + uintptr(v1)*24)) = mw_rext{
 		Fepoch: epoch,
 		Fdata:  c,
 		Flen1:  len1,
@@ -37181,16 +37089,8 @@ func mw_recovered_ext_add__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, epoch uint6
 	return SQLITE_OK
 }
 
-func Xmw_recovered_ext_add(tls *libc.TLS, db uintptr, epoch uint64_t, ext uintptr, len1 uint32_t) int32 {
-	return mw_recovered_ext_add__ccgo_gp(tls, unsafe.Pointer(db), epoch, ext, len1)
-}
-
-func mw_log_record_size__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, n int32, ext_len uint32_t) (r uint64_t) {
-	return uint64(REC_HDR_SIZE) + uint64(n)*(uint64(4)+uint64((*mw_store)(unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 40)))).Fpgsz)) + uint64(ext_len)
-}
-
-func Xmw_log_record_size(tls *libc.TLS, db uintptr, n int32, ext_len uint32_t) uint64_t {
-	return mw_log_record_size__ccgo_gp(tls, unsafe.Pointer(db), n, ext_len)
+func Xmw_log_record_size(tls *libc.TLS, db uintptr, n int32, ext_len uint32_t) (r uint64_t) {
+	return uint64(REC_HDR_SIZE) + uint64(n)*(uint64(4)+uint64((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fstore)).Fpgsz)) + uint64(ext_len)
 }
 
 // MARK: - open / recovery -
@@ -37199,7 +37099,7 @@ func Xmw_log_record_size(tls *libc.TLS, db uintptr, n int32, ext_len uint32_t) u
 //
 //	// Replays the valid, contiguous prefix of the log's records newer than `base` into `st` (and collects their metadata extensions in db->rext). *off_out: where the prefix ends,
 //	// *last_out: the epoch of its last record.
-func log_replay(tls *libc.TLS, db unsafe.Pointer, st uintptr, pgsz int32, base uint64_t, limit uint64_t, last_out unsafe.Pointer, off_out unsafe.Pointer) (r int32) {
+func log_replay(tls *libc.TLS, db uintptr, st uintptr, pgsz int32, base uint64_t, limit uint64_t, last_out unsafe.Pointer, off_out unsafe.Pointer) (r int32) {
 	bp := tls.Alloc(96)
 	defer tls.Free(96)
 	var body, rec_cap size_t
@@ -37218,7 +37118,7 @@ func log_replay(tls *libc.TLS, db unsafe.Pointer, st uintptr, pgsz int32, base u
 	rec_cap = uint64(0)
 	buf = libc.UintptrFromInt32(0)
 	rc = SQLITE_OK
-	if mw_win_fstat(tls, *(*int32)(unsafe.Add(db, 312)), bp) == 0 {
+	if mw_win_fstat(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd, bp) == 0 {
 		v1 = uint64((*(*stat)(__ccgo_ptr(bp))).Fst_size)
 	} else {
 		v1 = uint64(0xffffffffffffffff)
@@ -37228,7 +37128,7 @@ func log_replay(tls *libc.TLS, db unsafe.Pointer, st uintptr, pgsz int32, base u
 		if uint64(off) >= limit {
 			break
 		}
-		prc = pread_all(tls, *(*int32)(unsafe.Add(db, 312)), bp+56, uint64(40), off)
+		prc = pread_all(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd, bp+56, uint64(40), off)
 		if prc == libc.Int32FromInt32(SQLITE_IOERR)|libc.Int32FromInt32(2)<<libc.Int32FromInt32(8) {
 			break
 		}
@@ -37252,7 +37152,7 @@ func log_replay(tls *libc.TLS, db unsafe.Pointer, st uintptr, pgsz int32, base u
 			buf = nb
 			rec_cap = body
 		}
-		prc1 = pread_all(tls, *(*int32)(unsafe.Add(db, 312)), buf, body, off+int64(REC_HDR_SIZE))
+		prc1 = pread_all(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd, buf, body, off+int64(REC_HDR_SIZE))
 		if prc1 == libc.Int32FromInt32(SQLITE_IOERR)|libc.Int32FromInt32(2)<<libc.Int32FromInt32(8) {
 			break
 		}
@@ -37260,7 +37160,7 @@ func log_replay(tls *libc.TLS, db unsafe.Pointer, st uintptr, pgsz int32, base u
 			rc = prc1
 			break
 		}
-		if (*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fcksum != rec_cksum(tls, *(*uint64_t)(unsafe.Add(db, 336)), __ccgo_ptr(bp+56), buf, body) {
+		if (*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fcksum != rec_cksum(tls, (*mw_db)(unsafe.Pointer(db)).Flog_salt, __ccgo_ptr(bp+56), buf, body) {
 			break
 		} // torn / stale
 		if prev_epoch != 0 && (*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fepoch != prev_epoch+uint64(1) {
@@ -37297,7 +37197,7 @@ func log_replay(tls *libc.TLS, db unsafe.Pointer, st uintptr, pgsz int32, base u
 				(*(*mw_sizerec)(__ccgo_ptr((*mw_store)(unsafe.Pointer(st)).Fsizes + uintptr((*mw_store)(unsafe.Pointer(st)).Fnsizes-int32(1))*24))).Flog_off = uint64(off)
 			}
 			if rc == SQLITE_OK && (*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fext_len != 0 {
-				rc = mw_recovered_ext_add__ccgo_gp(tls, db, (*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fepoch, buf+uintptr(uint64((*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fnpages)*(uint64(4)+uint64(pgsz))), (*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fext_len)
+				rc = Xmw_recovered_ext_add(tls, db, (*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fepoch, buf+uintptr(uint64((*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fnpages)*(uint64(4)+uint64(pgsz))), (*(*rec_hdr)(__ccgo_ptr(bp + 56))).Fext_len)
 			}
 			libc.Xfree(tls, pgnos)
 			libc.Xfree(tls, imgs)
@@ -37394,7 +37294,7 @@ _3:
 			v6 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v6 != 0 {
-			v5 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_TRUNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v5 = Xmw_io_fault(tls, int32(MW_IO_TRUNC), libc.UintptrFromInt32(0))
 		} else {
 			v5 = 0
 		}
@@ -37413,7 +37313,7 @@ _3:
 		if v7 != 0 {
 			return int32(SQLITE_IOERR)
 		}
-		rc = hdr_write(tls, unsafe.Pointer(db), uint32(pgsz), base, (*mw_db)(unsafe.Pointer(db)).Flog_salt)
+		rc = hdr_write(tls, db, uint32(pgsz), base, (*mw_db)(unsafe.Pointer(db)).Flog_salt)
 		if rc != SQLITE_OK {
 			return rc
 		}
@@ -37449,7 +37349,7 @@ _3:
 	limit = uint64(0xffffffffffffffff)
 	last = base
 	off = int64(LOG_HDR_SIZE)
-	rc1 = log_replay(tls, unsafe.Pointer(db), st, pgsz, base, limit, unsafe.Pointer(&last), unsafe.Pointer(&off))
+	rc1 = log_replay(tls, db, st, pgsz, base, limit, unsafe.Pointer(&last), unsafe.Pointer(&off))
 	if rc1 != SQLITE_OK {
 		return rc1
 	}
@@ -37460,7 +37360,7 @@ _3:
 			v6 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v6 != 0 {
-			v5 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_TRUNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v5 = Xmw_io_fault(tls, int32(MW_IO_TRUNC), libc.UintptrFromInt32(0))
 		} else {
 			v5 = 0
 		}
@@ -37485,7 +37385,7 @@ _3:
 			v6 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v6 != 0 {
-			v5 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_SYNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v5 = Xmw_io_fault(tls, int32(MW_IO_SYNC), libc.UintptrFromInt32(0))
 		} else {
 			v5 = 0
 		}
@@ -37529,15 +37429,15 @@ _3:
 	return SQLITE_OK
 }
 
-func log_unmap(tls *libc.TLS, db unsafe.Pointer) {
-	if !(*(*uintptr)(unsafe.Add(db, 352)) != 0) {
+func log_unmap(tls *libc.TLS, db uintptr) {
+	if !((*mw_db)(unsafe.Pointer(db)).Flogmap != 0) {
 		return
 	}
-	Xmw_win_munmap(tls, *(*uintptr)(unsafe.Add(db, 352)), libc.Uint64FromUint64(1)<<libc.Int32FromInt32(30))
-	*(*uintptr)(unsafe.Add(db, 352)) = libc.UintptrFromInt32(0)
+	Xmw_win_munmap(tls, (*mw_db)(unsafe.Pointer(db)).Flogmap, libc.Uint64FromUint64(1)<<libc.Int32FromInt32(30))
+	(*mw_db)(unsafe.Pointer(db)).Flogmap = libc.UintptrFromInt32(0)
 }
 
-func log_mapped(tls *libc.TLS, db unsafe.Pointer, m uintptr) {
+func log_mapped(tls *libc.TLS, db uintptr, m uintptr) {
 	var v1 uintptr
 	_ = v1
 	if m == uintptr(-libc.Int32FromInt32(1)) {
@@ -37545,31 +37445,27 @@ func log_mapped(tls *libc.TLS, db unsafe.Pointer, m uintptr) {
 	} else {
 		v1 = m
 	}
-	*(*uintptr)(unsafe.Add(db, 352)) = v1
-}
-
-func mw_log_close__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, remove_file uint8) {
-	log_unmap(tls, db)
-	if *(*int32)(unsafe.Add(db, 312)) >= 0 {
-		Xmw_win_flock(tls, *(*int32)(unsafe.Add(db, 312)), int32(LOCK_UN))
-		mw_win_close(tls, *(*int32)(unsafe.Add(db, 312)))
-		*(*int32)(unsafe.Add(db, 312)) = -int32(1)
-	}
-	if remove_file != 0 && *(*uintptr)(unsafe.Add(db, 304)) != 0 {
-		Xmw_win_unlink(tls, *(*uintptr)(unsafe.Add(db, 304)))
-	}
-	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, *(*uintptr)(unsafe.Add(db, 304)))
-	*(*uintptr)(unsafe.Add(db, 304)) = libc.UintptrFromInt32(0)
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(db, 488)))
-	*(*uintptr)(unsafe.Add(db, 488)) = libc.UintptrFromInt32(0)
-	if *(*uintptr)(unsafe.Add(db, 416)) != 0 {
-		Xmw_win_munmap(tls, *(*uintptr)(unsafe.Add(db, 416)), *(*uint64_t)(unsafe.Add(db, 424)))
-		*(*uintptr)(unsafe.Add(db, 416)) = libc.UintptrFromInt32(0)
-	}
+	(*mw_db)(unsafe.Pointer(db)).Flogmap = v1
 }
 
 func Xmw_log_close(tls *libc.TLS, db uintptr, remove_file uint8) {
-	mw_log_close__ccgo_gp(tls, unsafe.Pointer(db), remove_file)
+	log_unmap(tls, db)
+	if (*mw_db)(unsafe.Pointer(db)).Flogfd >= 0 {
+		Xmw_win_flock(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd, int32(LOCK_UN))
+		mw_win_close(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd)
+		(*mw_db)(unsafe.Pointer(db)).Flogfd = -int32(1)
+	}
+	if remove_file != 0 && (*mw_db)(unsafe.Pointer(db)).Flogpath != 0 {
+		Xmw_win_unlink(tls, (*mw_db)(unsafe.Pointer(db)).Flogpath)
+	}
+	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, (*mw_db)(unsafe.Pointer(db)).Flogpath)
+	(*mw_db)(unsafe.Pointer(db)).Flogpath = libc.UintptrFromInt32(0)
+	libc.Xfree(tls, (*mw_db)(unsafe.Pointer(db)).Fwritten_pending)
+	(*mw_db)(unsafe.Pointer(db)).Fwritten_pending = libc.UintptrFromInt32(0)
+	if (*mw_db)(unsafe.Pointer(db)).Fstage_buf != 0 {
+		Xmw_win_munmap(tls, (*mw_db)(unsafe.Pointer(db)).Fstage_buf, (*mw_db)(unsafe.Pointer(db)).Fstage_r)
+		(*mw_db)(unsafe.Pointer(db)).Fstage_buf = libc.UintptrFromInt32(0)
+	}
 }
 
 // C documentation
@@ -37677,7 +37573,7 @@ func Xmw_db_recover(tls *libc.TLS, db uintptr) (r int32) {
 		v5 = *(*int32)(__ccgo_ptr(bp))
 	}
 	if v5 != 0 {
-		v3 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_TRUNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+		v3 = Xmw_io_fault(tls, int32(MW_IO_TRUNC), libc.UintptrFromInt32(0))
 	} else {
 		v3 = 0
 	}
@@ -37702,7 +37598,7 @@ _14:
 		v5 = *(*int32)(__ccgo_ptr(bp))
 	}
 	if v5 != 0 {
-		v3 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_SYNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+		v3 = Xmw_io_fault(tls, int32(MW_IO_SYNC), libc.UintptrFromInt32(0))
 	} else {
 		v3 = 0
 	}
@@ -37747,7 +37643,7 @@ _20:
 	(*mw_db)(unsafe.Pointer(db)).Fnrext = 0
 	last = (*mw_db)(unsafe.Pointer(db)).Fbase_epoch
 	off = int64(LOG_HDR_SIZE)
-	rc = log_replay(tls, unsafe.Pointer(db), nst, (*mw_store)(unsafe.Pointer(old)).Fpgsz, (*mw_db)(unsafe.Pointer(db)).Fbase_epoch, E, unsafe.Pointer(&last), unsafe.Pointer(&off))
+	rc = log_replay(tls, db, nst, (*mw_store)(unsafe.Pointer(old)).Fpgsz, (*mw_db)(unsafe.Pointer(db)).Fbase_epoch, E, unsafe.Pointer(&last), unsafe.Pointer(&off))
 	if rc != SQLITE_OK || last != V || uint64(off) != E {
 		Xmw_store_free(tls, nst)
 		nst = libc.UintptrFromInt32(0)
@@ -37821,7 +37717,7 @@ func Xmw_log_remap(tls *libc.TLS, db uintptr) {
 	_, _, _, _, _, _, _, _ = __atomic_load_ptr, e, m, v1, v2, v4, v5, v6
 	(*mw_db)(unsafe.Pointer(db)).Flogsync_off = uint64(0)
 	(*mw_db)(unsafe.Pointer(db)).Flogsync_low1 = uint64(0)
-	log_unmap(tls, unsafe.Pointer(db))
+	log_unmap(tls, db)
 	if mw_win_fstat(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd, bp+8) == 0 {
 		v1 = uint64((*(*stat)(__ccgo_ptr(bp + 8))).Fst_size)
 	} else {
@@ -37829,7 +37725,7 @@ func Xmw_log_remap(tls *libc.TLS, db uintptr) {
 	}
 	(*mw_db)(unsafe.Pointer(db)).Flogfile_size = v1
 	if !((*mw_db)(unsafe.Pointer(db)).Fmp != 0) {
-		log_mapped(tls, unsafe.Pointer(db), uintptr(-libc.Int32FromInt32(1)))
+		log_mapped(tls, db, uintptr(-libc.Int32FromInt32(1)))
 		return
 	}
 	{
@@ -37838,7 +37734,7 @@ func Xmw_log_remap(tls *libc.TLS, db uintptr) {
 		v5 = *(*int32)(__ccgo_ptr(bp))
 	}
 	if v5 != 0 {
-		v4 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_MAP), unsafe.Pointer(libc.UintptrFromInt32(0)))
+		v4 = Xmw_io_fault(tls, int32(MW_IO_MAP), libc.UintptrFromInt32(0))
 	} else {
 		v4 = 0
 	}
@@ -37855,7 +37751,7 @@ _3:
 	goto _7
 _7: // (no mapping of the log of one process: the file with a mapped view cannot be truncated, which compaction does; it is written with pwritev and read with pread)
 	m = v6
-	log_mapped(tls, unsafe.Pointer(db), m)
+	log_mapped(tls, db, m)
 	Xmw_log_reserve_space(tls, db)
 }
 
@@ -37961,7 +37857,7 @@ func Xmw_log_ensure_room(tls *libc.TLS, db uintptr, record_size uint64_t) (r int
 			v9 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v9 != 0 {
-			v8 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_TRUNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v8 = Xmw_io_fault(tls, int32(MW_IO_TRUNC), libc.UintptrFromInt32(0))
 		} else {
 			v8 = 0
 		}
@@ -38045,7 +37941,7 @@ func Xmw_log_reserve_space(tls *libc.TLS, db uintptr) {
 			v5 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v5 != 0 {
-			v3 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_TRUNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v3 = Xmw_io_fault(tls, int32(MW_IO_TRUNC), libc.UintptrFromInt32(0))
 		} else {
 			v3 = 0
 		}
@@ -38106,10 +38002,10 @@ type ckstream = struct {
 	Ftn   int32
 }
 
-func ck_word(tls *libc.TLS, c unsafe.Pointer, w uint64_t) {
-	*(*uint64_t)(c) ^= w
-	*(*uint64_t)(c) *= uint64(0x9E3779B97F4A7C15)
-	*(*uint64_t)(c) ^= *(*uint64_t)(c) >> int32(32)
+func ck_word(tls *libc.TLS, c uintptr, w uint64_t) {
+	*(*uint64_t)(__ccgo_ptr(c)) ^= w
+	*(*uint64_t)(__ccgo_ptr(c)) *= uint64(0x9E3779B97F4A7C15)
+	*(*uint64_t)(__ccgo_ptr(c)) ^= (*ckstream)(unsafe.Pointer(c)).Fh >> int32(32)
 }
 
 func ck_feed(tls *libc.TLS, c uintptr, p uintptr, n size_t) {
@@ -38135,12 +38031,12 @@ func ck_feed(tls *libc.TLS, c uintptr, p uintptr, n size_t) {
 			return
 		}
 		libc.Xmemcpy(tls, bp, c+8, uint64(8))
-		ck_word(tls, unsafe.Pointer(c), *(*uint64_t)(__ccgo_ptr(bp)))
+		ck_word(tls, c, *(*uint64_t)(__ccgo_ptr(bp)))
 		(*ckstream)(unsafe.Pointer(c)).Ftn = 0
 	}
 	for n >= uint64(8) {
 		libc.Xmemcpy(tls, bp+8, b, uint64(8))
-		ck_word(tls, unsafe.Pointer(c), *(*uint64_t)(__ccgo_ptr(bp + 8)))
+		ck_word(tls, c, *(*uint64_t)(__ccgo_ptr(bp + 8)))
 		b = b + uintptr(8)
 		n = n - uint64(8)
 	}
@@ -38173,7 +38069,7 @@ func ck_final(tls *libc.TLS, c unsafe.Pointer) (r uint64_t) {
 	return *(*uint64_t)(c)
 }
 
-func stage_alloc(tls *libc.TLS, db unsafe.Pointer) (r uint8) {
+func stage_alloc(tls *libc.TLS, db uintptr) (r uint8) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var R uint64_t
@@ -38181,7 +38077,7 @@ func stage_alloc(tls *libc.TLS, db unsafe.Pointer) (r uint8) {
 	var e, v1, v3, v4 int32
 	var _ /* __atomic_load_tmp at bp+0 */ int32
 	_, _, _, _, _, _, _, _ = R, __atomic_load_ptr, e, m, v1, v3, v4, v5
-	if *(*uintptr)(unsafe.Add(db, 416)) != 0 {
+	if (*mw_db)(unsafe.Pointer(db)).Fstage_buf != 0 {
 		return libc.BoolUint8(true1 != 0)
 	}
 	R = libc.Uint64FromUint64(8) << libc.Int32FromInt32(20)
@@ -38191,7 +38087,7 @@ func stage_alloc(tls *libc.TLS, db unsafe.Pointer) (r uint8) {
 		v4 = *(*int32)(__ccgo_ptr(bp))
 	}
 	if v4 != 0 {
-		v3 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_MAP), unsafe.Pointer(libc.UintptrFromInt32(0)))
+		v3 = Xmw_io_fault(tls, int32(MW_IO_MAP), libc.UintptrFromInt32(0))
 	} else {
 		v3 = 0
 	}
@@ -38211,8 +38107,8 @@ _6:
 	if m == uintptr(-libc.Int32FromInt32(1)) {
 		return libc.BoolUint8(false1 != 0)
 	}
-	*(*uintptr)(unsafe.Add(db, 416)) = m
-	*(*uint64_t)(unsafe.Add(db, 424)) = R
+	(*mw_db)(unsafe.Pointer(db)).Fstage_buf = m
+	(*mw_db)(unsafe.Pointer(db)).Fstage_r = R
 	return libc.BoolUint8(true1 != 0)
 }
 
@@ -38244,7 +38140,7 @@ func staged_mode(tls *libc.TLS, db uintptr, sync int32) (r uint8) {
 		}
 		m = v1
 		if m == 0 {
-			on = libc.BoolUint8(!((*mw_db)(unsafe.Pointer(db)).Fmp != 0) && (*mw_db)(unsafe.Pointer(db)).Flogfd >= 0 && stage_alloc(tls, unsafe.Pointer(db)) != 0) // (always staged: the mapped log is not there)
+			on = libc.BoolUint8(!((*mw_db)(unsafe.Pointer(db)).Fmp != 0) && (*mw_db)(unsafe.Pointer(db)).Flogfd >= 0 && stage_alloc(tls, db) != 0) // (always staged: the mapped log is not there)
 			if on != 0 {
 				v1 = int32(2)
 			} else {
@@ -38266,12 +38162,12 @@ func Xmw_log_decide_mode(tls *libc.TLS, db uintptr, sync int32) {
 	staged_mode(tls, db, sync)
 }
 
-func ring_copy(tls *libc.TLS, db unsafe.Pointer, file_off uint64_t, src uintptr, len1 size_t) {
+func ring_copy(tls *libc.TLS, db uintptr, file_off uint64_t, src uintptr, len1 size_t) {
 	var R, pos uint64_t
 	var first size_t
 	var v1 uint64
 	_, _, _, _ = R, first, pos, v1
-	R = *(*uint64_t)(unsafe.Add(db, 424))
+	R = (*mw_db)(unsafe.Pointer(db)).Fstage_r
 	pos = file_off & (R - uint64(1))
 	if len1 < R-pos {
 		v1 = len1
@@ -38279,16 +38175,16 @@ func ring_copy(tls *libc.TLS, db unsafe.Pointer, file_off uint64_t, src uintptr,
 		v1 = R - pos
 	}
 	first = v1
-	libc.Xmemcpy(tls, *(*uintptr)(unsafe.Add(db, 416))+uintptr(pos), src, first)
+	libc.Xmemcpy(tls, (*mw_db)(unsafe.Pointer(db)).Fstage_buf+uintptr(pos), src, first)
 	if len1 > first {
-		libc.Xmemcpy(tls, *(*uintptr)(unsafe.Add(db, 416)), src+uintptr(first), len1-first)
+		libc.Xmemcpy(tls, (*mw_db)(unsafe.Pointer(db)).Fstage_buf, src+uintptr(first), len1-first)
 	}
 }
 
 // C documentation
 //
 //	// Writes ring bytes [from, from+len) (file offsets) to the file.
-func ring_write_file(tls *libc.TLS, db unsafe.Pointer, from uint64_t, len1 uint64_t) (r int32) {
+func ring_write_file(tls *libc.TLS, db uintptr, from uint64_t, len1 uint64_t) (r int32) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var R, pos uint64_t
@@ -38302,7 +38198,7 @@ func ring_write_file(tls *libc.TLS, db unsafe.Pointer, from uint64_t, len1 uint6
 	var _ /* part at bp+8 */ size_t
 	_, _, _, _, _, _, _, _, _, _, _, _ = R, __atomic_load_ptr, e, first, pos, w, v1, v2, v3, v5, v6, v7
 	for len1 != 0 {
-		R = *(*uint64_t)(unsafe.Add(db, 424))
+		R = (*mw_db)(unsafe.Pointer(db)).Fstage_r
 		pos = from & (R - uint64(1))
 		if len1 < R-pos {
 			v1 = len1
@@ -38312,11 +38208,11 @@ func ring_write_file(tls *libc.TLS, db unsafe.Pointer, from uint64_t, len1 uint6
 		first = v1
 		*(*[2]iovec)(__ccgo_ptr(bp + 16)) = [2]iovec{
 			0: {
-				Fiov_base: *(*uintptr)(unsafe.Add(db, 416)) + uintptr(pos),
+				Fiov_base: (*mw_db)(unsafe.Pointer(db)).Fstage_buf + uintptr(pos),
 				Fiov_len:  first,
 			},
 			1: {
-				Fiov_base: *(*uintptr)(unsafe.Add(db, 416)),
+				Fiov_base: (*mw_db)(unsafe.Pointer(db)).Fstage_buf,
 				Fiov_len:  len1 - first,
 			},
 		}
@@ -38332,7 +38228,7 @@ func ring_write_file(tls *libc.TLS, db unsafe.Pointer, from uint64_t, len1 uint6
 			v6 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v6 != 0 {
-			v5 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_WRITE), unsafe.Pointer(bp+8))
+			v5 = Xmw_io_fault(tls, int32(MW_IO_WRITE), bp+8)
 		} else {
 			v5 = 0
 		}
@@ -38345,7 +38241,7 @@ func ring_write_file(tls *libc.TLS, db unsafe.Pointer, from uint64_t, len1 uint6
 			v7 = int64(-int32(1))
 			goto _8
 		}
-		v7 = Xmw_win_pwritev(tls, *(*int32)(unsafe.Add(db, 312)), bp+16, v2, int64(from))
+		v7 = Xmw_win_pwritev(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd, bp+16, v2, int64(from))
 		goto _8
 	_8:
 		w = v7
@@ -38411,7 +38307,7 @@ _5:
 
 var c2 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 
-func ring_write_retry(tls *libc.TLS, db unsafe.Pointer, from uint64_t, len1 uint64_t) (r int32) {
+func ring_write_retry(tls *libc.TLS, db uintptr, from uint64_t, len1 uint64_t) (r int32) {
 	var rc, waited int32
 	_, _ = rc, waited
 	rc = ring_write_file(tls, db, from, len1)
@@ -38520,7 +38416,7 @@ func stage_flush(tls *libc.TLS, db uintptr, publish uint8) (r int32) {
 	hi = (*mw_db)(unsafe.Pointer(db)).Fwritten_end
 	hi_epoch = (*mw_db)(unsafe.Pointer(db)).Fwritten_upto
 	libc.Xpthread_mutex_unlock(tls, db+400)
-	rc = ring_write_retry(tls, unsafe.Pointer(db), from, hi-from)
+	rc = ring_write_retry(tls, db, from, hi-from)
 	libc.Xpthread_mutex_lock(tls, db+400)
 	(*mw_db)(unsafe.Pointer(db)).Fstage_writing = libc.BoolUint8(false1 != 0)
 	if rc == SQLITE_OK {
@@ -38648,15 +38544,14 @@ func stage_wait_written(tls *libc.TLS, db uintptr, epoch uint64_t) (r int32) {
 // C documentation
 //
 //	// Marks a finished record (epoch, ending at `end`) as copied: advances the contiguous prefix. log_mu held. Returns false on NOMEM.
-func mark_written(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t, end uint64_t) (r uint8) {
+func mark_written(tls *libc.TLS, db uintptr, epoch uint64_t, end uint64_t) (r uint8) {
 	var cap1, i, v3 int32
 	var moved uint8
-	var np uintptr
-	var v4 unsafe.Pointer
+	var np, v4 uintptr
 	_, _, _, _, _, _ = cap1, i, moved, np, v3, v4
-	if epoch == *(*uint64_t)(unsafe.Add(db, 472))+uint64(1) {
-		*(*uint64_t)(unsafe.Add(db, 472)) = epoch
-		*(*uint64_t)(unsafe.Add(db, 432)) = end
+	if epoch == (*mw_db)(unsafe.Pointer(db)).Fwritten_upto+uint64(1) {
+		(*mw_db)(unsafe.Pointer(db)).Fwritten_upto = epoch
+		(*mw_db)(unsafe.Pointer(db)).Fwritten_end = end
 		moved = libc.BoolUint8(true1 != 0)
 		for {
 			if !(moved != 0) {
@@ -38665,16 +38560,16 @@ func mark_written(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t, end uint64_t
 			moved = libc.BoolUint8(false1 != 0)
 			i = 0
 			for {
-				if !(i < *(*int32)(unsafe.Add(db, 496))) {
+				if !(i < (*mw_db)(unsafe.Pointer(db)).Fnpending) {
 					break
 				}
-				if (*(*mw_pend)(__ccgo_ptr(*(*uintptr)(unsafe.Add(db, 488)) + uintptr(i)*16))).Fepoch == *(*uint64_t)(unsafe.Add(db, 472))+uint64(1) {
-					*(*uint64_t)(unsafe.Add(db, 472)) = *(*uint64_t)(unsafe.Add(db, 472)) + 1
-					*(*uint64_t)(unsafe.Add(db, 432)) = (*(*mw_pend)(__ccgo_ptr(*(*uintptr)(unsafe.Add(db, 488)) + uintptr(i)*16))).Fend
-					v4 = unsafe.Add(db, 496)
-					*(*int32)(v4) = *(*int32)(v4) - 1
-					v3 = *(*int32)(v4)
-					*(*mw_pend)(__ccgo_ptr(*(*uintptr)(unsafe.Add(db, 488)) + uintptr(i)*16)) = *(*mw_pend)(__ccgo_ptr(*(*uintptr)(unsafe.Add(db, 488)) + uintptr(v3)*16))
+				if (*(*mw_pend)(__ccgo_ptr((*mw_db)(unsafe.Pointer(db)).Fwritten_pending + uintptr(i)*16))).Fepoch == (*mw_db)(unsafe.Pointer(db)).Fwritten_upto+uint64(1) {
+					(*mw_db)(unsafe.Pointer(db)).Fwritten_upto = (*mw_db)(unsafe.Pointer(db)).Fwritten_upto + 1
+					(*mw_db)(unsafe.Pointer(db)).Fwritten_end = (*(*mw_pend)(__ccgo_ptr((*mw_db)(unsafe.Pointer(db)).Fwritten_pending + uintptr(i)*16))).Fend
+					v4 = db + 496
+					*(*int32)(unsafe.Pointer(v4)) = *(*int32)(unsafe.Pointer(v4)) - 1
+					v3 = *(*int32)(unsafe.Pointer(v4))
+					*(*mw_pend)(__ccgo_ptr((*mw_db)(unsafe.Pointer(db)).Fwritten_pending + uintptr(i)*16)) = *(*mw_pend)(__ccgo_ptr((*mw_db)(unsafe.Pointer(db)).Fwritten_pending + uintptr(v3)*16))
 					moved = libc.BoolUint8(true1 != 0)
 					break
 				}
@@ -38688,27 +38583,27 @@ func mark_written(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t, end uint64_t
 		}
 		return libc.BoolUint8(true1 != 0)
 	}
-	if *(*int32)(unsafe.Add(db, 496)) == *(*int32)(unsafe.Add(db, 500)) {
-		if *(*int32)(unsafe.Add(db, 500)) != 0 {
-			v3 = *(*int32)(unsafe.Add(db, 500)) * int32(2)
+	if (*mw_db)(unsafe.Pointer(db)).Fnpending == (*mw_db)(unsafe.Pointer(db)).Fpending_cap {
+		if (*mw_db)(unsafe.Pointer(db)).Fpending_cap != 0 {
+			v3 = (*mw_db)(unsafe.Pointer(db)).Fpending_cap * int32(2)
 		} else {
 			v3 = int32(16)
 		}
 		cap1 = v3
-		np = libc.Xrealloc(tls, *(*uintptr)(unsafe.Add(db, 488)), uint64(cap1)*uint64(16))
+		np = libc.Xrealloc(tls, (*mw_db)(unsafe.Pointer(db)).Fwritten_pending, uint64(cap1)*uint64(16))
 		if !(np != 0) {
 			return libc.BoolUint8(false1 != 0)
 		}
-		*(*uintptr)(unsafe.Add(db, 488)) = np
-		*(*int32)(unsafe.Add(db, 500)) = cap1
+		(*mw_db)(unsafe.Pointer(db)).Fwritten_pending = np
+		(*mw_db)(unsafe.Pointer(db)).Fpending_cap = cap1
 	}
-	(*(*mw_pend)(__ccgo_ptr(*(*uintptr)(unsafe.Add(db, 488)) + uintptr(*(*int32)(unsafe.Add(db, 496)))*16))).Fepoch = epoch
-	(*(*mw_pend)(__ccgo_ptr(*(*uintptr)(unsafe.Add(db, 488)) + uintptr(*(*int32)(unsafe.Add(db, 496)))*16))).Fend = end
-	*(*int32)(unsafe.Add(db, 496)) = *(*int32)(unsafe.Add(db, 496)) + 1
+	(*(*mw_pend)(__ccgo_ptr((*mw_db)(unsafe.Pointer(db)).Fwritten_pending + uintptr((*mw_db)(unsafe.Pointer(db)).Fnpending)*16))).Fepoch = epoch
+	(*(*mw_pend)(__ccgo_ptr((*mw_db)(unsafe.Pointer(db)).Fwritten_pending + uintptr((*mw_db)(unsafe.Pointer(db)).Fnpending)*16))).Fend = end
+	(*mw_db)(unsafe.Pointer(db)).Fnpending = (*mw_db)(unsafe.Pointer(db)).Fnpending + 1
 	return libc.BoolUint8(true1 != 0)
 }
 
-func append_staged(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images unsafe.Pointer, ext uintptr, ext_len uint32_t, sync int32) (r int32) {
+func append_staged(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images uintptr, ext uintptr, ext_len uint32_t, sync int32) (r int32) {
 	bp := tls.Alloc(112)
 	defer tls.Free(112)
 	var R, before, end, pos, size uint64_t
@@ -38749,7 +38644,7 @@ func append_staged(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsi
 			break
 		}
 		ck_feed(tls, bp+80, pgnos+uintptr(i)*4, uint64(4))
-		ck_feed(tls, bp+80, *(*uintptr)(unsafe.Add(images, uintptr(i)*8)), pgsz)
+		ck_feed(tls, bp+80, *(*uintptr)(__ccgo_ptr(images + uintptr(i)*8)), pgsz)
 		goto _1
 	_1:
 		;
@@ -38808,7 +38703,7 @@ func append_staged(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsi
 				break
 			}
 			libc.Xmemcpy(tls, p, pgnos+uintptr(i1)*4, uint64(4))
-			libc.Xmemcpy(tls, p+uintptr(4), *(*uintptr)(unsafe.Add(images, uintptr(i1)*8)), pgsz)
+			libc.Xmemcpy(tls, p+uintptr(4), *(*uintptr)(__ccgo_ptr(images + uintptr(i1)*8)), pgsz)
 			p = p + uintptr(uint64(4)+pgsz)
 			goto _4
 		_4:
@@ -38842,7 +38737,7 @@ func append_staged(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsi
 		libc.Xpthread_mutex_lock(tls, db+400)
 		(*mw_db)(unsafe.Pointer(db)).Fflushed_off = end
 		(*mw_db)(unsafe.Pointer(db)).Fflushed_epoch = epoch // (set together with the prefix so a writer never rewrites this range from the ring)
-		if !(mark_written(tls, unsafe.Pointer(db), epoch, end) != 0) {
+		if !(mark_written(tls, db, epoch, end) != 0) {
 			libc.Xpthread_mutex_unlock(tls, db+400)
 			return int32(SQLITE_NOMEM)
 		}
@@ -38851,15 +38746,15 @@ func append_staged(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsi
 		return SQLITE_OK
 	}
 	// 2. copy into the ring
-	ring_copy(tls, unsafe.Pointer(db), off, bp, uint64(40))
+	ring_copy(tls, db, off, bp, uint64(40))
 	pos = off + uint64(REC_HDR_SIZE)
 	i2 = 0
 	for {
 		if !(i2 < n) {
 			break
 		}
-		ring_copy(tls, unsafe.Pointer(db), pos, pgnos+uintptr(i2)*4, uint64(4))
-		ring_copy(tls, unsafe.Pointer(db), pos+uint64(4), *(*uintptr)(unsafe.Add(images, uintptr(i2)*8)), pgsz)
+		ring_copy(tls, db, pos, pgnos+uintptr(i2)*4, uint64(4))
+		ring_copy(tls, db, pos+uint64(4), *(*uintptr)(__ccgo_ptr(images + uintptr(i2)*8)), pgsz)
 		pos = pos + (uint64(4) + pgsz)
 		goto _6
 	_6:
@@ -38867,10 +38762,10 @@ func append_staged(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsi
 		i2 = i2 + 1
 	}
 	if ext_len != 0 {
-		ring_copy(tls, unsafe.Pointer(db), pos, ext, uint64(ext_len))
+		ring_copy(tls, db, pos, ext, uint64(ext_len))
 	}
 	if fault_fires(tls, int32(MW_CRASH_MID_LOG)) != 0 {
-		ring_write_file(tls, unsafe.Pointer(db), off, size/uint64(2))
+		ring_write_file(tls, db, off, size/uint64(2))
 		libc.X_exit(tls, int32(9))
 	} // torn-write crash: half the record reaches the file
 	// 3. join the prefix
@@ -38883,7 +38778,7 @@ func append_staged(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsi
 	}
 	libc.Xpthread_mutex_lock(tls, db+400)
 	before = (*mw_db)(unsafe.Pointer(db)).Fwritten_end
-	if !(mark_written(tls, unsafe.Pointer(db), epoch, end) != 0) {
+	if !(mark_written(tls, db, epoch, end) != 0) {
 		libc.Xpthread_mutex_unlock(tls, db+400)
 		return int32(SQLITE_NOMEM)
 	}
@@ -38993,7 +38888,7 @@ func sync_staged(tls *libc.TLS, db uintptr, my_epoch uint64_t, my_end uint64_t) 
 				v2 = uint64(0)
 			}
 			tw = v2
-			wrc = ring_write_retry(tls, unsafe.Pointer(db), from, hi-from)
+			wrc = ring_write_retry(tls, db, from, hi-from)
 			if Xmw_timing_on != 0 {
 				Xmw_stage_add(tls, int32(MW_ST_SY_WRITE), Xmw_stage_now(tls)-tw)
 			}
@@ -39035,7 +38930,7 @@ func sync_staged(tls *libc.TLS, db uintptr, my_epoch uint64_t, my_end uint64_t) 
 					v7 = *(*int32)(__ccgo_ptr(bp))
 				}
 				if v7 != 0 {
-					v5 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_SYNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+					v5 = Xmw_io_fault(tls, int32(MW_IO_SYNC), libc.UintptrFromInt32(0))
 				} else {
 					v5 = 0
 				}
@@ -39176,7 +39071,7 @@ func stage_drained(tls *libc.TLS, db uintptr) (r uint8) {
 
 // MARK: - append / group commit -
 
-func mw_log_append__ccgo_gp(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images unsafe.Pointer, ext uintptr, ext_len uint32_t, sync int32) (r int32) {
+func Xmw_log_append(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images uintptr, ext uintptr, ext_len uint32_t, sync int32) (r int32) {
 	bp := tls.Alloc(80)
 	defer tls.Free(80)
 	var body, pgsz size_t
@@ -39215,7 +39110,7 @@ func mw_log_append__ccgo_gp(tls *libc.TLS, db uintptr, off uint64_t, epoch uint6
 					break
 				}
 				libc.Xmemcpy(tls, p, pgnos+uintptr(i)*4, uint64(4))
-				libc.Xmemcpy(tls, p+uintptr(4), *(*uintptr)(unsafe.Add(images, uintptr(i)*8)), pgsz)
+				libc.Xmemcpy(tls, p+uintptr(4), *(*uintptr)(__ccgo_ptr(images + uintptr(i)*8)), pgsz)
 				p = p + uintptr(uint64(4)+pgsz)
 				goto _1
 			_1:
@@ -39242,7 +39137,7 @@ func mw_log_append__ccgo_gp(tls *libc.TLS, db uintptr, off uint64_t, epoch uint6
 					break
 				}
 				libc.Xmemcpy(tls, p1, pgnos+uintptr(i1)*4, uint64(4))
-				libc.Xmemcpy(tls, p1+uintptr(4), *(*uintptr)(unsafe.Add(images, uintptr(i1)*8)), pgsz)
+				libc.Xmemcpy(tls, p1+uintptr(4), *(*uintptr)(__ccgo_ptr(images + uintptr(i1)*8)), pgsz)
 				p1 = p1 + uintptr(uint64(4)+pgsz)
 				goto _2
 			_2:
@@ -39270,7 +39165,7 @@ func mw_log_append__ccgo_gp(tls *libc.TLS, db uintptr, off uint64_t, epoch uint6
 	if (off < (*mw_db)(unsafe.Pointer(db)).Flogsync_off || (*mw_db)(unsafe.Pointer(db)).Fsync_running != 0) && ((*mw_db)(unsafe.Pointer(db)).Flogsync_low1 == uint64(0) || off+uint64(1) < (*mw_db)(unsafe.Pointer(db)).Flogsync_low1) {
 		(*mw_db)(unsafe.Pointer(db)).Flogsync_low1 = off + uint64(1)
 	} // completed after the sync watermark passed it: the next msync must start here
-	if !(mark_written(tls, unsafe.Pointer(db), epoch, off+uint64(REC_HDR_SIZE)+body) != 0) {
+	if !(mark_written(tls, db, epoch, off+uint64(REC_HDR_SIZE)+body) != 0) {
 		libc.Xpthread_mutex_unlock(tls, db+400)
 		// the record is complete and would validate after a crash although the commit is reported as failed: destroy its header
 		if map1 != 0 && off+uint64(REC_HDR_SIZE)+body <= (*mw_db)(unsafe.Pointer(db)).Flogfile_size {
@@ -39283,10 +39178,6 @@ func mw_log_append__ccgo_gp(tls *libc.TLS, db uintptr, off uint64_t, epoch uint6
 	}
 	libc.Xpthread_mutex_unlock(tls, db+400)
 	return SQLITE_OK
-}
-
-func Xmw_log_append(tls *libc.TLS, db uintptr, off uint64_t, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images uintptr, ext uintptr, ext_len uint32_t, sync int32) int32 {
-	return mw_log_append__ccgo_gp(tls, db, off, epoch, dbsize, n, pgnos, unsafe.Pointer(images), ext, ext_len, sync)
 }
 
 // C documentation
@@ -39347,7 +39238,7 @@ func Xmw_log_sync(tls *libc.TLS, db uintptr, epoch uint64_t, my_end uint64_t) (r
 							v6 = *(*int32)(__ccgo_ptr(bp))
 						}
 						if v6 != 0 {
-							v4 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_SYNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+							v4 = Xmw_io_fault(tls, int32(MW_IO_SYNC), libc.UintptrFromInt32(0))
 						} else {
 							v4 = 0
 						}
@@ -39384,7 +39275,7 @@ func Xmw_log_sync(tls *libc.TLS, db uintptr, epoch uint64_t, my_end uint64_t) (r
 						v6 = *(*int32)(__ccgo_ptr(bp))
 					}
 					if v6 != 0 {
-						v4 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_SYNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+						v4 = Xmw_io_fault(tls, int32(MW_IO_SYNC), libc.UintptrFromInt32(0))
 					} else {
 						v4 = 0
 					}
@@ -39430,7 +39321,7 @@ var osp uint64_t
 func Xmw_log_set_base(tls *libc.TLS, db uintptr, base_epoch uint64_t) (r int32) {
 	var rc int32
 	_ = rc
-	rc = hdr_write(tls, unsafe.Pointer(db), uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fstore)).Fpgsz), base_epoch, (*mw_db)(unsafe.Pointer(db)).Flog_salt)
+	rc = hdr_write(tls, db, uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fstore)).Fpgsz), base_epoch, (*mw_db)(unsafe.Pointer(db)).Flog_salt)
 	if rc == SQLITE_OK {
 		libc.Xpthread_mutex_lock(tls, db+400)
 		(*mw_db)(unsafe.Pointer(db)).Fbase_epoch = base_epoch
@@ -39661,7 +39552,7 @@ func Xmw_db_make_visible(tls *libc.TLS, db uintptr, epoch uint64_t) (r int32) {
 	return SQLITE_OK
 }
 
-func scan_fd_after(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t, from uint64_t, end uint64_t, first_after unsafe.Pointer) (r uint64_t) {
+func scan_fd_after(tls *libc.TLS, db uintptr, epoch uint64_t, from uint64_t, end uint64_t, first_after unsafe.Pointer) (r uint64_t) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var next, off uint64_t
@@ -39669,12 +39560,12 @@ func scan_fd_after(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t, from uint64
 	var _ /* r at bp+0 */ rec_hdr
 	_, _, _ = next, off, pgsz // the first record newer than `epoch`, and the end of the last whole record before `end` (headers read from the file)
 	off = from
-	pgsz = uint64((*mw_store)(unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 40)))).Fpgsz)
+	pgsz = uint64((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fstore)).Fpgsz)
 	if first_after != nil {
 		*(*uint64_t)(first_after) = uint64(0)
 	}
 	for off+uint64(REC_HDR_SIZE) <= end {
-		if pread_all(tls, *(*int32)(unsafe.Add(db, 312)), bp, uint64(40), int64(off)) != SQLITE_OK {
+		if pread_all(tls, (*mw_db)(unsafe.Pointer(db)).Flogfd, bp, uint64(40), int64(off)) != SQLITE_OK {
 			break
 		}
 		if (*(*rec_hdr)(__ccgo_ptr(bp))).Fmagic != uint32(0x3243574d) || (*(*rec_hdr)(__ccgo_ptr(bp))).Fpgsz != uint32(pgsz) || (*(*rec_hdr)(__ccgo_ptr(bp))).Fnpages == uint32(0) {
@@ -39771,7 +39662,7 @@ func Xmw_log_rewrite_prepare(tls *libc.TLS, db uintptr, base_epoch uint64_t) (r 
 	E = (*mw_db)(unsafe.Pointer(db)).Fflushed_off
 	libc.Xpthread_mutex_unlock(tls, db+400) // (everything below is in the file, whole records: not the durable part, synced_off, which with synchronous<FULL lags far behind and left a copy of all that came in meanwhile for the part under the lock)
 	first = uint64(0)
-	bound = scan_fd_after(tls, unsafe.Pointer(db), base_epoch, uint64(LOG_HDR_SIZE), E, unsafe.Pointer(&first))
+	bound = scan_fd_after(tls, db, base_epoch, uint64(LOG_HDR_SIZE), E, unsafe.Pointer(&first))
 	if !(first != 0) {
 		return libc.UintptrFromInt32(0)
 	}
@@ -39832,7 +39723,7 @@ _5:
 		libc.Xpthread_mutex_lock(tls, db+400)
 		E = (*mw_db)(unsafe.Pointer(db)).Fflushed_off
 		libc.Xpthread_mutex_unlock(tls, db+400)
-		b2 = scan_fd_after(tls, unsafe.Pointer(db), uint64(0xffffffffffffffff), bound, E, nil)
+		b2 = scan_fd_after(tls, db, uint64(0xffffffffffffffff), bound, E, nil)
 		if b2 <= bound {
 			break
 		}
@@ -39858,7 +39749,7 @@ _5:
 			v7 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v7 != 0 {
-			v6 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_SYNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v6 = Xmw_io_fault(tls, int32(MW_IO_SYNC), libc.UintptrFromInt32(0))
 		} else {
 			v6 = 0
 		}
@@ -39897,12 +39788,11 @@ _5:
 func Xmw_log_rewrite_tail(tls *libc.TLS, db uintptr, base_epoch uint64_t, prep uintptr) (r int32) {
 	bp := tls.Alloc(176)
 	defer tls.Free(176)
-	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_store_ptr, e2, tmp, v8 uintptr
+	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_store_ptr, e2, st, tmp, v8 uintptr
 	var done uint8
 	var e, e1, i, nfd, rc, spin, us, v, v11, v12, v13, v4, v6 int32
 	var end, out, pos, tail_off, v3 uint64_t
 	var shift int64_t
-	var st unsafe.Pointer
 	var v1 uint64
 	var v5 bool
 	var v9 mode_t
@@ -39915,7 +39805,7 @@ func Xmw_log_rewrite_tail(tls *libc.TLS, db uintptr, base_epoch uint64_t, prep u
 	var _ /* h at bp+88 */ log_hdr
 	var _ /* sb at bp+8 */ stat
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_store_ptr, done, e, e1, e2, end, i, nfd, out, pos, rc, shift, spin, st, tail_off, tmp, us, v, v1, v11, v12, v13, v3, v4, v5, v6, v8, v9
-	st = unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fstore)
+	st = (*mw_db)(unsafe.Pointer(db)).Fstore
 	if prep != 0 {
 		v1 = (*mw_log_prep)(unsafe.Pointer(prep)).Ftail_off
 	} else {
@@ -39981,7 +39871,7 @@ func Xmw_log_rewrite_tail(tls *libc.TLS, db uintptr, base_epoch uint64_t, prep u
 	// (the scan after the wait: a record that is assigned and not written yet starts at the end of the file, and the scan reads its header through the mapping, which is beyond the file when
 	// that is on a page boundary: the process died of SIGBUS. Now every record that is assigned is in the file)
 	if !(prep != 0) {
-		tail_off = mw_log_scan_after__ccgo_gp(tls, unsafe.Pointer(db), base_epoch, end)
+		tail_off = Xmw_log_scan_after(tls, db, base_epoch, end)
 	}
 	if tail_off == uint64(0) {
 		Xmw_log_rewrite_abort(tls, prep)
@@ -40032,7 +39922,7 @@ func Xmw_log_rewrite_tail(tls *libc.TLS, db uintptr, base_epoch uint64_t, prep u
 		libc.Xmemcpy(tls, bp+88, __ccgo_ts+2480, uint64(8))
 		(*(*log_hdr)(__ccgo_ptr(bp + 88))).Fversion = uint32(1)
 		(*(*log_hdr)(__ccgo_ptr(bp + 88))).Ffeatures = 0
-		(*(*log_hdr)(__ccgo_ptr(bp + 88))).Fpgsz = uint32(*(*int32)(st))
+		(*(*log_hdr)(__ccgo_ptr(bp + 88))).Fpgsz = uint32((*mw_store)(unsafe.Pointer(st)).Fpgsz)
 		(*(*log_hdr)(__ccgo_ptr(bp + 88))).Fbase_epoch = base_epoch
 		(*(*log_hdr)(__ccgo_ptr(bp + 88))).Fsalt = (*mw_db)(unsafe.Pointer(db)).Flog_salt
 		(*(*log_hdr)(__ccgo_ptr(bp + 88))).Fcksum = hdr_cksum(tls, __ccgo_ptr(bp+88))
@@ -40051,7 +39941,7 @@ func Xmw_log_rewrite_tail(tls *libc.TLS, db uintptr, base_epoch uint64_t, prep u
 			v11 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v11 != 0 {
-			v6 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_SYNC), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v6 = Xmw_io_fault(tls, int32(MW_IO_SYNC), libc.UintptrFromInt32(0))
 		} else {
 			v6 = 0
 		}
@@ -40081,7 +39971,7 @@ func Xmw_log_rewrite_tail(tls *libc.TLS, db uintptr, base_epoch uint64_t, prep u
 			v11 = *(*int32)(__ccgo_ptr(bp))
 		}
 		if v11 != 0 {
-			v6 = mw_io_fault__ccgo_gp(tls, int32(MW_IO_RENAME), unsafe.Pointer(libc.UintptrFromInt32(0)))
+			v6 = Xmw_io_fault(tls, int32(MW_IO_RENAME), libc.UintptrFromInt32(0))
 		} else {
 			v6 = 0
 		}
@@ -40116,7 +40006,7 @@ func Xmw_log_rewrite_tail(tls *libc.TLS, db uintptr, base_epoch uint64_t, prep u
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, tmp)
 	// swap: offsets shift by (LOG_HDR_SIZE - tail_off)
 	sync_quiesce(tls, db) // (a group-commit leader may be inside msync/fsync on the old mapping and fd)
-	log_unmap(tls, unsafe.Pointer(db))
+	log_unmap(tls, db)
 	v8 = uintptr(unsafe.Pointer(&dly1))
 	{
 		__atomic_load_ptr1 = v8
@@ -40152,13 +40042,13 @@ _33:
 	shift = libc.Int64FromInt32(LOG_HDR_SIZE) - int64(tail_off)
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(st, 18464))) {
+		if !(i < (*mw_store)(unsafe.Pointer(st)).Fnsizes) {
 			break
 		}
-		if (*(*mw_sizerec)(__ccgo_ptr(*(*uintptr)(unsafe.Add(st, 18456)) + uintptr(i)*24))).Flog_off >= tail_off {
-			(*(*mw_sizerec)(__ccgo_ptr(*(*uintptr)(unsafe.Add(st, 18456)) + uintptr(i)*24))).Flog_off = uint64(int64((*(*mw_sizerec)(__ccgo_ptr(*(*uintptr)(unsafe.Add(st, 18456)) + uintptr(i)*24))).Flog_off) + shift)
+		if (*(*mw_sizerec)(__ccgo_ptr((*mw_store)(unsafe.Pointer(st)).Fsizes + uintptr(i)*24))).Flog_off >= tail_off {
+			(*(*mw_sizerec)(__ccgo_ptr((*mw_store)(unsafe.Pointer(st)).Fsizes + uintptr(i)*24))).Flog_off = uint64(int64((*(*mw_sizerec)(__ccgo_ptr((*mw_store)(unsafe.Pointer(st)).Fsizes + uintptr(i)*24))).Flog_off) + shift)
 		} else {
-			(*(*mw_sizerec)(__ccgo_ptr(*(*uintptr)(unsafe.Add(st, 18456)) + uintptr(i)*24))).Flog_off = uint64(0)
+			(*(*mw_sizerec)(__ccgo_ptr((*mw_store)(unsafe.Pointer(st)).Fsizes + uintptr(i)*24))).Flog_off = uint64(0)
 		}
 		goto _34
 	_34:
@@ -40181,7 +40071,7 @@ var dly1 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 //
 //	// Byte offset of the first record whose epoch is > `epoch` in the (freshly opened) log, scanning from the header.
 //	// Only headers are read (records were validated by whoever wrote them). Used after the log was reset/rewritten.
-func mw_log_scan_after__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t, end uint64_t) (r uint64_t) {
+func Xmw_log_scan_after(tls *libc.TLS, db uintptr, epoch uint64_t, end uint64_t) (r uint64_t) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var off uint64_t
@@ -40189,9 +40079,9 @@ func mw_log_scan_after__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t
 	var _ /* r at bp+0 */ rec_hdr
 	_, _ = off, pgsz
 	off = uint64(LOG_HDR_SIZE)
-	pgsz = uint64((*mw_store)(unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 40)))).Fpgsz)
-	for off+uint64(REC_HDR_SIZE) <= end && *(*uintptr)(unsafe.Add(db, 352)) != 0 {
-		libc.Xmemcpy(tls, bp, *(*uintptr)(unsafe.Add(db, 352))+uintptr(off), uint64(40))
+	pgsz = uint64((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fstore)).Fpgsz)
+	for off+uint64(REC_HDR_SIZE) <= end && (*mw_db)(unsafe.Pointer(db)).Flogmap != 0 {
+		libc.Xmemcpy(tls, bp, (*mw_db)(unsafe.Pointer(db)).Flogmap+uintptr(off), uint64(40))
 		if (*(*rec_hdr)(__ccgo_ptr(bp))).Fmagic != uint32(0x3243574d) || (*(*rec_hdr)(__ccgo_ptr(bp))).Fpgsz != uint32(pgsz) || (*(*rec_hdr)(__ccgo_ptr(bp))).Fnpages == uint32(0) {
 			break
 		}
@@ -40201,10 +40091,6 @@ func mw_log_scan_after__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, epoch uint64_t
 		off = off + (uint64(REC_HDR_SIZE) + uint64((*(*rec_hdr)(__ccgo_ptr(bp))).Fnpages)*(uint64(4)+pgsz) + uint64((*(*rec_hdr)(__ccgo_ptr(bp))).Fext_len))
 	}
 	return off
-}
-
-func Xmw_log_scan_after(tls *libc.TLS, db uintptr, epoch uint64_t, end uint64_t) uint64_t {
-	return mw_log_scan_after__ccgo_gp(tls, unsafe.Pointer(db), epoch, end)
 }
 
 const MP_MAGIC = 5573008070712242225
@@ -40249,7 +40135,7 @@ func fcntl_lock(tls *libc.TLS, fd int32, byte1 off_t, type1 int32, wait uint8) (
 //	// is registered, and the kernel drops it when the process dies (also for a zombie that nobody has reaped yet, and whatever happens to its pid).
 //	// A pid is alive if a registered process entry carries it and that entry's byte is locked by somebody else (F_GETLK). The header only holds
 //	// pids of registered processes (slots, publication lock, DDL owner).
-func proc_locked(tls *libc.TLS, db unsafe.Pointer, i int32) (r uint8) {
+func proc_locked(tls *libc.TLS, db uintptr, i int32) (r uint8) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var _ /* fl at bp+0 */ flock
@@ -40258,13 +40144,13 @@ func proc_locked(tls *libc.TLS, db unsafe.Pointer, i int32) (r uint8) {
 	(*(*flock)(__ccgo_ptr(bp))).Fl_whence = SEEK_SET
 	(*(*flock)(__ccgo_ptr(bp))).Fl_start = libc.Int64FromInt32(1)<<libc.Int32FromInt32(20) + libc.Int64FromInt32(16) + int64(i)
 	(*(*flock)(__ccgo_ptr(bp))).Fl_len = int64(1)
-	if Xmw_win_fcntl(tls, *(*int32)(unsafe.Add(db, 2912)), int32(F_GETLK), bp) != 0 {
+	if Xmw_win_fcntl(tls, (*mw_db)(unsafe.Pointer(db)).Fmp_pubfd, int32(F_GETLK), bp) != 0 {
 		return libc.BoolUint8(true1 != 0)
 	} // cannot tell: assume alive (never steal on doubt)
 	return libc.BoolUint8(int32((*(*flock)(__ccgo_ptr(bp))).Fl_type) != int32(F_UNLCK))
 }
 
-func pid_alive(tls *libc.TLS, db unsafe.Pointer, pid int32_t) (r uint8) {
+func pid_alive(tls *libc.TLS, db uintptr, pid int32_t) (r uint8) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr uintptr
@@ -40284,7 +40170,7 @@ func pid_alive(tls *libc.TLS, db unsafe.Pointer, pid int32_t) (r uint8) {
 			break
 		}
 		{
-			__atomic_load_ptr = *(*uintptr)(unsafe.Add(db, 2936)) + 23560 + uintptr(i)*16
+			__atomic_load_ptr = (*mw_db)(unsafe.Pointer(db)).Fshm + 23560 + uintptr(i)*16
 			libc.X__atomic_loadInt32(tls, __atomic_load_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			v2 = *(*int32_t)(__ccgo_ptr(bp))
 		}
@@ -40305,7 +40191,7 @@ func pid_alive(tls *libc.TLS, db unsafe.Pointer, pid int32_t) (r uint8) {
 //
 //	// Everything in the header that carries our pid at the moment we register is of a process that died and whose pid we were given (a live process has its own pid): its snapshot slots, the
 //	// publication lock, the DDL owner, its tickets. Left alone they would be taken for ours (alive) for as long as we live, and nobody would ever steal them.
-func mp_drop_own_stale(tls *libc.TLS, db unsafe.Pointer) {
+func mp_drop_own_stale(tls *libc.TLS, db uintptr) {
 	bp := tls.Alloc(128)
 	defer tls.Free(128)
 	var __atomic_compare_exchange_ptr, __atomic_compare_exchange_ptr1, __atomic_compare_exchange_ptr10, __atomic_compare_exchange_ptr2, __atomic_compare_exchange_ptr3, __atomic_compare_exchange_ptr4, __atomic_compare_exchange_ptr5, __atomic_compare_exchange_ptr6, __atomic_compare_exchange_ptr7, __atomic_compare_exchange_ptr8, __atomic_compare_exchange_ptr9, __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, sh uintptr
@@ -40340,7 +40226,7 @@ func mp_drop_own_stale(tls *libc.TLS, db unsafe.Pointer) {
 	var _ /* t at bp+84 */ int32_t
 	var _ /* t at bp+92 */ int32_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_compare_exchange_ptr1, __atomic_compare_exchange_ptr10, __atomic_compare_exchange_ptr2, __atomic_compare_exchange_ptr3, __atomic_compare_exchange_ptr4, __atomic_compare_exchange_ptr5, __atomic_compare_exchange_ptr6, __atomic_compare_exchange_ptr7, __atomic_compare_exchange_ptr8, __atomic_compare_exchange_ptr9, __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, i, i1, i2, i3, me, sh, v2, v3, v4
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	me = libc.Xgetpid(tls)
 	i = 0
 	for {
@@ -40396,7 +40282,7 @@ func mp_drop_own_stale(tls *libc.TLS, db unsafe.Pointer) {
 		v3 = libc.X__atomic_compare_exchangeInt32(tls, __atomic_compare_exchange_ptr1, bp+40, bp+44, libc.Int32FromInt32(0), libc.Int32FromInt32(__ATOMIC_SEQ_CST), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	}
 	if v3 != 0 {
-		*(*uint8)(unsafe.Add(db, 2896)) = libc.BoolUint8(true1 != 0)
+		(*mw_db)(unsafe.Pointer(db)).Fmp_stale_owner = libc.BoolUint8(true1 != 0)
 	} // (the repair also runs when the database is open)
 	*(*int32_t)(__ccgo_ptr(bp + 48)) = me
 	{
@@ -40740,7 +40626,7 @@ func Xmw_mp_open(tls *libc.TLS, db uintptr) (r int32) {
 			return int32(SQLITE_FULL)
 		}
 		if !(first != 0) {
-			mp_drop_own_stale(tls, unsafe.Pointer(db))
+			mp_drop_own_stale(tls, db)
 		}
 		return SQLITE_OK
 		goto _1
@@ -40812,36 +40698,32 @@ func Xmw_mp_finish_open(tls *libc.TLS, db uintptr) (r int32) {
 	return SQLITE_OK
 }
 
-func mw_mp_close__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, sole unsafe.Pointer) {
+func Xmw_mp_close(tls *libc.TLS, db uintptr, sole uintptr) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_store_ptr, __atomic_store_ptr1 uintptr
 	var _ /* __atomic_store_tmp at bp+0 */ uint64_t
 	var _ /* __atomic_store_tmp at bp+8 */ int32_t
 	_, _ = __atomic_store_ptr, __atomic_store_ptr1
-	*(*uint8)(sole) = libc.BoolUint8(false1 != 0)
-	if !(*(*uint8)(unsafe.Add(db, 2777)) != 0) {
+	*(*uint8)(__ccgo_ptr(sole)) = libc.BoolUint8(false1 != 0)
+	if !((*mw_db)(unsafe.Pointer(db)).Fmp != 0) {
 		return
 	}
-	if *(*int32)(unsafe.Add(db, 2916)) >= 0 {
+	if (*mw_db)(unsafe.Pointer(db)).Fmp_proc >= 0 {
 		{
-			__atomic_store_ptr = *(*uintptr)(unsafe.Add(db, 2936)) + 23560 + uintptr(*(*int32)(unsafe.Add(db, 2916)))*16 + 8
+			__atomic_store_ptr = (*mw_db)(unsafe.Pointer(db)).Fshm + 23560 + uintptr((*mw_db)(unsafe.Pointer(db)).Fmp_proc)*16 + 8
 			*(*uint64_t)(__ccgo_ptr(bp)) = uint64(libc.Int32FromInt32(0))
 			libc.X__atomic_storeUint64(tls, __atomic_store_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 		}
 		{
-			__atomic_store_ptr1 = *(*uintptr)(unsafe.Add(db, 2936)) + 23560 + uintptr(*(*int32)(unsafe.Add(db, 2916)))*16
+			__atomic_store_ptr1 = (*mw_db)(unsafe.Pointer(db)).Fshm + 23560 + uintptr((*mw_db)(unsafe.Pointer(db)).Fmp_proc)*16
 			*(*int32_t)(__ccgo_ptr(bp + 8)) = libc.Int32FromInt32(0)
 			libc.X__atomic_storeInt32(tls, __atomic_store_ptr1, bp+8, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 		}
-		fcntl_lock(tls, *(*int32)(unsafe.Add(db, 2912)), libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(16)+int64(*(*int32)(unsafe.Add(db, 2916))), int32(F_UNLCK), libc.BoolUint8(false1 != 0))
+		fcntl_lock(tls, (*mw_db)(unsafe.Pointer(db)).Fmp_pubfd, libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(16)+int64((*mw_db)(unsafe.Pointer(db)).Fmp_proc), int32(F_UNLCK), libc.BoolUint8(false1 != 0))
 	}
-	Xmw_win_flock(tls, *(*int32)(unsafe.Add(db, 2908)), int32(LOCK_UN))
-	*(*uint8)(sole) = libc.BoolUint8(Xmw_win_flock(tls, *(*int32)(unsafe.Add(db, 2908)), libc.Int32FromInt32(LOCK_EX)|libc.Int32FromInt32(LOCK_NB)) == 0) // nobody else holds it: last process
-}
-
-func Xmw_mp_close(tls *libc.TLS, db uintptr, sole uintptr) {
-	mw_mp_close__ccgo_gp(tls, unsafe.Pointer(db), unsafe.Pointer(sole))
+	Xmw_win_flock(tls, (*mw_db)(unsafe.Pointer(db)).Fmp_lockfd, int32(LOCK_UN))
+	*(*uint8)(__ccgo_ptr(sole)) = libc.BoolUint8(Xmw_win_flock(tls, (*mw_db)(unsafe.Pointer(db)).Fmp_lockfd, libc.Int32FromInt32(LOCK_EX)|libc.Int32FromInt32(LOCK_NB)) == 0) // nobody else holds it: last process
 }
 
 // MARK: - publication lock -
@@ -40894,7 +40776,7 @@ var c6 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 // C documentation
 //
 //	// Sleeping between polls pays only when many processes compete (with 2-4 the hand-off latency of a sleep costs more than the yields: 4 processes 13-15k -> 11-12k).
-func mp_crowded(tls *libc.TLS, db unsafe.Pointer) (r uint8) {
+func mp_crowded(tls *libc.TLS, db uintptr) (r uint8) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_store_ptr, e, v1 uintptr
@@ -40936,7 +40818,7 @@ _5:
 			break
 		}
 		{
-			__atomic_load_ptr1 = *(*uintptr)(unsafe.Add(db, 2936)) + 23560 + uintptr(i)*16
+			__atomic_load_ptr1 = (*mw_db)(unsafe.Pointer(db)).Fshm + 23560 + uintptr(i)*16
 			libc.X__atomic_loadInt32(tls, __atomic_load_ptr1, bp+8, int32(memory_order_relaxed))
 			v7 = *(*int32_t)(__ccgo_ptr(bp + 8))
 		}
@@ -40993,7 +40875,7 @@ var c7 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 //	// A ticket of the publication lock. The ring that holds the pid and the wake word of each ticket has 1024 places: a ticket 1024 or more ahead of the one that is served would share them with it, and
 //	// the newcomer (alive) would hide the dead owner of the ticket at the head, which nobody would ever skip. So no more than 1024 tickets are outstanding: when they are all out (that many processes
 //	// queued, or that many dead ones in front that are not skipped yet) the newcomer skips the dead head itself and waits for the others.
-func take_ticket(tls *libc.TLS, db unsafe.Pointer) (r uint64_t) {
+func take_ticket(tls *libc.TLS, db uintptr) (r uint64_t) {
 	bp := tls.Alloc(96)
 	defer tls.Free(96)
 	var __atomic_compare_exchange_ptr, __atomic_compare_exchange_ptr1, __atomic_compare_exchange_ptr2, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_store_ptr, __atomic_store_ptr1, sh uintptr
@@ -41014,7 +40896,7 @@ func take_ticket(tls *libc.TLS, db unsafe.Pointer) (r uint64_t) {
 	var _ /* t at bp+16 */ uint64_t
 	var _ /* ts at bp+72 */ timespec
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_compare_exchange_ptr1, __atomic_compare_exchange_ptr2, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_store_ptr, __atomic_store_ptr1, me, nowns, pid, sh, stall_ns, stall_s, v10, v2, v3, v4, v5, v8
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	me = libc.Xgetpid(tls)
 	stall_s = uint64(0xffffffffffffffff)
 	stall_ns = uint64(0)
@@ -41150,7 +41032,7 @@ func Xmw_mp_lock(tls *libc.TLS, db uintptr) {
 	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	me = libc.Xgetpid(tls)
 	if mp_ticket_lock(tls) != 0 {
-		t = take_ticket(tls, unsafe.Pointer(db))
+		t = take_ticket(tls, db)
 		stall_s = uint64(0xffffffffffffffff)
 		stall_ns = uint64(0)               // (the ticket being served and since when: one whose owner never wrote its pid)
 		look = libc.BoolUint8(false1 != 0) // (look at the head now: a wait that timed out, or a ticket that was just skipped, and not every 32nd poll: a dead ticket cost 160 ms, a thousand of them minutes)
@@ -41180,7 +41062,7 @@ func Xmw_mp_lock(tls *libc.TLS, db uintptr) {
 				if v4 != 0 {
 					return
 				}
-				if v6 = *(*int32_t)(__ccgo_ptr(bp + 56)) != me && chk != 0 && !(pid_alive(tls, unsafe.Pointer(db), *(*int32_t)(__ccgo_ptr(bp + 56))) != 0); v6 {
+				if v6 = *(*int32_t)(__ccgo_ptr(bp + 56)) != me && chk != 0 && !(pid_alive(tls, db, *(*int32_t)(__ccgo_ptr(bp + 56))) != 0); v6 {
 					{
 						__atomic_compare_exchange_ptr1 = sh + 56
 						*(*int32_t)(__ccgo_ptr(bp + 64)) = me
@@ -41193,7 +41075,7 @@ func Xmw_mp_lock(tls *libc.TLS, db uintptr) {
 				} // the holder died
 			} else {
 				if *(*uint64_t)(__ccgo_ptr(bp + 40)) > t { // our ticket was skipped (we looked dead for too long): a new one
-					t = take_ticket(tls, unsafe.Pointer(db))
+					t = take_ticket(tls, db)
 					stall_s = uint64(0xffffffffffffffff)
 					goto _1
 				} else {
@@ -41237,7 +41119,7 @@ func Xmw_mp_lock(tls *libc.TLS, db uintptr) {
 						} else {
 							stall_s = uint64(0xffffffffffffffff)
 						}
-						if pid > 0 && (pid != me && !(pid_alive(tls, unsafe.Pointer(db), pid) != 0)) {
+						if pid > 0 && (pid != me && !(pid_alive(tls, db, pid) != 0)) {
 							if libc.Xgetenv(tls, __ccgo_ts+2836) != 0 {
 								{
 									__atomic_load_ptr6 = sh + 56
@@ -41369,7 +41251,7 @@ func Xmw_mp_lock(tls *libc.TLS, db uintptr) {
 				v7 = *(*int32_t)(__ccgo_ptr(bp + 140))
 			}
 			*(*int32_t)(__ccgo_ptr(bp + 136)) = v7
-			if v6 = *(*int32_t)(__ccgo_ptr(bp + 136)) != 0 && *(*int32_t)(__ccgo_ptr(bp + 136)) != me && !(pid_alive(tls, unsafe.Pointer(db), *(*int32_t)(__ccgo_ptr(bp + 136))) != 0); v6 {
+			if v6 = *(*int32_t)(__ccgo_ptr(bp + 136)) != 0 && *(*int32_t)(__ccgo_ptr(bp + 136)) != me && !(pid_alive(tls, db, *(*int32_t)(__ccgo_ptr(bp + 136))) != 0); v6 {
 				{
 					__atomic_compare_exchange_ptr5 = sh + 56
 					*(*int32_t)(__ccgo_ptr(bp + 144)) = me
@@ -41390,7 +41272,7 @@ func Xmw_mp_lock(tls *libc.TLS, db uintptr) {
 		}
 		if spin < uint32(400) {
 		} else {
-			if mp_sleep_us(tls) > 0 && mp_crowded(tls, unsafe.Pointer(db)) != 0 {
+			if mp_sleep_us(tls) > 0 && mp_crowded(tls, db) != 0 {
 				*(*timespec)(__ccgo_ptr(bp + 152)) = timespec{
 					Ftv_nsec: mp_sleep_us(tls) * int32(1000),
 				}
@@ -41456,27 +41338,19 @@ func Xmw_mp_unlock(tls *libc.TLS, db uintptr) {
 	libc.Xpthread_mutex_unlock(tls, db+2944)
 }
 
-func mw_mp_pid_alive__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, pid int32_t) (r uint8) {
+func Xmw_mp_pid_alive(tls *libc.TLS, db uintptr, pid int32_t) (r uint8) {
 	return pid_alive(tls, db, pid)
 }
 
-func Xmw_mp_pid_alive(tls *libc.TLS, db uintptr, pid int32_t) uint8 {
-	return mw_mp_pid_alive__ccgo_gp(tls, unsafe.Pointer(db), pid)
-}
-
-func mw_mp_reap_dead_slots__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
-	slot_reclaim_dead(tls, db)
-}
-
 func Xmw_mp_reap_dead_slots(tls *libc.TLS, db uintptr) {
-	mw_mp_reap_dead_slots__ccgo_gp(tls, unsafe.Pointer(db))
+	slot_reclaim_dead(tls, db)
 }
 
 // C documentation
 //
 //	// A slot that is being cleaned holds -(pid of the cleaner + 1): a cleaner that is killed half way leaves a slot that the next one takes over (it was a plain -1, which nobody ever freed: the slot
 //	// was lost for ever). The cleaner looks again at the owner after it took the slot: a process that was given the pid of the dead one, and took the slot in between, is alive and keeps it.
-func slot_reclaim_dead(tls *libc.TLS, db unsafe.Pointer) {
+func slot_reclaim_dead(tls *libc.TLS, db uintptr) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, sh uintptr
@@ -41491,7 +41365,7 @@ func slot_reclaim_dead(tls *libc.TLS, db unsafe.Pointer) {
 	var _ /* __atomic_store_tmp at bp+36 */ int32_t
 	var _ /* pid at bp+0 */ int32_t
 	_, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, i, mark, sh, v2, v3
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	mark = -(libc.Xgetpid(tls) + int32(1))
 	i = 0
 	for {
@@ -41555,7 +41429,7 @@ func slot_reclaim_dead(tls *libc.TLS, db unsafe.Pointer) {
 	}
 }
 
-func mw_mp_slot_alloc__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r int32) {
+func Xmw_mp_slot_alloc(tls *libc.TLS, db uintptr) (r int32) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var __atomic_compare_exchange_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, sh uintptr
@@ -41566,7 +41440,7 @@ func mw_mp_slot_alloc__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r int32) {
 	var _ /* __atomic_store_tmp at bp+8 */ uint64_t
 	var _ /* exp at bp+0 */ int32_t
 	_, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, i, pass, sh, v3
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	pass = 0
 	for {
 		if !(pass < int32(2)) {
@@ -41615,11 +41489,7 @@ func mw_mp_slot_alloc__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r int32) {
 	return -int32(1)
 }
 
-func Xmw_mp_slot_alloc(tls *libc.TLS, db uintptr) int32 {
-	return mw_mp_slot_alloc__ccgo_gp(tls, unsafe.Pointer(db))
-}
-
-func mw_mp_slot_free__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, slot int32) {
+func Xmw_mp_slot_free(tls *libc.TLS, db uintptr, slot int32) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2 uintptr
@@ -41631,24 +41501,20 @@ func mw_mp_slot_free__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, slot int32) {
 		return
 	}
 	{
-		__atomic_store_ptr = *(*uintptr)(unsafe.Add(db, 2936)) + 39944 + uintptr(slot)*32 + 8
+		__atomic_store_ptr = (*mw_db)(unsafe.Pointer(db)).Fshm + 39944 + uintptr(slot)*32 + 8
 		*(*uint64_t)(__ccgo_ptr(bp)) = ^libc.Uint64FromUint64(0)
 		libc.X__atomic_storeUint64(tls, __atomic_store_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	}
 	{
-		__atomic_store_ptr1 = *(*uintptr)(unsafe.Add(db, 2936)) + 39944 + uintptr(slot)*32 + 16
+		__atomic_store_ptr1 = (*mw_db)(unsafe.Pointer(db)).Fshm + 39944 + uintptr(slot)*32 + 16
 		*(*int64_t)(__ccgo_ptr(bp + 8)) = int64(libc.Int32FromInt32(0))
 		libc.X__atomic_storeInt64(tls, __atomic_store_ptr1, bp+8, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	}
 	{
-		__atomic_store_ptr2 = *(*uintptr)(unsafe.Add(db, 2936)) + 39944 + uintptr(slot)*32
+		__atomic_store_ptr2 = (*mw_db)(unsafe.Pointer(db)).Fshm + 39944 + uintptr(slot)*32
 		*(*int32_t)(__ccgo_ptr(bp + 16)) = libc.Int32FromInt32(0)
 		libc.X__atomic_storeInt32(tls, __atomic_store_ptr2, bp+16, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	}
-}
-
-func Xmw_mp_slot_free(tls *libc.TLS, db uintptr, slot int32) {
-	mw_mp_slot_free__ccgo_gp(tls, unsafe.Pointer(db), slot)
 }
 
 // C documentation
@@ -41656,25 +41522,21 @@ func Xmw_mp_slot_free(tls *libc.TLS, db uintptr, slot int32) {
 //	// Publishes the snapshot epoch in the lane's slot. The caller read it from db->epoch and must re-check
 //	// compact_T afterwards: a compactor announces its target, fences, then re-scans the slots, so either it
 //	// sees this snapshot (and lowers its target) or we see its target (and refresh to a newer snapshot).
-func mw_mp_snapshot_register__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
+func Xmw_mp_snapshot_register(tls *libc.TLS, lane uintptr) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_store_ptr uintptr
 	var _ /* __atomic_store_tmp at bp+0 */ uint64_t
 	_ = __atomic_store_ptr
 	{
-		__atomic_store_ptr = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fshm + 39944 + uintptr(*(*int32)(unsafe.Add(lane, 348)))*32 + 8
-		*(*uint64_t)(__ccgo_ptr(bp)) = *(*uint64_t)(unsafe.Add(lane, 272))
+		__atomic_store_ptr = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fshm + 39944 + uintptr((*mw_lane)(unsafe.Pointer(lane)).Fmp_slot)*32 + 8
+		*(*uint64_t)(__ccgo_ptr(bp)) = (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch
 		libc.X__atomic_storeUint64(tls, __atomic_store_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	} // seq_cst
 	__atomic_thread_fence(tls, int32(memory_order_seq_cst))
 }
 
-func Xmw_mp_snapshot_register(tls *libc.TLS, lane uintptr) {
-	mw_mp_snapshot_register__ccgo_gp(tls, unsafe.Pointer(lane))
-}
-
-func mw_mp_global_oldest__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint64_t) {
+func Xmw_mp_global_oldest(tls *libc.TLS, db uintptr) (r uint64_t) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, sh uintptr
@@ -41685,7 +41547,7 @@ func mw_mp_global_oldest__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint64_t)
 	var _ /* __atomic_load_tmp at bp+16 */ uint64_t
 	var _ /* __atomic_load_tmp at bp+8 */ int32_t
 	_, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, i, oldest, pid, s, sh, v1, v3
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	{
 		__atomic_load_ptr = sh + 16
 		libc.X__atomic_loadUint64(tls, __atomic_load_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -41723,48 +41585,28 @@ func mw_mp_global_oldest__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint64_t)
 	return oldest
 }
 
-func Xmw_mp_global_oldest(tls *libc.TLS, db uintptr) uint64_t {
-	return mw_mp_global_oldest__ccgo_gp(tls, unsafe.Pointer(db))
-}
-
 // MARK: - compaction coordination and log reset -
 
-func mw_mp_rebase_lock__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
-	fcntl_lock(tls, *(*int32)(unsafe.Add(db, 2912)), libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(4), int32(F_WRLCK), libc.BoolUint8(true1 != 0))
-}
-
 func Xmw_mp_rebase_lock(tls *libc.TLS, db uintptr) {
-	mw_mp_rebase_lock__ccgo_gp(tls, unsafe.Pointer(db))
-}
-
-func mw_mp_rebase_unlock__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
-	fcntl_lock(tls, *(*int32)(unsafe.Add(db, 2912)), libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(4), int32(F_UNLCK), libc.BoolUint8(false1 != 0))
+	fcntl_lock(tls, (*mw_db)(unsafe.Pointer(db)).Fmp_pubfd, libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(4), int32(F_WRLCK), libc.BoolUint8(true1 != 0))
 }
 
 func Xmw_mp_rebase_unlock(tls *libc.TLS, db uintptr) {
-	mw_mp_rebase_unlock__ccgo_gp(tls, unsafe.Pointer(db))
+	fcntl_lock(tls, (*mw_db)(unsafe.Pointer(db)).Fmp_pubfd, libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(4), int32(F_UNLCK), libc.BoolUint8(false1 != 0))
 }
 
-func mw_mp_compaction_lock__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint8) {
-	return libc.BoolUint8(fcntl_lock(tls, *(*int32)(unsafe.Add(db, 2912)), libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(1), int32(F_WRLCK), libc.BoolUint8(false1 != 0)) == 0)
-}
-
-func Xmw_mp_compaction_lock(tls *libc.TLS, db uintptr) uint8 {
-	return mw_mp_compaction_lock__ccgo_gp(tls, unsafe.Pointer(db))
-}
-
-func mw_mp_compaction_unlock__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
-	fcntl_lock(tls, *(*int32)(unsafe.Add(db, 2912)), libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(1), int32(F_UNLCK), libc.BoolUint8(false1 != 0))
+func Xmw_mp_compaction_lock(tls *libc.TLS, db uintptr) (r uint8) {
+	return libc.BoolUint8(fcntl_lock(tls, (*mw_db)(unsafe.Pointer(db)).Fmp_pubfd, libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(1), int32(F_WRLCK), libc.BoolUint8(false1 != 0)) == 0)
 }
 
 func Xmw_mp_compaction_unlock(tls *libc.TLS, db uintptr) {
-	mw_mp_compaction_unlock__ccgo_gp(tls, unsafe.Pointer(db))
+	fcntl_lock(tls, (*mw_db)(unsafe.Pointer(db)).Fmp_pubfd, libc.Int64FromInt32(1)<<libc.Int32FromInt32(20)+libc.Int64FromInt32(1), int32(F_UNLCK), libc.BoolUint8(false1 != 0))
 }
 
 // C documentation
 //
 //	// Compaction target: announced, fenced, re-scanned (see mw_mp_snapshot_register).
-func mw_mp_compaction_target__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint64_t) {
+func Xmw_mp_compaction_target(tls *libc.TLS, db uintptr) (r uint64_t) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var __atomic_compare_exchange_ptr, __atomic_load_ptr, sh uintptr
@@ -41776,8 +41618,8 @@ func mw_mp_compaction_target__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint6
 	var _ /* __atomic_load_tmp at bp+8 */ uint64_t
 	var _ /* cur at bp+0 */ uint64_t
 	_, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_load_ptr, sh, t0, t1, v1, v2, v3, v4
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
-	t0 = mw_mp_global_oldest__ccgo_gp(tls, db)
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
+	t0 = Xmw_mp_global_oldest(tls, db)
 	{
 		__atomic_load_ptr = sh + 40
 		libc.X__atomic_loadUint64(tls, __atomic_load_ptr, bp+8, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -41797,17 +41639,13 @@ func mw_mp_compaction_target__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint6
 		}
 	}
 	__atomic_thread_fence(tls, int32(memory_order_seq_cst))
-	t1 = mw_mp_global_oldest__ccgo_gp(tls, db)
+	t1 = Xmw_mp_global_oldest(tls, db)
 	if t1 < t0 {
 		v4 = t1
 	} else {
 		v4 = t0
 	}
 	return v4
-}
-
-func Xmw_mp_compaction_target(tls *libc.TLS, db uintptr) uint64_t {
-	return mw_mp_compaction_target__ccgo_gp(tls, unsafe.Pointer(db))
 }
 
 // MARK: - schema barrier across processes -
@@ -41817,7 +41655,7 @@ func Xmw_mp_compaction_target(tls *libc.TLS, db uintptr) uint64_t {
 // processes' new write transactions are refused with SQLITE_BUSY (their busy handler waits) while it runs, and the
 // DDL first waits (bounded) for their in-flight writers.
 
-func mw_mp_ddl_begin__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
+func Xmw_mp_ddl_begin(tls *libc.TLS, db uintptr) {
 	bp := tls.Alloc(64)
 	defer tls.Free(64)
 	var __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, sh uintptr
@@ -41834,7 +41672,7 @@ func mw_mp_ddl_begin__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 	var _ /* ts at bp+16 */ timespec
 	var _ /* ts at bp+48 */ timespec
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, busy, i, i1, k, me, pid, sh, v2, v3, v4, v5
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	me = libc.Xgetpid(tls)
 	i = 0
 	for {
@@ -41923,11 +41761,7 @@ func mw_mp_ddl_begin__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 	}
 }
 
-func Xmw_mp_ddl_begin(tls *libc.TLS, db uintptr) {
-	mw_mp_ddl_begin__ccgo_gp(tls, unsafe.Pointer(db))
-}
-
-func mw_mp_ddl_end__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
+func Xmw_mp_ddl_end(tls *libc.TLS, db uintptr) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_compare_exchange_ptr uintptr
@@ -41937,18 +41771,14 @@ func mw_mp_ddl_end__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 	_, _ = __atomic_compare_exchange_ptr, v1
 	*(*int32_t)(__ccgo_ptr(bp)) = libc.Xgetpid(tls)
 	{
-		__atomic_compare_exchange_ptr = *(*uintptr)(unsafe.Add(db, 2936)) + 17264
+		__atomic_compare_exchange_ptr = (*mw_db)(unsafe.Pointer(db)).Fshm + 17264
 		*(*int32_t)(__ccgo_ptr(bp + 4)) = libc.Int32FromInt32(0)
 		v1 = libc.X__atomic_compare_exchangeInt32(tls, __atomic_compare_exchange_ptr, bp, bp+4, libc.Int32FromInt32(0), libc.Int32FromInt32(__ATOMIC_SEQ_CST), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	}
 	_ = v1
 }
 
-func Xmw_mp_ddl_end(tls *libc.TLS, db uintptr) {
-	mw_mp_ddl_end__ccgo_gp(tls, unsafe.Pointer(db))
-}
-
-func mw_mp_ddl_blocked__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint8) {
+func Xmw_mp_ddl_blocked(tls *libc.TLS, db uintptr) (r uint8) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr uintptr
@@ -41956,7 +41786,7 @@ func mw_mp_ddl_blocked__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint8) {
 	var _ /* __atomic_load_tmp at bp+0 */ int32_t
 	_, _, _ = __atomic_load_ptr, cur, v1
 	{
-		__atomic_load_ptr = *(*uintptr)(unsafe.Add(db, 2936)) + 17264
+		__atomic_load_ptr = (*mw_db)(unsafe.Pointer(db)).Fshm + 17264
 		libc.X__atomic_loadInt32(tls, __atomic_load_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 		v1 = *(*int32_t)(__ccgo_ptr(bp))
 	}
@@ -41964,20 +41794,16 @@ func mw_mp_ddl_blocked__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint8) {
 	return libc.BoolUint8(cur != 0 && cur != libc.Xgetpid(tls) && pid_alive(tls, db, cur) != 0)
 }
 
-func Xmw_mp_ddl_blocked(tls *libc.TLS, db uintptr) uint8 {
-	return mw_mp_ddl_blocked__ccgo_gp(tls, unsafe.Pointer(db))
-}
-
-func mw_mp_writing__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, on uint8) {
+func Xmw_mp_writing(tls *libc.TLS, lane uintptr, on uint8) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_store_ptr uintptr
 	var v1 int32
 	var _ /* __atomic_store_tmp at bp+0 */ int32_t
 	_, _ = __atomic_store_ptr, v1
-	if *(*int32)(unsafe.Add(lane, 348)) >= 0 {
+	if (*mw_lane)(unsafe.Pointer(lane)).Fmp_slot >= 0 {
 		{
-			__atomic_store_ptr = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fshm + 39944 + uintptr(*(*int32)(unsafe.Add(lane, 348)))*32 + 24
+			__atomic_store_ptr = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fshm + 39944 + uintptr((*mw_lane)(unsafe.Pointer(lane)).Fmp_slot)*32 + 24
 			if on != 0 {
 				v1 = int32(1)
 			} else {
@@ -41987,10 +41813,6 @@ func mw_mp_writing__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, on uint8) {
 			libc.X__atomic_storeInt32(tls, __atomic_store_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 		}
 	}
-}
-
-func Xmw_mp_writing(tls *libc.TLS, lane uintptr, on uint8) {
-	mw_mp_writing__ccgo_gp(tls, unsafe.Pointer(lane), on)
 }
 
 // C documentation
@@ -42188,17 +42010,16 @@ func adm_wake_head(tls *libc.TLS, sh uintptr, h uint64_t) {
 	_ = libc.BoolUint8(true1 != 0)
 }
 
-func mw_mp_admit__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
+func Xmw_mp_admit(tls *libc.TLS, lane uintptr) (r int32) {
 	bp := tls.Alloc(160)
 	defer tls.Free(160)
-	var __atomic_compare_exchange_ptr, __atomic_compare_exchange_ptr1, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr10, __atomic_load_ptr11, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, db, e, sh, v6 uintptr
+	var __atomic_compare_exchange_ptr, __atomic_compare_exchange_ptr1, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr10, __atomic_load_ptr11, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, db, e, sh, v3 uintptr
 	var adm, ahead, t, tadm0, v15 uint64_t
 	var cap1, from, i, i1, i2, n, v, v1, v7, v8 int32
 	var me, pid1, v5 int32_t
 	var timeout_us1, w, v14, v2 uint32_t
 	var v11 uint64
 	var v20 bool
-	var v3 unsafe.Pointer
 	var v30 uint32
 	var _ /* __atomic_compare_exchange_tmp at bp+140 */ int32_t
 	var _ /* __atomic_compare_exchange_tmp at bp+88 */ int32_t
@@ -42222,8 +42043,8 @@ func mw_mp_admit__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
 	var _ /* pid at bp+132 */ int32_t
 	var _ /* t0 at bp+48 */ timespec
 	var _ /* ts at bp+16 */ timespec
-	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_compare_exchange_ptr1, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr10, __atomic_load_ptr11, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, adm, ahead, cap1, db, e, from, i, i1, i2, me, n, pid1, sh, t, tadm0, timeout_us1, v, w, v1, v11, v14, v15, v2, v20, v3, v30, v5, v6, v7, v8
-	db = *(*uintptr)(lane)
+	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_compare_exchange_ptr1, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr10, __atomic_load_ptr11, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, adm, ahead, cap1, db, e, from, i, i1, i2, me, n, pid1, sh, t, tadm0, timeout_us1, v, w, v1, v11, v14, v15, v2, v20, v3, v30, v5, v7, v8
+	db = (*mw_lane)(unsafe.Pointer(lane)).Fdb
 	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	{
 		__atomic_load_ptr2 = db + 2868
@@ -42234,9 +42055,9 @@ func mw_mp_admit__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
 	if cap1 <= 0 {
 		return 0
 	}
-	v3 = unsafe.Add(lane, 148)
-	v2 = *(*uint32_t)(v3)
-	*(*uint32_t)(v3) = *(*uint32_t)(v3) + 1
+	v3 = lane + 148
+	v2 = *(*uint32_t)(unsafe.Pointer(v3))
+	*(*uint32_t)(unsafe.Pointer(v3)) = *(*uint32_t)(unsafe.Pointer(v3)) + 1
 	if v2%uint32(64) == uint32(0) { // (how many processes are there? not worth a scan per transaction)
 		n = 0
 		i = 0
@@ -42257,9 +42078,9 @@ func mw_mp_admit__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
 			;
 			i = i + 1
 		}
-		v6 = uintptr(unsafe.Pointer(&from_c))
+		v3 = uintptr(unsafe.Pointer(&from_c))
 		{
-			__atomic_load_ptr = v6
+			__atomic_load_ptr = v3
 			libc.X__atomic_loadInt32(tls, __atomic_load_ptr, bp, int32(memory_order_relaxed))
 			v1 = *(*int32)(__ccgo_ptr(bp))
 		}
@@ -42273,7 +42094,7 @@ func mw_mp_admit__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
 			}
 			v = v7
 			{
-				__atomic_store_ptr = v6
+				__atomic_store_ptr = v3
 				*(*int32)(__ccgo_ptr(bp + 4)) = v
 				libc.X__atomic_storeInt32(tls, __atomic_store_ptr, bp+4, int32(memory_order_relaxed))
 			}
@@ -42287,9 +42108,9 @@ func mw_mp_admit__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
 			*(*int32)(__ccgo_ptr(bp + 40)) = n
 			libc.X__atomic_storeInt32(tls, __atomic_store_ptr1, bp+40, int32(memory_order_relaxed))
 		}
-		*(*uint8)(unsafe.Add(lane, 152)) = libc.BoolUint8(n > cap1 && n > from)
+		(*mw_lane)(unsafe.Pointer(lane)).Fadm_crowded = libc.BoolUint8(n > cap1 && n > from)
 	}
-	if !(*(*uint8)(unsafe.Add(lane, 152)) != 0) {
+	if !((*mw_lane)(unsafe.Pointer(lane)).Fadm_crowded != 0) {
 		return 0
 	}
 	// A FIFO queue of tickets. The waiter whose turn it is takes a free slot; a release wakes the head, and a grab wakes the next one (it may find another slot free): a waiter
@@ -42351,7 +42172,7 @@ _12:
 				}
 				if v20 && v1 != 0 {
 					adm_raise(tls, sh+8296, t+uint64(1))
-					*(*int32)(unsafe.Add(lane, 140)) = i1
+					(*mw_lane)(unsafe.Pointer(lane)).Fadm_slot = i1
 					{
 						__atomic_load_ptr7 = sh + 8288
 						libc.X__atomic_loadUint64(tls, __atomic_load_ptr7, bp+96, int32(memory_order_relaxed))
@@ -42368,7 +42189,7 @@ _12:
 					} else {
 						v11 = uint64(0)
 					}
-					*(*uint64_t)(unsafe.Add(lane, 320)) = v11
+					(*mw_lane)(unsafe.Pointer(lane)).Fadm_t0 = v11
 					return int32(1)
 				}
 				goto _17
@@ -42445,7 +42266,7 @@ _12:
 					v5 = *(*int32_t)(__ccgo_ptr(bp + 136))
 				}
 				*(*int32_t)(__ccgo_ptr(bp + 132)) = v5
-				if *(*int32_t)(__ccgo_ptr(bp + 132)) > 0 && *(*int32_t)(__ccgo_ptr(bp + 132)) != me && !(pid_alive(tls, unsafe.Pointer(db), *(*int32_t)(__ccgo_ptr(bp + 132))) != 0) {
+				if *(*int32_t)(__ccgo_ptr(bp + 132)) > 0 && *(*int32_t)(__ccgo_ptr(bp + 132)) != me && !(pid_alive(tls, db, *(*int32_t)(__ccgo_ptr(bp + 132))) != 0) {
 					{
 						__atomic_compare_exchange_ptr1 = sh + 17008 + uintptr(i2)*4
 						*(*int32_t)(__ccgo_ptr(bp + 140)) = libc.Int32FromInt32(0)
@@ -42466,7 +42287,7 @@ _12:
 					v5 = *(*int32_t)(__ccgo_ptr(bp + 144))
 				} // near the head: the head waiter may have died
 				pid1 = v5
-				if pid1 > 0 && pid1 != me && !(pid_alive(tls, unsafe.Pointer(db), pid1) != 0) {
+				if pid1 > 0 && pid1 != me && !(pid_alive(tls, db, pid1) != 0) {
 					adm_raise(tls, sh+8296, adm+uint64(1))
 					adm_wake_head(tls, sh, adm+uint64(1))
 				}
@@ -42480,11 +42301,7 @@ _12:
 
 var from_c = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 
-func Xmw_mp_admit(tls *libc.TLS, lane uintptr) int32 {
-	return mw_mp_admit__ccgo_gp(tls, unsafe.Pointer(lane))
-}
-
-func mw_mp_admit_release__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
+func Xmw_mp_admit_release(tls *libc.TLS, lane uintptr) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_store_ptr, sh uintptr
@@ -42500,16 +42317,16 @@ func mw_mp_admit_release__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
 	var _ /* __atomic_load_tmp at bp+8 */ uint64_t
 	var _ /* __atomic_store_tmp at bp+24 */ int32_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_store_ptr, ad, adm, busy, cap1, i, sh, tk, v1, v3, v4, v5, v6
-	if *(*int32)(unsafe.Add(lane, 140)) < 0 {
+	if (*mw_lane)(unsafe.Pointer(lane)).Fadm_slot < 0 {
 		return
 	}
 	if Xmw_timing_on != 0 {
-		Xmw_stage_add(tls, int32(MW_ST_ADM_HOLD), Xmw_stage_now(tls)-*(*uint64_t)(unsafe.Add(lane, 320)))
+		Xmw_stage_add(tls, int32(MW_ST_ADM_HOLD), Xmw_stage_now(tls)-(*mw_lane)(unsafe.Pointer(lane)).Fadm_t0)
 	}
 	if Xmw_timing_on != 0 {
 		busy = 0
 		{
-			__atomic_load_ptr = *(*uintptr)(lane) + 2868
+			__atomic_load_ptr = (*mw_lane)(unsafe.Pointer(lane)).Fdb + 2868
 			libc.X__atomic_loadInt32(tls, __atomic_load_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			v1 = *(*int32)(__ccgo_ptr(bp))
 		}
@@ -42520,7 +42337,7 @@ func mw_mp_admit_release__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
 				break
 			}
 			{
-				__atomic_load_ptr1 = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fshm + 17008 + uintptr(i)*4
+				__atomic_load_ptr1 = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fshm + 17008 + uintptr(i)*4
 				libc.X__atomic_loadInt32(tls, __atomic_load_ptr1, bp+4, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 				v3 = *(*int32_t)(__ccgo_ptr(bp + 4))
 			}
@@ -42535,13 +42352,13 @@ func mw_mp_admit_release__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
 		Xmw_count_add(tls, int32(MW_C_ADM_BUSY), uint64(busy))
 		Xmw_count_add(tls, int32(MW_C_ADM_SAMPLES), uint64(1))
 		{
-			__atomic_load_ptr2 = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fshm + 8288
+			__atomic_load_ptr2 = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fshm + 8288
 			libc.X__atomic_loadUint64(tls, __atomic_load_ptr2, bp+8, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			v4 = *(*uint64_t)(__ccgo_ptr(bp + 8))
 		}
 		tk = v4
 		{
-			__atomic_load_ptr3 = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fshm + 8296
+			__atomic_load_ptr3 = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fshm + 8296
 			libc.X__atomic_loadUint64(tls, __atomic_load_ptr3, bp+16, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			v5 = *(*uint64_t)(__ccgo_ptr(bp + 16))
 		}
@@ -42554,12 +42371,12 @@ func mw_mp_admit_release__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
 		Xmw_count_add(tls, int32(MW_C_ADM_WAITERS), v6)
 	}
 	{
-		__atomic_store_ptr = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fshm + 17008 + uintptr(*(*int32)(unsafe.Add(lane, 140)))*4
+		__atomic_store_ptr = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fshm + 17008 + uintptr((*mw_lane)(unsafe.Pointer(lane)).Fadm_slot)*4
 		*(*int32_t)(__ccgo_ptr(bp + 24)) = libc.Int32FromInt32(0)
 		libc.X__atomic_storeInt32(tls, __atomic_store_ptr, bp+24, int32(memory_order_release))
 	}
-	*(*int32)(unsafe.Add(lane, 140)) = -int32(1)
-	sh = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fshm
+	(*mw_lane)(unsafe.Pointer(lane)).Fadm_slot = -int32(1)
+	sh = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fshm
 	{
 		__atomic_load_ptr4 = sh + 8296
 		libc.X__atomic_loadUint64(tls, __atomic_load_ptr4, bp+32, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -42574,10 +42391,6 @@ func mw_mp_admit_release__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
 	if v5 > adm {
 		adm_wake_head(tls, sh, adm)
 	} // a slot is free: the head waiter takes it
-}
-
-func Xmw_mp_admit_release(tls *libc.TLS, lane uintptr) {
-	mw_mp_admit_release__ccgo_gp(tls, unsafe.Pointer(lane))
 }
 
 const FILE_ATTRIBUTE_NORMAL1 = 128
@@ -42707,10 +42520,9 @@ func fail_at(tls *libc.TLS, what uintptr) (r int32) {
 //
 //	// ---- names: UTF-8 to UTF-16, with the prefix that lifts the limit of 260 characters on an absolute path ----
 func wide_path(tls *libc.TLS, p uintptr) (r uintptr) {
-	var c unsafe.Pointer
+	var c, w uintptr
 	var n int32
 	var off size_t
-	var w uintptr
 	_, _, _, _ = c, n, off, w
 	n = libc.XMultiByteToWideChar(tls, uint32(CP_UTF8), uint32(0), p, -int32(1), libc.UintptrFromInt32(0), 0)
 	if n <= 0 {
@@ -42739,18 +42551,18 @@ func wide_path(tls *libc.TLS, p uintptr) (r uintptr) {
 		return libc.UintptrFromInt32(0)
 	}
 	if off != 0 {
-		c = unsafe.Pointer(w + uintptr(off)*2)
+		c = w + uintptr(off)*2
 		for {
-			if !(*(*wchar_t)(c) != 0) {
+			if !(*(*wchar_t)(__ccgo_ptr(c)) != 0) {
 				break
 			}
-			if int32(*(*wchar_t)(c)) == int32('/') {
-				*(*wchar_t)(c) = uint16('\\')
+			if int32(*(*wchar_t)(__ccgo_ptr(c))) == int32('/') {
+				*(*wchar_t)(__ccgo_ptr(c)) = uint16('\\')
 			}
 			goto _1
 		_1:
 			;
-			c = unsafe.Add(c, 2)
+			c += 2
 		}
 	}
 	return w
@@ -42914,7 +42726,7 @@ func Xmw_win_pwrite(tls *libc.TLS, fd int32, buf uintptr, n size_t, off off_t) (
 
 var __func__1 = [14]int8{'m', 'w', '_', 'w', 'i', 'n', '_', 'p', 'w', 'r', 'i', 't', 'e'}
 
-func mw_win_pwritev__ccgo_gp(tls *libc.TLS, fd int32, iov unsafe.Pointer, cnt int32, off off_t) (r ssize_t) {
+func Xmw_win_pwritev(tls *libc.TLS, fd int32, iov uintptr, cnt int32, off off_t) (r ssize_t) {
 	var i int32
 	var left size_t
 	var p uintptr
@@ -42927,8 +42739,8 @@ func mw_win_pwritev__ccgo_gp(tls *libc.TLS, fd int32, iov unsafe.Pointer, cnt in
 		if !(i < cnt) {
 			break
 		}
-		p = *(*uintptr)(unsafe.Add(iov, uintptr(i)*16))
-		left = *(*size_t)(unsafe.Add(unsafe.Add(iov, uintptr(i)*16), 8))
+		p = (*(*iovec)(__ccgo_ptr(iov + uintptr(i)*16))).Fiov_base
+		left = (*(*iovec)(__ccgo_ptr(iov + uintptr(i)*16))).Fiov_len
 		for left != 0 {
 			w = Xmw_win_pwrite(tls, fd, p, left, off+total)
 			if w < 0 {
@@ -42952,10 +42764,6 @@ func mw_win_pwritev__ccgo_gp(tls *libc.TLS, fd int32, iov unsafe.Pointer, cnt in
 		i = i + 1
 	}
 	return total
-}
-
-func Xmw_win_pwritev(tls *libc.TLS, fd int32, iov uintptr, cnt int32, off off_t) ssize_t {
-	return mw_win_pwritev__ccgo_gp(tls, fd, unsafe.Pointer(iov), cnt, off)
 }
 
 func Xmw_win_fsync(tls *libc.TLS, fd int32) (r int32) {
@@ -43172,16 +42980,16 @@ func Xmw_win_sysconf(tls *libc.TLS, name int32) (r int32) {
 	return -int32(1)
 }
 
-func mw_win_nanosleep__ccgo_gp(tls *libc.TLS, req unsafe.Pointer, rem unsafe.Pointer) (r int32) {
-	if rem != nil {
-		*(*time_t)(rem) = 0
-		*(*int32)(unsafe.Add(rem, 8)) = 0
+func mw_win_nanosleep__ccgo_gp(tls *libc.TLS, req unsafe.Pointer, rem uintptr) (r int32) {
+	if rem != 0 {
+		(*timespec)(unsafe.Pointer(rem)).Ftv_sec = 0
+		(*timespec)(unsafe.Pointer(rem)).Ftv_nsec = 0
 	}
 	return mw_ccgo_nanosleep(tls, *(*time_t)(req)*int64(1000000000)+int64(*(*int32)(unsafe.Add(req, 8))))
 }
 
 func Xmw_win_nanosleep(tls *libc.TLS, req uintptr, rem uintptr) int32 {
-	return mw_win_nanosleep__ccgo_gp(tls, unsafe.Pointer(req), unsafe.Pointer(rem))
+	return mw_win_nanosleep__ccgo_gp(tls, unsafe.Pointer(req), rem)
 }
 
 func Xmw_win_usleep(tls *libc.TLS, us uint32) (r int32) {
@@ -43191,7 +42999,7 @@ func Xmw_win_usleep(tls *libc.TLS, us uint32) (r int32) {
 		Ftv_sec:  int64(us / libc.Uint32FromUint32(1000000)),
 		Ftv_nsec: int32(us%libc.Uint32FromUint32(1000000)) * int32(1000),
 	}
-	return mw_win_nanosleep__ccgo_gp(tls, unsafe.Pointer(&ts), nil)
+	return mw_win_nanosleep__ccgo_gp(tls, unsafe.Pointer(&ts), libc.UintptrFromInt32(0))
 }
 
 // C documentation
@@ -43203,16 +43011,12 @@ var anon_once = INIT_ONCE{}
 var anon [1024]uintptr
 var nanon int32
 
-func anon_init__ccgo_gp(tls *libc.TLS, o unsafe.Pointer, p unsafe.Pointer, c unsafe.Pointer) (r BOOL) {
+func anon_init(tls *libc.TLS, o PINIT_ONCE, p PVOID, c uintptr) (r BOOL) {
 	_ = o
 	_ = p
 	_ = c
 	libc.XInitializeCriticalSection(tls, uintptr(unsafe.Pointer(&anon_cs)))
 	return int32(TRUE)
-}
-
-func anon_init(tls *libc.TLS, o PINIT_ONCE, p PVOID, c uintptr) BOOL {
-	return anon_init__ccgo_gp(tls, unsafe.Pointer(o), unsafe.Pointer(p), unsafe.Pointer(c))
 }
 
 func anon_add(tls *libc.TLS, a uintptr) {
@@ -43228,7 +43032,7 @@ func anon_add(tls *libc.TLS, a uintptr) {
 	libc.XLeaveCriticalSection(tls, uintptr(unsafe.Pointer(&anon_cs)))
 }
 
-func anon_take(tls *libc.TLS, a unsafe.Pointer) (r int32) {
+func anon_take(tls *libc.TLS, a uintptr) (r int32) {
 	var found, i, v2 int32
 	_, _, _ = found, i, v2
 	InitOnceExecuteOnce(tls, uintptr(unsafe.Pointer(&anon_once)), __ccgo_fp(anon_init), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
@@ -43239,7 +43043,7 @@ func anon_take(tls *libc.TLS, a unsafe.Pointer) (r int32) {
 		if !(i < nanon) {
 			break
 		}
-		if anon[i] == uintptr(a) {
+		if anon[i] == a {
 			nanon = nanon - 1
 			v2 = nanon
 			anon[i] = anon[v2]
@@ -43255,7 +43059,7 @@ func anon_take(tls *libc.TLS, a unsafe.Pointer) (r int32) {
 	return found
 }
 
-func mw_win_mmap__ccgo_gp(tls *libc.TLS, addr unsafe.Pointer, len1 size_t, prot int32, flags int32, fd int32, off off_t) (r uintptr) {
+func Xmw_win_mmap(tls *libc.TLS, addr uintptr, len1 size_t, prot int32, flags int32, fd int32, off off_t) (r uintptr) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var e DWORD
@@ -43329,15 +43133,11 @@ func mw_win_mmap__ccgo_gp(tls *libc.TLS, addr unsafe.Pointer, len1 size_t, prot 
 
 var __func__7 = [12]int8{'m', 'w', '_', 'w', 'i', 'n', '_', 'm', 'm', 'a', 'p'}
 
-func Xmw_win_mmap(tls *libc.TLS, addr uintptr, len1 size_t, prot int32, flags int32, fd int32, off off_t) uintptr {
-	return mw_win_mmap__ccgo_gp(tls, unsafe.Pointer(addr), len1, prot, flags, fd, off)
-}
-
 func Xmw_win_munmap(tls *libc.TLS, addr uintptr, len1 size_t) (r int32) {
 	var v1 int32
 	_ = v1
 	_ = len1
-	if anon_take(tls, unsafe.Pointer(addr)) != 0 {
+	if anon_take(tls, addr) != 0 {
 		if VirtualFree(tls, addr, uint64(0), uint32(MEM_RELEASE1)) != 0 {
 			v1 = 0
 		} else {
@@ -43440,7 +43240,7 @@ func Xmw_win_flock(tls *libc.TLS, fd int32, op int32) (r int32) {
 	defer tls.Free(32)
 	var h HANDLE
 	var rc, rc1, rc2, rc3 int32
-	var st unsafe.Pointer
+	var st uintptr
 	var wait BOOL
 	var was uint8
 	_, _, _, _, _, _, _, _ = h, rc, rc1, rc2, rc3, st, wait, was
@@ -43455,32 +43255,32 @@ func Xmw_win_flock(tls *libc.TLS, fd int32, op int32) (r int32) {
 		*(*int32)(__ccgo_ptr(libc.X_errno(tls))) = int32(EBADF)
 		return -int32(1)
 	}
-	st = unsafe.Pointer(uintptr(unsafe.Pointer(&fl_state)) + uintptr(fd))
+	st = uintptr(unsafe.Pointer(&fl_state)) + uintptr(fd)
 	wait = libc.BoolInt32(!(op&libc.Int32FromInt32(LOCK_NB) != 0))
 	if op&int32(LOCK_UN) != 0 {
-		if *(*uint8)(st) != 0 {
+		if *(*uint8)(__ccgo_ptr(st)) != 0 {
 			unlock_byte(tls, h, FL_P)
-			if int32(*(*uint8)(st)) == int32(2) {
+			if int32(*(*uint8)(__ccgo_ptr(st))) == int32(2) {
 				unlock_byte(tls, h, FL_G)
 			}
 		}
-		*(*uint8)(st) = uint8(0)
+		*(*uint8)(__ccgo_ptr(st)) = uint8(0)
 		return 0
 	}
 	if op&int32(LOCK_EX) != 0 {
-		if int32(*(*uint8)(st)) == int32(2) {
+		if int32(*(*uint8)(__ccgo_ptr(st))) == int32(2) {
 			return 0
 		}
-		was = *(*uint8)(st)
+		was = *(*uint8)(__ccgo_ptr(st))
 		if int32(was) == int32(1) {
 			unlock_byte(tls, h, FL_P)
 		} // (a shared lock asked to become exclusive: as flock() does, it is released first)
 		if !(lock_byte(tls, h, FL_G, int32(TRUE), wait) != 0) {
 			rc = would_block(tls)
 			if int32(was) == int32(1) && lock_byte(tls, h, FL_P, FALSE, FALSE) != 0 {
-				*(*uint8)(st) = uint8(1)
+				*(*uint8)(__ccgo_ptr(st)) = uint8(1)
 			} else {
-				*(*uint8)(st) = uint8(0)
+				*(*uint8)(__ccgo_ptr(st)) = uint8(0)
 			}
 			return rc
 		}
@@ -43488,29 +43288,29 @@ func Xmw_win_flock(tls *libc.TLS, fd int32, op int32) (r int32) {
 			rc1 = would_block(tls)
 			unlock_byte(tls, h, FL_G)
 			if int32(was) == int32(1) && lock_byte(tls, h, FL_P, FALSE, FALSE) != 0 {
-				*(*uint8)(st) = uint8(1)
+				*(*uint8)(__ccgo_ptr(st)) = uint8(1)
 			} else {
-				*(*uint8)(st) = uint8(0)
+				*(*uint8)(__ccgo_ptr(st)) = uint8(0)
 			}
 			return rc1
 		}
-		*(*uint8)(st) = uint8(2)
+		*(*uint8)(__ccgo_ptr(st)) = uint8(2)
 		return 0
 	}
 	// shared
-	if int32(*(*uint8)(st)) == int32(1) {
+	if int32(*(*uint8)(__ccgo_ptr(st))) == int32(1) {
 		return 0
 	}
-	if int32(*(*uint8)(st)) == int32(2) { // conversion: the gate stays ours until the presence is shared
+	if int32(*(*uint8)(__ccgo_ptr(st))) == int32(2) { // conversion: the gate stays ours until the presence is shared
 		unlock_byte(tls, h, FL_P)
 		if !(lock_byte(tls, h, FL_P, FALSE, int32(TRUE)) != 0) {
 			rc2 = would_block(tls)
 			unlock_byte(tls, h, FL_G)
-			*(*uint8)(st) = uint8(0)
+			*(*uint8)(__ccgo_ptr(st)) = uint8(0)
 			return rc2
 		}
 		unlock_byte(tls, h, FL_G)
-		*(*uint8)(st) = uint8(1)
+		*(*uint8)(__ccgo_ptr(st)) = uint8(1)
 		return 0
 	}
 	if !(lock_byte(tls, h, FL_G, FALSE, wait) != 0) {
@@ -43522,14 +43322,14 @@ func Xmw_win_flock(tls *libc.TLS, fd int32, op int32) (r int32) {
 		return rc3
 	}
 	unlock_byte(tls, h, FL_G)
-	*(*uint8)(st) = uint8(1)
+	*(*uint8)(__ccgo_ptr(st)) = uint8(1)
 	return 0
 }
 
 // C documentation
 //
 //	// ---- fcntl(): byte-range locks ----
-func mw_win_fcntl__ccgo_gp(tls *libc.TLS, fd int32, cmd int32, fl unsafe.Pointer) (r int32) {
+func Xmw_win_fcntl(tls *libc.TLS, fd int32, cmd int32, fl uintptr) (r int32) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var e, fl_, fl_1, hi, lo DWORD
@@ -43544,9 +43344,9 @@ func mw_win_fcntl__ccgo_gp(tls *libc.TLS, fd int32, cmd int32, fl unsafe.Pointer
 		*(*int32)(__ccgo_ptr(libc.X_errno(tls))) = int32(EBADF)
 		return -int32(1)
 	}
-	start = uint64(*(*off_t)(unsafe.Add(fl, 8)))
-	if *(*off_t)(unsafe.Add(fl, 16)) != 0 {
-		v1 = uint64(*(*off_t)(unsafe.Add(fl, 16)))
+	start = uint64((*flock)(unsafe.Pointer(fl)).Fl_start)
+	if (*flock)(unsafe.Pointer(fl)).Fl_len != 0 {
+		v1 = uint64((*flock)(unsafe.Pointer(fl)).Fl_len)
 	} else {
 		v1 = libc.Uint64FromInt32(1) << libc.Int32FromInt32(62)
 	}
@@ -43557,7 +43357,7 @@ func mw_win_fcntl__ccgo_gp(tls *libc.TLS, fd int32, cmd int32, fl unsafe.Pointer
 	lo = uint32(len1 & libc.Uint64FromUint32(0xffffffff))
 	hi = uint32(len1 >> libc.Int32FromInt32(32))
 	if cmd == int32(F_SETLK) || cmd == int32(F_SETLKW) {
-		if int32(*(*int16)(fl)) == int32(F_UNLCK) {
+		if int32((*flock)(unsafe.Pointer(fl)).Fl_type) == int32(F_UNLCK) {
 			if libc.XUnlockFileEx(tls, h, uint32(0), lo, hi, bp) != 0 {
 				v2 = 0
 			} else {
@@ -43570,7 +43370,7 @@ func mw_win_fcntl__ccgo_gp(tls *libc.TLS, fd int32, cmd int32, fl unsafe.Pointer
 			}
 			return v2
 		}
-		if int32(*(*int16)(fl)) == int32(F_WRLCK) {
+		if int32((*flock)(unsafe.Pointer(fl)).Fl_type) == int32(F_WRLCK) {
 			v2 = int32(LOCKFILE_EXCLUSIVE_LOCK1)
 		} else {
 			v2 = 0
@@ -43594,7 +43394,7 @@ func mw_win_fcntl__ccgo_gp(tls *libc.TLS, fd int32, cmd int32, fl unsafe.Pointer
 		return -int32(1)
 	}
 	if cmd == int32(F_GETLK) {
-		if int32(*(*int16)(fl)) == int32(F_WRLCK) {
+		if int32((*flock)(unsafe.Pointer(fl)).Fl_type) == int32(F_WRLCK) {
 			v2 = int32(LOCKFILE_EXCLUSIVE_LOCK1)
 		} else {
 			v2 = 0
@@ -43602,10 +43402,10 @@ func mw_win_fcntl__ccgo_gp(tls *libc.TLS, fd int32, cmd int32, fl unsafe.Pointer
 		fl_1 = uint32(v2 | int32(LOCKFILE_FAIL_IMMEDIATELY1))
 		if libc.XLockFileEx(tls, h, fl_1, uint32(0), lo, hi, bp) != 0 {
 			libc.XUnlockFileEx(tls, h, uint32(0), lo, hi, bp)
-			*(*int16)(fl) = int16(F_UNLCK)
+			(*flock)(unsafe.Pointer(fl)).Fl_type = int16(F_UNLCK)
 			return 0
 		}
-		*(*int32)(unsafe.Add(fl, 24)) = int32(1)
+		(*flock)(unsafe.Pointer(fl)).Fl_pid = int32(1)
 		return 0 // (somebody holds it; the type stays what was asked)
 	}
 	*(*int32)(__ccgo_ptr(libc.X_errno(tls))) = int32(EINVAL)
@@ -43613,10 +43413,6 @@ func mw_win_fcntl__ccgo_gp(tls *libc.TLS, fd int32, cmd int32, fl unsafe.Pointer
 }
 
 var __func__10 = [13]int8{'m', 'w', '_', 'w', 'i', 'n', '_', 'f', 'c', 'n', 't', 'l'}
-
-func Xmw_win_fcntl(tls *libc.TLS, fd int32, cmd int32, fl uintptr) int32 {
-	return mw_win_fcntl__ccgo_gp(tls, fd, cmd, unsafe.Pointer(fl))
-}
 
 func Xmw_same_file(tls *libc.TLS, fd int32, path uintptr) (r int32) {
 	bp := tls.Alloc(112)
@@ -43835,22 +43631,18 @@ func Xmw_store_free(tls *libc.TLS, st uintptr) {
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, st)
 }
 
-func cmp_pg__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int32) {
+func cmp_pg(tls *libc.TLS, a uintptr, b uintptr) (r int32) {
 	var x, y uint32_t
 	var v1 int32
 	_, _, _ = x, y, v1
-	x = *(*uint32_t)(a)
-	y = *(*uint32_t)(b)
+	x = *(*uint32_t)(__ccgo_ptr(a))
+	y = *(*uint32_t)(__ccgo_ptr(b))
 	if x < y {
 		v1 = -int32(1)
 	} else {
 		v1 = libc.BoolInt32(x > y)
 	}
 	return v1
-}
-
-func cmp_pg(tls *libc.TLS, a uintptr, b uintptr) int32 {
-	return cmp_pg__ccgo_gp(tls, unsafe.Pointer(a), unsafe.Pointer(b))
 }
 
 func mw_debug_on(tls *libc.TLS) (r uint8) {
@@ -43944,15 +43736,15 @@ func Xmw_store_chain(tls *libc.TLS, st uintptr, pgno uint32_t) (r uintptr) {
 // C documentation
 //
 //	// index of the newest version with epoch <= snap, or -1
-func chain_find(tls *libc.TLS, c unsafe.Pointer, snap uint64_t) (r int32) {
+func chain_find(tls *libc.TLS, c uintptr, snap uint64_t) (r int32) {
 	var best, hi, lo, mid int32
 	_, _, _, _ = best, hi, lo, mid
 	lo = 0
-	hi = *(*int32)(unsafe.Add(c, 8)) - int32(1)
+	hi = (*mw_chain)(unsafe.Pointer(c)).Fn - int32(1)
 	best = -int32(1)
 	for lo <= hi {
 		mid = (lo + hi) / int32(2)
-		if (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(mid)*16))).Fepoch <= snap {
+		if (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr(mid)*16))).Fepoch <= snap {
 			best = mid
 			lo = mid + int32(1)
 		} else {
@@ -43962,11 +43754,11 @@ func chain_find(tls *libc.TLS, c unsafe.Pointer, snap uint64_t) (r int32) {
 	return best
 }
 
-func chain_head_epoch(tls *libc.TLS, c unsafe.Pointer) (r uint64_t) {
+func chain_head_epoch(tls *libc.TLS, c uintptr) (r uint64_t) {
 	var v1 uint64
 	_ = v1
-	if c != nil && *(*int32)(unsafe.Add(c, 8)) > 0 {
-		v1 = (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(*(*int32)(unsafe.Add(c, 8))-int32(1))*16))).Fepoch
+	if c != 0 && (*mw_chain)(unsafe.Pointer(c)).Fn > 0 {
+		v1 = (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c)).Fn-int32(1))*16))).Fepoch
 	} else {
 		v1 = uint64(0)
 	}
@@ -43977,17 +43769,16 @@ func chain_head_epoch(tls *libc.TLS, c unsafe.Pointer) (r uint64_t) {
 //
 //	// 1: read from a version of the store; 0: no version (the real file has the page); -1: there is one, and it could not be read (a segment that cannot be mapped): not the real file's page.
 func Xmw_store_read(tls *libc.TLS, st uintptr, pgno uint32_t, snap uint64_t, poff uint32_t, n uint32_t, dst uintptr) (r int32) {
-	var c unsafe.Pointer
+	var c, mu, v1 uintptr
 	var found, i1 int32
 	var i uint32
-	var mu, v1 uintptr
 	var t, t0 uint64_t
 	_, _, _, _, _, _, _, _ = c, found, i, i1, mu, t, t0, v1
 	if (*mw_store)(unsafe.Pointer(st)).Fshared_db != 0 {
 		return Xmw_shared_read(tls, (*mw_store)(unsafe.Pointer(st)).Fshared_db, pgno, snap, poff, n, dst)
 	}
-	c = unsafe.Pointer(chain_get(tls, st, pgno, libc.BoolUint8(false1 != 0)))
-	if !(c != nil) {
+	c = chain_get(tls, st, pgno, libc.BoolUint8(false1 != 0))
+	if !(c != 0) {
 		return 0
 	}
 	found = 0
@@ -44024,7 +43815,7 @@ _2:
 	;
 	i1 = chain_find(tls, c, snap)
 	if i1 >= 0 {
-		libc.Xmemcpy(tls, dst, (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(i1)*16))).Fdata+uintptr(poff), uint64(n))
+		libc.Xmemcpy(tls, dst, (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr(i1)*16))).Fdata+uintptr(poff), uint64(n))
 		found = int32(1)
 	}
 	libc.Xpthread_mutex_unlock(tls, mu)
@@ -44039,8 +43830,7 @@ _2:
 func Xmw_store_cache_base(tls *libc.TLS, st uintptr, pgno uint32_t, image uintptr) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
-	var __atomic_load_ptr, copy1, mu, v2 uintptr
-	var c unsafe.Pointer
+	var __atomic_load_ptr, c, copy1, mu, v2 uintptr
 	var i uint32
 	var t, t0, v1 uint64_t
 	var _ /* __atomic_load_tmp at bp+0 */ uint64_t
@@ -44056,9 +43846,9 @@ func Xmw_store_cache_base(tls *libc.TLS, st uintptr, pgno uint32_t, image uintpt
 	if v1+uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz) > (*mw_store)(unsafe.Pointer(st)).Fbase_limit {
 		return
 	}
-	c = unsafe.Pointer(chain_get(tls, st, pgno, libc.BoolUint8(true1 != 0)))
+	c = chain_get(tls, st, pgno, libc.BoolUint8(true1 != 0))
 	copy1 = libc.Xmalloc(tls, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz))
-	if !(c != nil) || !(copy1 != 0) {
+	if !(c != 0) || !(copy1 != 0) {
 		libc.Xfree(tls, copy1)
 		return
 	}
@@ -44094,10 +43884,10 @@ func Xmw_store_cache_base(tls *libc.TLS, st uintptr, pgno uint32_t, image uintpt
 	libc.Xpthread_mutex_lock(tls, v2)
 _3:
 	;
-	if *(*int32)(unsafe.Add(c, 8)) == 0 && chain_reserve(tls, c) == SQLITE_OK {
-		(*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c)))).Fepoch = uint64(0)
-		(*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c)))).Fdata = copy1
-		*(*int32)(unsafe.Add(c, 8)) = int32(1)
+	if (*mw_chain)(unsafe.Pointer(c)).Fn == 0 && chain_reserve(tls, c) == SQLITE_OK {
+		(*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv))).Fepoch = uint64(0)
+		(*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv))).Fdata = copy1
+		(*mw_chain)(unsafe.Pointer(c)).Fn = int32(1)
 		copy1 = libc.UintptrFromInt32(0)
 		libc.X__atomic_fetch_addUint64(tls, st+30856, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 		libc.X__atomic_fetch_addUint64(tls, st+30808, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -44235,7 +44025,7 @@ _5:
 // rebase's next attempt runs against a frozen state and therefore succeeds. The open-path cost is two
 // atomic operations per commit.
 
-func mw_gate_enter__ccgo_gp(tls *libc.TLS, db uintptr, lane unsafe.Pointer) {
+func Xmw_gate_enter(tls *libc.TLS, db uintptr, lane uintptr) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var __atomic_load_ptr, __atomic_load_ptr1 uintptr
@@ -44252,14 +44042,14 @@ func mw_gate_enter__ccgo_gp(tls *libc.TLS, db uintptr, lane unsafe.Pointer) {
 			libc.X__atomic_loadInt32(tls, __atomic_load_ptr, bp, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			v2 = *(*int32)(__ccgo_ptr(bp))
 		}
-		if v2 == 0 || lane != nil && (*mw_db)(unsafe.Pointer(db)).Fgate_owner == uintptr(lane) {
+		if v2 == 0 || lane != 0 && (*mw_db)(unsafe.Pointer(db)).Fgate_owner == lane {
 			libc.X__atomic_fetch_addInt32(tls, db+552, libc.Int32FromInt32(1), libc.Int32FromInt32(__ATOMIC_SEQ_CST)) // (seq_cst: pairs with the closer's store/load order)
 			{
 				__atomic_load_ptr1 = db + 548
 				libc.X__atomic_loadInt32(tls, __atomic_load_ptr1, bp+4, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 				v2 = *(*int32)(__ccgo_ptr(bp + 4))
 			}
-			if v2 == 0 || lane != nil && (*mw_db)(unsafe.Pointer(db)).Fgate_owner == uintptr(lane) {
+			if v2 == 0 || lane != 0 && (*mw_db)(unsafe.Pointer(db)).Fgate_owner == lane {
 				return
 			}
 			libc.X__atomic_fetch_subInt32(tls, db+552, libc.Int32FromInt32(1), libc.Int32FromInt32(__ATOMIC_SEQ_CST)) // lost the race with the closer: back off
@@ -44277,10 +44067,6 @@ func mw_gate_enter__ccgo_gp(tls *libc.TLS, db uintptr, lane unsafe.Pointer) {
 		;
 		spins = spins + 1
 	}
-}
-
-func Xmw_gate_enter(tls *libc.TLS, db uintptr, lane uintptr) {
-	mw_gate_enter__ccgo_gp(tls, db, unsafe.Pointer(lane))
 }
 
 func Xmw_gate_exit(tls *libc.TLS, db uintptr) {
@@ -44434,25 +44220,25 @@ func Xmw_gate_open(tls *libc.TLS, db uintptr) {
 // C documentation
 //
 //	// Room for one more version in each chain, allocated *before* validation so the install step cannot fail.
-func chain_reserve(tls *libc.TLS, c unsafe.Pointer) (r int32) {
+func chain_reserve(tls *libc.TLS, c uintptr) (r int32) {
 	var cap1, v1 int32
 	var p uintptr
 	_, _, _ = cap1, p, v1
-	if *(*int32)(unsafe.Add(c, 8)) < *(*int32)(unsafe.Add(c, 12)) {
+	if (*mw_chain)(unsafe.Pointer(c)).Fn < (*mw_chain)(unsafe.Pointer(c)).Fcap1 {
 		return SQLITE_OK
 	}
-	if *(*int32)(unsafe.Add(c, 12)) != 0 {
-		v1 = *(*int32)(unsafe.Add(c, 12)) * int32(2)
+	if (*mw_chain)(unsafe.Pointer(c)).Fcap1 != 0 {
+		v1 = (*mw_chain)(unsafe.Pointer(c)).Fcap1 * int32(2)
 	} else {
 		v1 = int32(2)
 	}
 	cap1 = v1
-	p = libc.Xrealloc(tls, *(*uintptr)(c), uint64(cap1)*uint64(16))
+	p = libc.Xrealloc(tls, (*mw_chain)(unsafe.Pointer(c)).Fv, uint64(cap1)*uint64(16))
 	if !(p != 0) {
 		return int32(SQLITE_NOMEM)
 	}
-	*(*uintptr)(c) = p
-	*(*int32)(unsafe.Add(c, 12)) = cap1
+	(*mw_chain)(unsafe.Pointer(c)).Fv = p
+	(*mw_chain)(unsafe.Pointer(c)).Fcap1 = cap1
 	return SQLITE_OK
 }
 
@@ -44559,24 +44345,24 @@ _2:
 	libc.Xpthread_mutex_unlock(tls, st+30776)
 }
 
-func chain_install(tls *libc.TLS, st uintptr, pgno uint32_t, c unsafe.Pointer, epoch uint64_t, data uintptr) {
+func chain_install(tls *libc.TLS, st uintptr, pgno uint32_t, c uintptr, epoch uint64_t, data uintptr) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_store_ptr, __atomic_store_ptr1 uintptr
 	var _ /* __atomic_store_tmp at bp+0 */ uint32_t
 	var _ /* __atomic_store_tmp at bp+8 */ uint64_t
 	_, _ = __atomic_store_ptr, __atomic_store_ptr1
-	if *(*int32)(unsafe.Add(c, 8)) >= int32(1) && !(*(*uint8_t)(unsafe.Add(c, 25)) != 0) {
-		*(*uint8_t)(unsafe.Add(c, 25)) = uint8(1)
+	if (*mw_chain)(unsafe.Pointer(c)).Fn >= int32(1) && !((*mw_chain)(unsafe.Pointer(c)).Fqueued != 0) {
+		(*mw_chain)(unsafe.Pointer(c)).Fqueued = uint8(1)
 		libc.Xpthread_mutex_lock(tls, st+30776)
-		*(*uint32_t)(unsafe.Add(c, 20)) = (*mw_store)(unsafe.Pointer(st)).Fcand_head
+		(*mw_chain)(unsafe.Pointer(c)).Fcand_next = (*mw_store)(unsafe.Pointer(st)).Fcand_head
 		(*mw_store)(unsafe.Pointer(st)).Fcand_head = pgno + uint32(1)
 		libc.Xpthread_mutex_unlock(tls, st+30776)
 	} // 2nd version: GC candidate
-	if !(*(*uint8_t)(unsafe.Add(c, 24)) != 0) {
-		*(*uint8_t)(unsafe.Add(c, 24)) = uint8(1)
+	if !((*mw_chain)(unsafe.Pointer(c)).Fdirty != 0) {
+		(*mw_chain)(unsafe.Pointer(c)).Fdirty = uint8(1)
 		libc.Xpthread_mutex_lock(tls, st+30776)
-		*(*uint32_t)(unsafe.Add(c, 16)) = (*mw_store)(unsafe.Pointer(st)).Fdirty_head
+		(*mw_chain)(unsafe.Pointer(c)).Fdirty_next = (*mw_store)(unsafe.Pointer(st)).Fdirty_head
 		(*mw_store)(unsafe.Pointer(st)).Fdirty_head = pgno + uint32(1)
 		libc.Xpthread_mutex_unlock(tls, st+30776)
 	}
@@ -44592,9 +44378,9 @@ func chain_install(tls *libc.TLS, st uintptr, pgno uint32_t, c unsafe.Pointer, e
 			libc.X__atomic_storeUint64(tls, __atomic_store_ptr1, bp+8, int32(memory_order_release))
 		}
 	}
-	(*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(*(*int32)(unsafe.Add(c, 8)))*16))).Fepoch = epoch
-	(*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(*(*int32)(unsafe.Add(c, 8)))*16))).Fdata = data
-	*(*int32)(unsafe.Add(c, 8)) = *(*int32)(unsafe.Add(c, 8)) + 1
+	(*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c)).Fn)*16))).Fepoch = epoch
+	(*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c)).Fn)*16))).Fdata = data
+	(*mw_chain)(unsafe.Pointer(c)).Fn = (*mw_chain)(unsafe.Pointer(c)).Fn + 1
 	libc.X__atomic_fetch_addUint64(tls, st+30808, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	libc.X__atomic_fetch_addUint64(tls, st+30824, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	libc.X__atomic_fetch_addUint64(tls, st+30816, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -44607,7 +44393,7 @@ type stripe_set = struct {
 	Fbits [4]uint64_t
 }
 
-func stripes_lock(tls *libc.TLS, st uintptr, ss uintptr, a unsafe.Pointer, na int32, b unsafe.Pointer, nb int32) {
+func stripes_lock(tls *libc.TLS, st uintptr, ss uintptr, a uintptr, na int32, b uintptr, nb int32) {
 	var i, s, s1, w uint32
 	var i1, i2 int32
 	var m1, t, t0 uint64_t
@@ -44619,7 +44405,7 @@ func stripes_lock(tls *libc.TLS, st uintptr, ss uintptr, a unsafe.Pointer, na in
 		if !(i1 < na) {
 			break
 		}
-		s = *(*uint32_t)(unsafe.Add(a, uintptr(i1)*4)) % uint32(MW_STRIPES)
+		s = *(*uint32_t)(__ccgo_ptr(a + uintptr(i1)*4)) % uint32(MW_STRIPES)
 		*(*uint64_t)(__ccgo_ptr(ss + uintptr(s/uint32(64))*8)) |= uint64(1) << (s % uint32(64))
 		goto _1
 	_1:
@@ -44631,7 +44417,7 @@ func stripes_lock(tls *libc.TLS, st uintptr, ss uintptr, a unsafe.Pointer, na in
 		if !(i2 < nb) {
 			break
 		}
-		s1 = *(*uint32_t)(unsafe.Add(b, uintptr(i2)*4)) % uint32(MW_STRIPES)
+		s1 = *(*uint32_t)(__ccgo_ptr(b + uintptr(i2)*4)) % uint32(MW_STRIPES)
 		*(*uint64_t)(__ccgo_ptr(ss + uintptr(s1/uint32(64))*8)) |= uint64(1) << (s1 % uint32(64))
 		goto _2
 	_2:
@@ -44724,13 +44510,12 @@ func pub_release(tls *libc.TLS, db uintptr, st uintptr, ss unsafe.Pointer) {
 	}
 }
 
-func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, pgnos uintptr, images uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch unsafe.Pointer) (r1 int32) {
+func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 uintptr, pgnos uintptr, images uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch uintptr) (r1 int32) {
 	bp := tls.Alloc(560)
 	defer tls.Free(560)
-	var __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, __atomic_store_ptr6, __atomic_store_ptr7, __atomic_store_ptr8, __atomic_store_ptr9, chains, copies, e, oldimg, oldp, p, st, used, v3, v4 uintptr
+	var __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, __atomic_store_ptr6, __atomic_store_ptr7, __atomic_store_ptr8, __atomic_store_ptr9, c, c1, chains, copies, e, f, oldimg, oldp, p, st, used, v3, v4 uintptr
 	var _i, _i1, _i2, cap1, i1, i2, i3, i4, i5, i6, i7, i8, i9, k, k1, mb, ncopied, nused, oi, rc, reserved, us, v, w, v11, v10, v15 int32
 	var adopt, latest1, same, used_built, wrote_p1 uint8
-	var c, c1, f, v52 unsafe.Pointer
 	var epoch, he, log_end, log_off, m1, p1_prev_head, s0, se, t, t0, ta0, tin0, tl0, ts0, tsq0, tv0, tval0, v1, v21 uint64_t
 	var i, v31, v32 uint32
 	var last_size, latest, new_dbsize, p1_prev_cookie, v22 uint32_t
@@ -44766,10 +44551,10 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 	var _ /* locked at bp+272 */ stripe_set
 	var _ /* ts at bp+488 */ timespec
 	var _ /* ts at bp+504 */ timespec
-	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, __atomic_store_ptr6, __atomic_store_ptr7, __atomic_store_ptr8, __atomic_store_ptr9, _i, _i1, _i2, adopt, c, c1, cap1, chains, copies, e, epoch, f, he, i, i1, i2, i3, i4, i5, i6, i7, i8, i9, k, k1, last_size, latest, latest1, lc, ld, log_end, log_off, m1, mb, ncopied, new_dbsize, nused, oi, oldimg, oldp, p, p1_prev_cookie, p1_prev_head, r, rc, reserved, s0, same, se, st, t, t0, ta0, tin0, tl0, ts0, tsq0, tv0, tval0, us, us1, used, used_built, v, v1, w, wrote_p1, v11, v10, v15, v21, v22, v28, v3, v31, v32, v4, v52, v8
+	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, __atomic_store_ptr6, __atomic_store_ptr7, __atomic_store_ptr8, __atomic_store_ptr9, _i, _i1, _i2, adopt, c, c1, cap1, chains, copies, e, epoch, f, he, i, i1, i2, i3, i4, i5, i6, i7, i8, i9, k, k1, last_size, latest, latest1, lc, ld, log_end, log_off, m1, mb, ncopied, new_dbsize, nused, oi, oldimg, oldp, p, p1_prev_cookie, p1_prev_head, r, rc, reserved, s0, same, se, st, t, t0, ta0, tin0, tl0, ts0, tsq0, tv0, tval0, us, us1, used, used_built, v, v1, w, wrote_p1, v11, v10, v15, v21, v22, v28, v3, v31, v32, v4, v8
 	st = (*mw_db)(unsafe.Pointer(db2)).Fstore
 	rc = SQLITE_OK
-	adopt = libc.BoolUint8(v2 != nil && *(*uint8)(unsafe.Add(v2, 64)) != 0) // the caller hands over its images (individually malloc'ed): they become the store's copies, or are freed
+	adopt = libc.BoolUint8(v2 != 0 && (*mw_validate)(unsafe.Pointer(v2)).Fadopt_images != 0) // the caller hands over its images (individually malloc'ed): they become the store's copies, or are freed
 	{
 		__atomic_load_ptr1 = db2 + 2952
 		libc.X__atomic_loadInt32(tls, __atomic_load_ptr1, bp+8, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -44865,19 +44650,19 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 	}
 	tl0 = v8
 	if !((*mw_db)(unsafe.Pointer(db2)).Fmp != 0) {
-		mw_gate_enter__ccgo_gp(tls, db2, unsafe.Pointer(lane))
+		Xmw_gate_enter(tls, db2, lane)
 	} // (multi-process: the wrapper enters the gate BEFORE the publication lock)
-	if v2 != nil {
-		v3 = *(*uintptr)(unsafe.Add(v2, 16))
+	if v2 != 0 {
+		v3 = (*mw_validate)(unsafe.Pointer(v2)).Fread_pgnos
 	} else {
 		v3 = libc.UintptrFromInt32(0)
 	}
-	if v2 != nil {
-		v11 = *(*int32)(unsafe.Add(v2, 24))
+	if v2 != 0 {
+		v11 = (*mw_validate)(unsafe.Pointer(v2)).Fn_read
 	} else {
 		v11 = 0
 	}
-	stripes_lock(tls, st, bp+272, unsafe.Pointer(pgnos), n, unsafe.Pointer(v3), v11)
+	stripes_lock(tls, st, bp+272, pgnos, n, v3, v11)
 	if Xmw_timing_on != 0 {
 		Xmw_stage_add(tls, int32(MW_ST_LOCKS), Xmw_stage_now(tls)-tl0)
 	}
@@ -44886,7 +44671,7 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 		if !(i1 < n && rc == SQLITE_OK) {
 			break
 		}
-		rc = chain_reserve(tls, unsafe.Pointer(*(*uintptr)(__ccgo_ptr(chains + uintptr(i1)*8))))
+		rc = chain_reserve(tls, *(*uintptr)(__ccgo_ptr(chains + uintptr(i1)*8)))
 		goto _11
 	_11:
 		;
@@ -44908,7 +44693,7 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 	}
 	tval0 = v8
 	// ---- validate ----------------------------------------------------------------------------------
-	if v2 != nil {
+	if v2 != 0 {
 		// read dependencies first: a page the transaction only *read* changed => its computation may be
 		// stale. That is never rebased (the replay would not redo the reads); the caller must retry.
 		used = libc.UintptrFromInt32(0)
@@ -44917,26 +44702,26 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 		used_built = libc.BoolUint8(false1 != 0) // pages the transaction went through (read or wrote), sorted; built when first needed
 		i2 = 0
 		for {
-			if !(i2 < *(*int32)(unsafe.Add(v2, 24)) && rc == SQLITE_OK) {
+			if !(i2 < (*mw_validate)(unsafe.Pointer(v2)).Fn_read && rc == SQLITE_OK) {
 				break
 			}
-			c = unsafe.Pointer(chain_get(tls, st, *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v2, 16)) + uintptr(i2)*4)), libc.BoolUint8(false1 != 0)))
-			if chain_head_epoch(tls, c) > snap_for(tls, v2, *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v2, 16)) + uintptr(i2)*4))) {
-				if lane != 0 && (*mw_lane)(unsafe.Pointer(lane)).Ffile != 0 && !((*mw_lane)(unsafe.Pointer(lane)).Fnoroute != 0) && c != nil && *(*int32)(unsafe.Add(c, 8)) > 0 {
+			c = chain_get(tls, st, *(*uint32_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v2)).Fread_pgnos + uintptr(i2)*4)), libc.BoolUint8(false1 != 0))
+			if chain_head_epoch(tls, c) > snap_for(tls, v2, *(*uint32_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v2)).Fread_pgnos + uintptr(i2)*4))) {
+				if lane != 0 && (*mw_lane)(unsafe.Pointer(lane)).Ffile != 0 && !((*mw_lane)(unsafe.Pointer(lane)).Fnoroute != 0) && c != 0 && (*mw_chain)(unsafe.Pointer(c)).Fn > 0 {
 					// Interior page changed: is what this transaction took from it (which child to follow) unchanged?
 					if !(used_built != 0) {
 						used_built = libc.BoolUint8(true1 != 0)
 						reserved = (*mw_store)(unsafe.Pointer(st)).Freserved
-						used = libc.Xmalloc(tls, uint64(*(*int32)(unsafe.Add(v2, 24))+n+libc.Int32FromInt32(1))*uint64(4))
+						used = libc.Xmalloc(tls, uint64((*mw_validate)(unsafe.Pointer(v2)).Fn_read+n+libc.Int32FromInt32(1))*uint64(4))
 						if used != 0 {
 							k = 0
 							for {
-								if !(k < *(*int32)(unsafe.Add(v2, 24))) {
+								if !(k < (*mw_validate)(unsafe.Pointer(v2)).Fn_read) {
 									break
 								}
 								v11 = nused
 								nused = nused + 1
-								*(*uint32_t)(__ccgo_ptr(used + uintptr(v11)*4)) = *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v2, 16)) + uintptr(k)*4))
+								*(*uint32_t)(__ccgo_ptr(used + uintptr(v11)*4)) = *(*uint32_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v2)).Fread_pgnos + uintptr(k)*4))
 								goto _14
 							_14:
 								;
@@ -44958,22 +44743,22 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 							libc.Xqsort(tls, used, uint64(nused), uint64(4), __ccgo_fp(cmp_pg))
 						}
 					}
-					oi = chain_find(tls, c, snap_for(tls, v2, *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v2, 16)) + uintptr(i2)*4))))
+					oi = chain_find(tls, c, snap_for(tls, v2, *(*uint32_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v2)).Fread_pgnos + uintptr(i2)*4))))
 					oldimg = libc.UintptrFromInt32(0)
 					oldp = libc.UintptrFromInt32(0)
 					if oi >= 0 {
-						oldp = (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(oi)*16))).Fdata
+						oldp = (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr(oi)*16))).Fdata
 					} else {
 						v3 = libc.Xmalloc(tls, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz))
 						oldimg = v3
 						if v3 != libc.UintptrFromInt32(0) { // no version at the snapshot in memory: the real file's page
-							f = unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Ffile)
-							if (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods)).FxRead})))(tls, *(*uintptr)(unsafe.Add(f, 8)), oldimg, (*mw_store)(unsafe.Pointer(st)).Fpgsz, int64(*(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v2, 16)) + uintptr(i2)*4))-libc.Uint32FromInt32(1))*int64((*mw_store)(unsafe.Pointer(st)).Fpgsz)) == SQLITE_OK {
+							f = (*mw_lane)(unsafe.Pointer(lane)).Ffile
+							if (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods)).FxRead})))(tls, (*mw_file)(unsafe.Pointer(f)).Freal1, oldimg, (*mw_store)(unsafe.Pointer(st)).Fpgsz, int64(*(*uint32_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v2)).Fread_pgnos + uintptr(i2)*4))-libc.Uint32FromInt32(1))*int64((*mw_store)(unsafe.Pointer(st)).Fpgsz)) == SQLITE_OK {
 								oldp = oldimg
 							}
 						}
 					}
-					same = libc.BoolUint8(used != 0 && oldp != 0 && Xmw_interior_routes_same(tls, oldp, (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(*(*int32)(unsafe.Add(c, 8))-int32(1))*16))).Fdata, (*mw_store)(unsafe.Pointer(st)).Fpgsz, reserved, used, nused) != 0)
+					same = libc.BoolUint8(used != 0 && oldp != 0 && Xmw_interior_routes_same(tls, oldp, (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c)).Fn-int32(1))*16))).Fdata, (*mw_store)(unsafe.Pointer(st)).Fpgsz, reserved, used, nused) != 0)
 					libc.Xfree(tls, oldimg)
 					if same != 0 {
 						libc.X__atomic_fetch_addUint64(tls, db2+240, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -44981,7 +44766,7 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 					}
 				}
 				if mw_debug_on(tls) != 0 {
-					libc.Xfprintf(tls, libc.X__acrt_iob_func(tls, uint32(2)), __ccgo_ts+3566, libc.VaList(bp+528, *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v2, 16)) + uintptr(i2)*4)), chain_head_epoch(tls, c), *(*uint64_t)(v2)))
+					libc.Xfprintf(tls, libc.X__acrt_iob_func(tls, uint32(2)), __ccgo_ts+3566, libc.VaList(bp+528, *(*uint32_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v2)).Fread_pgnos + uintptr(i2)*4)), chain_head_epoch(tls, c), (*mw_validate)(unsafe.Pointer(v2)).Fsnapshot_epoch))
 				}
 				libc.X__atomic_fetch_addUint64(tls, db2+248, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 				rc = int32(MW_CONFLICT_READ3)
@@ -44997,7 +44782,7 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 				if !(i3 < n) {
 					break
 				}
-				if chain_head_epoch(tls, unsafe.Pointer(*(*uintptr)(__ccgo_ptr(chains + uintptr(i3)*8)))) > snap_for(tls, v2, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i3)*4))) {
+				if chain_head_epoch(tls, *(*uintptr)(__ccgo_ptr(chains + uintptr(i3)*8))) > snap_for(tls, v2, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i3)*4))) {
 					libc.Xfprintf(tls, libc.X__acrt_iob_func(tls, uint32(2)), __ccgo_ts+3622, libc.VaList(bp+528, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i3)*4)), snap_dbsize, ws_dbsize, libc.BoolInt32(*(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i3)*4)) > snap_dbsize)))
 				}
 				goto _19
@@ -45013,8 +44798,8 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 			}
 			// (a page of the transaction's own earlier commit has to be at that epoch still: a version that was rolled back (its append failed) is gone, and what was built on it is not valid)
 			se = snap_for(tls, v2, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i4)*4)))
-			he = chain_head_epoch(tls, unsafe.Pointer(*(*uintptr)(__ccgo_ptr(chains + uintptr(i4)*8))))
-			if he > se || se > *(*uint64_t)(v2) && he < se {
+			he = chain_head_epoch(tls, *(*uintptr)(__ccgo_ptr(chains + uintptr(i4)*8)))
+			if he > se || se > (*mw_validate)(unsafe.Pointer(v2)).Fsnapshot_epoch && he < se {
 				libc.X__atomic_fetch_addUint64(tls, db2+11296, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 				rc = int32(MW_CONFLICT3)
 				if mw_debug_on(tls) != 0 {
@@ -45028,7 +44813,7 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 		}
 		libc.Xfree(tls, used)
 		// a schema change invalidates everything the transaction did, even on other pages
-		if rc == SQLITE_OK && *(*uint8)(unsafe.Add(v2, 8)) != 0 {
+		if rc == SQLITE_OK && (*mw_validate)(unsafe.Pointer(v2)).Fcheck_cookie != 0 {
 			// (page 1's chain is not read here: its stripe is not necessarily held, and a publisher installing page 1, or the GC, reallocates or shifts it)
 			{
 				__atomic_load_ptr2 = st + 30792
@@ -45042,7 +44827,7 @@ func publish_impl(tls *libc.TLS, db2 uintptr, lane uintptr, v2 unsafe.Pointer, p
 					v22 = *(*uint32_t)(__ccgo_ptr(bp + 312))
 				}
 				latest = v22
-				if latest != *(*uint32_t)(unsafe.Add(v2, 12)) {
+				if latest != (*mw_validate)(unsafe.Pointer(v2)).Fcookie {
 					libc.X__atomic_fetch_addUint64(tls, db2+11304, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 					rc = int32(MW_CONFLICT_SCHEMA3)
 				}
@@ -45286,7 +45071,7 @@ _25:
 		Xmw_stage_add(tls, int32(MW_ST_APPEND), Xmw_stage_now(tls)-ta0)
 	}
 	if rc != SQLITE_OK {
-		stripes_lock(tls, st, bp+376, unsafe.Pointer(pgnos), n, nil, 0)
+		stripes_lock(tls, st, bp+376, pgnos, n, libc.UintptrFromInt32(0), 0)
 		v3 = st + 18448
 		if Xmw_spin_ns != 0 {
 			if libc.Xpthread_mutex_trylock(tls, v3) == libc.Int32FromInt32(0) {
@@ -45379,12 +45164,12 @@ _25:
 				if !(i8 < n) {
 					break
 				}
-				c1 = unsafe.Pointer(chain_get(tls, st, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i8)*4)), libc.BoolUint8(false1 != 0)))
-				if c1 != nil && *(*int32)(unsafe.Add(c1, 8)) > 0 && (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c1) + uintptr(*(*int32)(unsafe.Add(c1, 8))-int32(1))*16))).Fepoch == epoch {
-					v52 = unsafe.Add(c1, 8)
-					*(*int32)(v52) = *(*int32)(v52) - 1
-					v11 = *(*int32)(v52)
-					libc.Xfree(tls, (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c1) + uintptr(v11)*16))).Fdata)
+				c1 = chain_get(tls, st, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i8)*4)), libc.BoolUint8(false1 != 0))
+				if c1 != 0 && (*mw_chain)(unsafe.Pointer(c1)).Fn > 0 && (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c1)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c1)).Fn-int32(1))*16))).Fepoch == epoch {
+					v3 = c1 + 8
+					*(*int32)(unsafe.Pointer(v3)) = *(*int32)(unsafe.Pointer(v3)) - 1
+					v11 = *(*int32)(unsafe.Pointer(v3))
+					libc.Xfree(tls, (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c1)).Fv + uintptr(v11)*16))).Fdata)
 					libc.X__atomic_fetch_subUint64(tls, st+30808, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 					libc.X__atomic_fetch_subUint64(tls, st+30824, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 					libc.X__atomic_fetch_subUint64(tls, st+30816, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -45592,8 +45377,8 @@ _25:
 	libc.X__atomic_fetch_addUint64(tls, db2+128, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	libc.X__atomic_fetch_addUint64(tls, db2+11288, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	libc.X__atomic_fetch_addUint64(tls, db2+11168, uint64(n), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
-	if out_epoch != nil {
-		*(*uint64_t)(out_epoch) = epoch
+	if out_epoch != 0 {
+		*(*uint64_t)(__ccgo_ptr(out_epoch)) = epoch
 	}
 	if (*mw_db)(unsafe.Pointer(db2)).Fgc_interval > 0 && uint64(int32(libc.X__atomic_fetch_addUint64(tls, db2+11312, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST)))+libc.Int32FromInt32(1)) >= uint64((*mw_db)(unsafe.Pointer(db2)).Fgc_interval) {
 		Xmw_db_gc(tls, db2)
@@ -45705,7 +45490,7 @@ var c11 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 
 var ncpu1 int32
 
-func mw_db_publish__ccgo_gp(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, pgnos uintptr, images uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch unsafe.Pointer) (r int32) {
+func Xmw_db_publish(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, pgnos uintptr, images uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch uintptr) (r int32) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var cap1, i, k, rc, rc1, rc2 int32
@@ -45717,7 +45502,7 @@ func mw_db_publish__ccgo_gp(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, 
 	if !((*mw_db)(unsafe.Pointer(db)).Fmp != 0) {
 		cap1 = admit_cap(tls)
 		if sync != 0 || cap1 <= 0 {
-			return publish_impl(tls, db, lane, unsafe.Pointer(v), pgnos, images, n, ws_dbsize, snap_dbsize, sync, out_epoch)
+			return publish_impl(tls, db, lane, v, pgnos, images, n, ws_dbsize, snap_dbsize, sync, out_epoch)
 		}
 		// synchronous=off/normal has no group commit to pace the committers: with more runnable committers than cores they all fight for the relocation mutex and the
 		// stripes (§32). Let at most `cap` of them into publish; the rest sleep here. Every epoch holder is inside, so the visibility chain cannot deadlock on us.
@@ -45729,7 +45514,7 @@ func mw_db_publish__ccgo_gp(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, 
 		}
 		(*mw_db)(unsafe.Pointer(db)).Fadmit_in = (*mw_db)(unsafe.Pointer(db)).Fadmit_in + 1
 		libc.Xpthread_mutex_unlock(tls, db+584)
-		rc = publish_impl(tls, db, lane, unsafe.Pointer(v), pgnos, images, n, ws_dbsize, snap_dbsize, sync, out_epoch)
+		rc = publish_impl(tls, db, lane, v, pgnos, images, n, ws_dbsize, snap_dbsize, sync, out_epoch)
 		libc.Xpthread_mutex_lock(tls, db+584)
 		(*mw_db)(unsafe.Pointer(db)).Fadmit_in = (*mw_db)(unsafe.Pointer(db)).Fadmit_in - 1
 		if (*mw_db)(unsafe.Pointer(db)).Fadmit_waiting > 0 {
@@ -45741,8 +45526,8 @@ func mw_db_publish__ccgo_gp(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, 
 	if lane != 0 && (*mw_lane)(unsafe.Pointer(lane)).Fmp_held != 0 { // (relocation: gate and lock are ours already; the caller finishes with mw_db_publish_finish)
 		*(*uint64_t)(__ccgo_ptr(bp)) = uint64(0)
 		rc1 = Xmw_shared_publish(tls, db, lane, v, pgnos, images, n, ws_dbsize, snap_dbsize, sync, bp)
-		if rc1 == SQLITE_OK && out_epoch != nil {
-			*(*uint64_t)(out_epoch) = *(*uint64_t)(__ccgo_ptr(bp))
+		if rc1 == SQLITE_OK && out_epoch != 0 {
+			*(*uint64_t)(__ccgo_ptr(out_epoch)) = *(*uint64_t)(__ccgo_ptr(bp))
 		}
 		return rc1
 	}
@@ -45753,7 +45538,7 @@ func mw_db_publish__ccgo_gp(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, 
 		if !(i < n) {
 			break
 		}
-		if Xmw_store_head_epoch(tls, (*mw_db)(unsafe.Pointer(db)).Fstore, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4))) > snap_for(tls, unsafe.Pointer(v), *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4))) {
+		if Xmw_store_head_epoch(tls, (*mw_db)(unsafe.Pointer(db)).Fstore, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4))) > snap_for(tls, v, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4))) {
 			libc.X__atomic_fetch_addUint64(tls, db+11296, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			if v != 0 && (*mw_validate)(unsafe.Pointer(v)).Fadopt_images != 0 {
 				k = 0
@@ -45775,7 +45560,7 @@ func mw_db_publish__ccgo_gp(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, 
 		;
 		i = i + 1
 	}
-	mw_gate_enter__ccgo_gp(tls, db, unsafe.Pointer(lane))
+	Xmw_gate_enter(tls, db, lane)
 	if Xmw_timing_on != 0 {
 		v3 = Xmw_stage_now(tls)
 	} else {
@@ -45800,14 +45585,10 @@ func mw_db_publish__ccgo_gp(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, 
 	Xmw_mp_unlock(tls, db)
 	Xmw_gate_exit(tls, db)
 	Xmw_log_prefill_bg(tls, db) // keep the log file written ahead of its end (outside the lock)
-	if out_epoch != nil && rc2 == SQLITE_OK {
-		*(*uint64_t)(out_epoch) = *(*uint64_t)(__ccgo_ptr(bp + 8))
+	if out_epoch != 0 && rc2 == SQLITE_OK {
+		*(*uint64_t)(__ccgo_ptr(out_epoch)) = *(*uint64_t)(__ccgo_ptr(bp + 8))
 	}
 	return Xmw_db_publish_finish(tls, db, lane, rc2, *(*uint64_t)(__ccgo_ptr(bp + 8)), sync)
-}
-
-func Xmw_db_publish(tls *libc.TLS, db uintptr, lane uintptr, v uintptr, pgnos uintptr, images uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch uintptr) int32 {
-	return mw_db_publish__ccgo_gp(tls, db, lane, v, pgnos, images, n, ws_dbsize, snap_dbsize, sync, unsafe.Pointer(out_epoch))
 }
 
 func Xmw_db_publish_finish(tls *libc.TLS, db uintptr, lane uintptr, rc int32, my_epoch uint64_t, sync int32) (r int32) {
@@ -45855,10 +45636,9 @@ func Xmw_db_publish_finish(tls *libc.TLS, db uintptr, lane uintptr, rc int32, my
 // C documentation
 //
 //	// Recovery: install a commit read back from the log (single-threaded, before the database is used).
-func mw_store_install_recovered__ccgo_gp(tls *libc.TLS, st uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos unsafe.Pointer, images unsafe.Pointer) (r int32) {
-	var c unsafe.Pointer
+func Xmw_store_install_recovered(tls *libc.TLS, st uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images uintptr) (r int32) {
+	var c, copy1, mu, p, v2 uintptr
 	var cap1, i1, v8 int32
-	var copy1, mu, p, v2 uintptr
 	var i uint32
 	var t, t0 uint64_t
 	_, _, _, _, _, _, _, _, _, _, _ = c, cap1, copy1, i, i1, mu, p, t, t0, v2, v8
@@ -45867,14 +45647,14 @@ func mw_store_install_recovered__ccgo_gp(tls *libc.TLS, st uintptr, epoch uint64
 		if !(i1 < n) {
 			break
 		}
-		c = unsafe.Pointer(chain_get(tls, st, *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4)), libc.BoolUint8(true1 != 0)))
+		c = chain_get(tls, st, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4)), libc.BoolUint8(true1 != 0))
 		copy1 = libc.Xmalloc(tls, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz))
-		if !(c != nil) || !(copy1 != 0) {
+		if !(c != 0) || !(copy1 != 0) {
 			libc.Xfree(tls, copy1)
 			return int32(SQLITE_NOMEM)
 		}
-		libc.Xmemcpy(tls, copy1, *(*uintptr)(unsafe.Add(images, uintptr(i1)*8)), uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz))
-		mu = stripe_of(tls, st, *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4)))
+		libc.Xmemcpy(tls, copy1, *(*uintptr)(__ccgo_ptr(images + uintptr(i1)*8)), uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz))
+		mu = stripe_of(tls, st, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4)))
 		v2 = mu
 		if Xmw_spin_ns != 0 {
 			if libc.Xpthread_mutex_trylock(tls, v2) == libc.Int32FromInt32(0) {
@@ -45910,7 +45690,7 @@ func mw_store_install_recovered__ccgo_gp(tls *libc.TLS, st uintptr, epoch uint64
 			libc.Xfree(tls, copy1)
 			return int32(SQLITE_NOMEM)
 		}
-		chain_install(tls, st, *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4)), c, epoch, copy1)
+		chain_install(tls, st, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4)), c, epoch, copy1)
 		libc.Xpthread_mutex_unlock(tls, mu)
 		goto _1
 	_1:
@@ -45971,54 +45751,45 @@ _6:
 	return SQLITE_OK
 }
 
-func Xmw_store_install_recovered(tls *libc.TLS, st uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images uintptr) int32 {
-	return mw_store_install_recovered__ccgo_gp(tls, st, epoch, dbsize, n, unsafe.Pointer(pgnos), unsafe.Pointer(images))
+func snap_for(tls *libc.TLS, v uintptr, pgno uint32_t) (r uint64_t) {
+	return Xmw_snap_for(tls, v, pgno)
 }
 
-func snap_for(tls *libc.TLS, v unsafe.Pointer, pgno uint32_t) (r uint64_t) {
-	return mw_snap_for__ccgo_gp(tls, v, pgno)
-}
-
-func mw_snap_for__ccgo_gp(tls *libc.TLS, v unsafe.Pointer, pgno uint32_t) (r uint64_t) {
+func Xmw_snap_for(tls *libc.TLS, v uintptr, pgno uint32_t) (r uint64_t) {
 	var hi, lo, mid int32
 	var v1 uint64
 	_, _, _, _ = hi, lo, mid, v1
 	lo = 0
-	hi = *(*int32)(unsafe.Add(v, 40)) - int32(1)
+	hi = (*mw_validate)(unsafe.Pointer(v)).Fown_n - int32(1)
 	for lo <= hi {
 		mid = (lo + hi) / int32(2)
-		if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v, 32)) + uintptr(mid)*4)) == pgno {
-			if *(*uintptr)(unsafe.Add(v, 56)) != 0 {
-				v1 = *(*uint64_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v, 56)) + uintptr(mid)*8))
+		if *(*uint32_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v)).Fown_pgnos + uintptr(mid)*4)) == pgno {
+			if (*mw_validate)(unsafe.Pointer(v)).Fown_epochs != 0 {
+				v1 = *(*uint64_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v)).Fown_epochs + uintptr(mid)*8))
 			} else {
-				v1 = *(*uint64_t)(unsafe.Add(v, 48))
+				v1 = (*mw_validate)(unsafe.Pointer(v)).Fown_epoch
 			}
 			return v1
 		}
-		if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(v, 32)) + uintptr(mid)*4)) < pgno {
+		if *(*uint32_t)(__ccgo_ptr((*mw_validate)(unsafe.Pointer(v)).Fown_pgnos + uintptr(mid)*4)) < pgno {
 			lo = mid + int32(1)
 		} else {
 			hi = mid - int32(1)
 		}
 	}
-	return *(*uint64_t)(v)
-}
-
-func Xmw_snap_for(tls *libc.TLS, v uintptr, pgno uint32_t) uint64_t {
-	return mw_snap_for__ccgo_gp(tls, unsafe.Pointer(v), pgno)
+	return (*mw_validate)(unsafe.Pointer(v)).Fsnapshot_epoch
 }
 
 func Xmw_store_head_epoch(tls *libc.TLS, st uintptr, pgno uint32_t) (r uint64_t) {
-	var c unsafe.Pointer
+	var c, mu, v1 uintptr
 	var e, t, t0 uint64_t
 	var i uint32
-	var mu, v1 uintptr
 	_, _, _, _, _, _, _ = c, e, i, mu, t, t0, v1
 	if (*mw_store)(unsafe.Pointer(st)).Fshared_db != 0 {
 		return Xmw_shared_head_epoch(tls, (*mw_store)(unsafe.Pointer(st)).Fshared_db, pgno)
 	}
-	c = unsafe.Pointer(chain_get(tls, st, pgno, libc.BoolUint8(false1 != 0)))
-	if !(c != nil) {
+	c = chain_get(tls, st, pgno, libc.BoolUint8(false1 != 0))
+	if !(c != 0) {
 		return uint64(0)
 	}
 	mu = stripe_of(tls, st, pgno)
@@ -46061,17 +45832,16 @@ _2:
 //
 //	// The newest committed image of `pgno` and the epoch it was committed at (0 = the real file's page), read atomically.
 func Xmw_store_head_image(tls *libc.TLS, st uintptr, pgno uint32_t, dst uintptr, epoch uintptr) (r uint8) {
-	var c unsafe.Pointer
+	var c, mu, v1 uintptr
 	var found uint8
 	var i uint32
-	var mu, v1 uintptr
 	var t, t0 uint64_t
 	_, _, _, _, _, _, _ = c, found, i, mu, t, t0, v1
 	if (*mw_store)(unsafe.Pointer(st)).Fshared_db != 0 {
 		return Xmw_shared_head_image(tls, (*mw_store)(unsafe.Pointer(st)).Fshared_db, pgno, dst, epoch)
 	}
-	c = unsafe.Pointer(chain_get(tls, st, pgno, libc.BoolUint8(false1 != 0)))
-	if !(c != nil) {
+	c = chain_get(tls, st, pgno, libc.BoolUint8(false1 != 0))
+	if !(c != 0) {
 		return libc.BoolUint8(false1 != 0)
 	}
 	found = libc.BoolUint8(false1 != 0)
@@ -46106,9 +45876,9 @@ func Xmw_store_head_image(tls *libc.TLS, st uintptr, pgno uint32_t, dst uintptr,
 	libc.Xpthread_mutex_lock(tls, v1)
 _2:
 	;
-	if *(*int32)(unsafe.Add(c, 8)) > 0 {
-		libc.Xmemcpy(tls, dst, (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(*(*int32)(unsafe.Add(c, 8))-int32(1))*16))).Fdata, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz))
-		*(*uint64_t)(__ccgo_ptr(epoch)) = (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(*(*int32)(unsafe.Add(c, 8))-int32(1))*16))).Fepoch
+	if (*mw_chain)(unsafe.Pointer(c)).Fn > 0 {
+		libc.Xmemcpy(tls, dst, (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c)).Fn-int32(1))*16))).Fdata, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz))
+		*(*uint64_t)(__ccgo_ptr(epoch)) = (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c)).Fn-int32(1))*16))).Fepoch
 		found = libc.BoolUint8(true1 != 0)
 	}
 	libc.Xpthread_mutex_unlock(tls, mu)
@@ -46128,8 +45898,7 @@ _2:
 func Xmw_db_gc(tls *libc.TLS, db uintptr) (r uint64_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
-	var __atomic_store_ptr, mu, st, v1 uintptr
-	var c, def_tail unsafe.Pointer
+	var __atomic_store_ptr, c, def_tail, mu, st, v1 uintptr
 	var compacted, oldest, reclaimed, t, t0, t01 uint64_t
 	var def_head, head, pgno uint32_t
 	var drop, i1, i2, j, si, v7 int32
@@ -46214,21 +45983,21 @@ _5:
 	(*mw_store)(unsafe.Pointer(st)).Fcand_head = uint32(0)
 	libc.Xpthread_mutex_unlock(tls, st+30776)
 	def_head = uint32(0)
-	def_tail = nil // (chains whose stripe a committer holds right now: not waited for, they are looked at by the next collection)
+	def_tail = libc.UintptrFromInt32(0) // (chains whose stripe a committer holds right now: not waited for, they are looked at by the next collection)
 	for head != 0 {
 		pgno = head - uint32(1)
-		c = unsafe.Pointer(chain_get(tls, st, pgno, libc.BoolUint8(false1 != 0)))
+		c = chain_get(tls, st, pgno, libc.BoolUint8(false1 != 0))
 		mu = stripe_of(tls, st, pgno)
 		if libc.Xpthread_mutex_trylock(tls, mu) != 0 {
-			head = *(*uint32_t)(unsafe.Add(c, 20)) // (the chain is queued, so the list link is ours alone while we hold the detached list)
-			*(*uint32_t)(unsafe.Add(c, 20)) = def_head
+			head = (*mw_chain)(unsafe.Pointer(c)).Fcand_next // (the chain is queued, so the list link is ours alone while we hold the detached list)
+			(*mw_chain)(unsafe.Pointer(c)).Fcand_next = def_head
 			def_head = pgno + uint32(1)
-			if !(def_tail != nil) {
+			if !(def_tail != 0) {
 				def_tail = c
 			}
 			continue
 		}
-		head = *(*uint32_t)(unsafe.Add(c, 20))
+		head = (*mw_chain)(unsafe.Pointer(c)).Fcand_next
 		i1 = chain_find(tls, c, oldest)
 		if i1 > 0 {
 			v7 = i1
@@ -46236,19 +46005,19 @@ _5:
 			v7 = 0
 		} // newest version visible to the oldest snapshot
 		drop = v7 // versions [0, drop) are invisible to everyone
-		if *(*int32)(unsafe.Add(c, 8)) > 0 && (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(*(*int32)(unsafe.Add(c, 8))-int32(1))*16))).Fepoch <= oldest && (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(*(*int32)(unsafe.Add(c, 8))-int32(1))*16))).Fepoch <= compacted {
-			drop = *(*int32)(unsafe.Add(c, 8))
+		if (*mw_chain)(unsafe.Pointer(c)).Fn > 0 && (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c)).Fn-int32(1))*16))).Fepoch <= oldest && (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr((*mw_chain)(unsafe.Pointer(c)).Fn-int32(1))*16))).Fepoch <= compacted {
+			drop = (*mw_chain)(unsafe.Pointer(c)).Fn
 		}
 		j = 0
 		for {
 			if !(j < drop) {
 				break
 			}
-			if (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(j)*16))).Fepoch == uint64(0) {
+			if (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr(j)*16))).Fepoch == uint64(0) {
 				libc.X__atomic_fetch_subUint64(tls, st+30856, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			}
-			if (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(j)*16))).Fdata != 0 {
-				libc.Xfree(tls, (*(*mw_pv)(__ccgo_ptr(*(*uintptr)(c) + uintptr(j)*16))).Fdata)
+			if (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr(j)*16))).Fdata != 0 {
+				libc.Xfree(tls, (*(*mw_pv)(__ccgo_ptr((*mw_chain)(unsafe.Pointer(c)).Fv + uintptr(j)*16))).Fdata)
 				libc.X__atomic_fetch_subUint64(tls, st+30816, uint64((*mw_store)(unsafe.Pointer(st)).Fpgsz), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			}
 			libc.X__atomic_fetch_subUint64(tls, st+30808, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -46260,20 +46029,20 @@ _5:
 			j = j + 1
 		}
 		if drop != 0 {
-			libc.Xmemmove(tls, *(*uintptr)(c), *(*uintptr)(c)+uintptr(drop)*16, uint64(*(*int32)(unsafe.Add(c, 8))-drop)*uint64(16))
-			*(*int32)(unsafe.Add(c, 8)) -= drop
+			libc.Xmemmove(tls, (*mw_chain)(unsafe.Pointer(c)).Fv, (*mw_chain)(unsafe.Pointer(c)).Fv+uintptr(drop)*16, uint64((*mw_chain)(unsafe.Pointer(c)).Fn-drop)*uint64(16))
+			*(*int32)(__ccgo_ptr(c + 8)) -= drop
 		}
-		if *(*int32)(unsafe.Add(c, 8)) > 0 {
-			*(*uint32_t)(unsafe.Add(c, 20)) = def_head
+		if (*mw_chain)(unsafe.Pointer(c)).Fn > 0 {
+			(*mw_chain)(unsafe.Pointer(c)).Fcand_next = def_head
 			def_head = pgno + uint32(1)
-			if !(def_tail != nil) {
+			if !(def_tail != 0) {
 				def_tail = c
 			}
 		} else {
-			*(*uint8_t)(unsafe.Add(c, 25)) = uint8(0)
-			libc.Xfree(tls, *(*uintptr)(c))
-			*(*uintptr)(c) = libc.UintptrFromInt32(0)
-			*(*int32)(unsafe.Add(c, 12)) = 0
+			(*mw_chain)(unsafe.Pointer(c)).Fqueued = uint8(0)
+			libc.Xfree(tls, (*mw_chain)(unsafe.Pointer(c)).Fv)
+			(*mw_chain)(unsafe.Pointer(c)).Fv = libc.UintptrFromInt32(0)
+			(*mw_chain)(unsafe.Pointer(c)).Fcap1 = 0
 		} // (a page with no version in memory keeps no array of them: a database of millions of pages that were each written once held 150-200 MB of them)
 		libc.Xpthread_mutex_unlock(tls, mu)
 	}
@@ -46308,7 +46077,7 @@ _5:
 		libc.Xpthread_mutex_lock(tls, v1)
 	_10:
 		;
-		*(*uint32_t)(unsafe.Add(def_tail, 20)) = (*mw_store)(unsafe.Pointer(st)).Fcand_head
+		(*mw_chain)(unsafe.Pointer(def_tail)).Fcand_next = (*mw_store)(unsafe.Pointer(st)).Fcand_head
 		(*mw_store)(unsafe.Pointer(st)).Fcand_head = def_head
 		libc.Xpthread_mutex_unlock(tls, st+30776)
 	}
@@ -46416,23 +46185,23 @@ _1:
 	return uint64((*(*timespec)(__ccgo_ptr(bp))).Ftv_sec)*uint64(1000000000) + uint64((*(*timespec)(__ccgo_ptr(bp))).Ftv_nsec)
 }
 
-func state_reset_stmts(tls *libc.TLS, r unsafe.Pointer) {
+func state_reset_stmts(tls *libc.TLS, r uintptr) {
 	var i, k int32
 	_, _ = i, k
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(r, 16))) {
+		if !(i < (*rb_state)(unsafe.Pointer(r)).Fnts) {
 			break
 		}
-		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*tstmt)(__ccgo_ptr(*(*uintptr)(unsafe.Add(r, 8)) + uintptr(i)*168))).Fsel)
-		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*tstmt)(__ccgo_ptr(*(*uintptr)(unsafe.Add(r, 8)) + uintptr(i)*168))).Fins)
-		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*tstmt)(__ccgo_ptr(*(*uintptr)(unsafe.Add(r, 8)) + uintptr(i)*168))).Fdel)
+		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*tstmt)(__ccgo_ptr((*rb_state)(unsafe.Pointer(r)).Fts + uintptr(i)*168))).Fsel)
+		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*tstmt)(__ccgo_ptr((*rb_state)(unsafe.Pointer(r)).Fts + uintptr(i)*168))).Fins)
+		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*tstmt)(__ccgo_ptr((*rb_state)(unsafe.Pointer(r)).Fts + uintptr(i)*168))).Fdel)
 		k = 0
 		for {
-			if !(k < (*(*tstmt)(__ccgo_ptr(*(*uintptr)(unsafe.Add(r, 8)) + uintptr(i)*168))).Fnupd) {
+			if !(k < (*(*tstmt)(__ccgo_ptr((*rb_state)(unsafe.Pointer(r)).Fts + uintptr(i)*168))).Fnupd) {
 				break
 			}
-			(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*ucache)(__ccgo_ptr(*(*uintptr)(unsafe.Add(r, 8)) + uintptr(i)*168 + 24 + uintptr(k)*16))).Fst)
+			(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*ucache)(__ccgo_ptr((*rb_state)(unsafe.Pointer(r)).Fts + uintptr(i)*168 + 24 + uintptr(k)*16))).Fst)
 			goto _2
 		_2:
 			;
@@ -46443,32 +46212,28 @@ func state_reset_stmts(tls *libc.TLS, r unsafe.Pointer) {
 		;
 		i = i + 1
 	}
-	libc.Xfree(tls, *(*uintptr)(unsafe.Add(r, 8)))
-	*(*uintptr)(unsafe.Add(r, 8)) = libc.UintptrFromInt32(0)
-	*(*int32)(unsafe.Add(r, 16)) = 0
-}
-
-func mw_lane_rebase_free__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
-	var r uintptr
-	_ = r
-	r = *(*uintptr)(unsafe.Add(lane, 128))
-	if r != 0 {
-		state_reset_stmts(tls, unsafe.Pointer(r))
-		Xmw_cat_free(tls, (*rb_state)(unsafe.Pointer(r)).Fcat)
-		libc.Xfree(tls, r)
-		*(*uintptr)(unsafe.Add(lane, 128)) = libc.UintptrFromInt32(0)
-	}
-	if *(*uintptr)(unsafe.Add(lane, 120)) != 0 {
-		_ = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fclose1})))(tls, *(*uintptr)(unsafe.Add(lane, 120)))
-		goto _1
-	_1:
-		;
-		*(*uintptr)(unsafe.Add(lane, 120)) = libc.UintptrFromInt32(0)
-	}
+	libc.Xfree(tls, (*rb_state)(unsafe.Pointer(r)).Fts)
+	(*rb_state)(unsafe.Pointer(r)).Fts = libc.UintptrFromInt32(0)
+	(*rb_state)(unsafe.Pointer(r)).Fnts = 0
 }
 
 func Xmw_lane_rebase_free(tls *libc.TLS, lane uintptr) {
-	mw_lane_rebase_free__ccgo_gp(tls, unsafe.Pointer(lane))
+	var r uintptr
+	_ = r
+	r = (*mw_lane)(unsafe.Pointer(lane)).Frb_state
+	if r != 0 {
+		state_reset_stmts(tls, r)
+		Xmw_cat_free(tls, (*rb_state)(unsafe.Pointer(r)).Fcat)
+		libc.Xfree(tls, r)
+		(*mw_lane)(unsafe.Pointer(lane)).Frb_state = libc.UintptrFromInt32(0)
+	}
+	if (*mw_lane)(unsafe.Pointer(lane)).Frb_db != 0 {
+		_ = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fclose1})))(tls, (*mw_lane)(unsafe.Pointer(lane)).Frb_db)
+		goto _1
+	_1:
+		;
+		(*mw_lane)(unsafe.Pointer(lane)).Frb_db = libc.UintptrFromInt32(0)
+	}
 }
 
 // C documentation
@@ -46521,17 +46286,17 @@ func uri_for(tls *libc.TLS, path uintptr, mp uint8, spec uint8) (r uintptr) {
 	return uri
 }
 
-func helper_open(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
+func helper_open(tls *libc.TLS, lane uintptr) (r int32) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var rc int32
 	var uri uintptr
 	var _ /* h at bp+0 */ uintptr
 	_, _ = rc, uri
-	if *(*uintptr)(unsafe.Add(lane, 120)) != 0 {
+	if (*mw_lane)(unsafe.Pointer(lane)).Frb_db != 0 {
 		return SQLITE_OK
 	}
-	uri = uri_for(tls, (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fpath, (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fmp_req, *(*uint8)(unsafe.Add(lane, 57)))
+	uri = uri_for(tls, (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fpath, (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fmp_req, (*mw_lane)(unsafe.Pointer(lane)).Fspec_on)
 	if !(uri != 0) {
 		return int32(SQLITE_NOMEM)
 	}
@@ -46548,7 +46313,7 @@ func helper_open(tls *libc.TLS, lane unsafe.Pointer) (r int32) {
 	(*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fbusy_timeout})))(tls, *(*uintptr)(__ccgo_ptr(bp)), 0)
 	(*(*func(*libc.TLS, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_config})))(tls, *(*uintptr)(__ccgo_ptr(bp)), int32(SQLITE_DBCONFIG_ENABLE_TRIGGER), libc.VaList(bp+16, 0, libc.UintptrFromInt32(0))) // (the effects of a trigger are rows of the write set: they are replayed as rows)
 	(*(*func(*libc.TLS, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fdb_config})))(tls, *(*uintptr)(__ccgo_ptr(bp)), int32(SQLITE_DBCONFIG_ENABLE_FKEY), libc.VaList(bp+16, 0, libc.UintptrFromInt32(0)))    // (per batch: group_once)
-	*(*uintptr)(unsafe.Add(lane, 120)) = *(*uintptr)(__ccgo_ptr(bp))
+	(*mw_lane)(unsafe.Pointer(lane)).Frb_db = *(*uintptr)(__ccgo_ptr(bp))
 	return SQLITE_OK
 }
 
@@ -46563,22 +46328,22 @@ type rec_t = struct {
 	Frec  uintptr
 }
 
-func rd_varint1(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.Pointer) (r int32) {
+func rd_varint1(tls *libc.TLS, p uintptr, end uintptr, out unsafe.Pointer) (r int32) {
 	var i int32
 	var v uint64_t
 	_, _ = i, v
 	v = uint64(0)
 	i = 0
 	for {
-		if !(i < int32(9) && uintptr(unsafe.Add(p, uintptr(i))) < uintptr(end)) {
+		if !(i < int32(9) && p+uintptr(i) < end) {
 			break
 		}
 		if i == int32(8) {
-			*(*uint64_t)(out) = v<<libc.Int32FromInt32(8) | uint64(*(*uint8_t)(unsafe.Add(p, uintptr(i))))
+			*(*uint64_t)(out) = v<<libc.Int32FromInt32(8) | uint64(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))
 			return int32(9)
 		}
-		v = v<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(unsafe.Add(p, uintptr(i))))&libc.Int32FromInt32(0x7f))
-		if !(int32(*(*uint8_t)(unsafe.Add(p, uintptr(i))))&libc.Int32FromInt32(0x80) != 0) {
+		v = v<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))&libc.Int32FromInt32(0x7f))
+		if !(int32(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))&libc.Int32FromInt32(0x80) != 0) {
 			*(*uint64_t)(out) = v
 			return i + int32(1)
 		}
@@ -46600,14 +46365,14 @@ func rec_parse(tls *libc.TLS, r unsafe.Pointer, rec uintptr, reclen uint32_t) (r
 	_, _, _, _, _, _, _, _ = h, hp, hs, k, l, pos, t, v1
 	*(*uintptr)(unsafe.Add(r, 32776)) = rec
 	*(*int32)(r) = 0
-	h = rd_varint1(tls, unsafe.Pointer(rec), unsafe.Pointer(rec+uintptr(reclen)), unsafe.Pointer(&hs))
+	h = rd_varint1(tls, rec, rec+uintptr(reclen), unsafe.Pointer(&hs))
 	if !(h != 0) || hs > uint64(reclen) {
 		return libc.BoolUint8(false1 != 0)
 	}
 	pos = uint32(hs)
 	hp = uint32(h)
 	for uint64(hp) < hs && *(*int32)(r) < int32(2048) {
-		k = rd_varint1(tls, unsafe.Pointer(rec+uintptr(hp)), unsafe.Pointer(rec+uintptr(hs)), unsafe.Pointer(&t))
+		k = rd_varint1(tls, rec+uintptr(hp), rec+uintptr(hs), unsafe.Pointer(&t))
 		if !(k != 0) {
 			return libc.BoolUint8(false1 != 0)
 		}
@@ -46765,7 +46530,7 @@ func varint_put(tls *libc.TLS, o unsafe.Pointer, v uint64_t) (r int32) {
 	return n
 }
 
-func val_serial(tls *libc.TLS, v uintptr, data unsafe.Pointer) (r int32) {
+func val_serial(tls *libc.TLS, v uintptr, data uintptr) (r int32) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var i, i1, len1, nb, v1, v2, v3, v4, v5, v6, v7 int32
@@ -46825,7 +46590,7 @@ func val_serial(tls *libc.TLS, v uintptr, data unsafe.Pointer) (r int32) {
 			if !(i >= 0) {
 				break
 			}
-			*(*uint8_t)(unsafe.Add(data, uintptr(i))) = uint8(u & libc.Uint64FromInt32(0xff))
+			*(*uint8_t)(__ccgo_ptr(data + uintptr(i))) = uint8(u & libc.Uint64FromInt32(0xff))
 			u = u >> uint64(8)
 			goto _8
 		_8:
@@ -46840,7 +46605,7 @@ func val_serial(tls *libc.TLS, v uintptr, data unsafe.Pointer) (r int32) {
 			if !(i1 >= 0) {
 				break
 			}
-			*(*uint8_t)(unsafe.Add(data, uintptr(i1))) = uint8(*(*uint64_t)(__ccgo_ptr(bp)) & libc.Uint64FromInt32(0xff))
+			*(*uint8_t)(__ccgo_ptr(data + uintptr(i1))) = uint8(*(*uint64_t)(__ccgo_ptr(bp)) & libc.Uint64FromInt32(0xff))
 			*(*uint64_t)(__ccgo_ptr(bp)) = *(*uint64_t)(__ccgo_ptr(bp)) >> uint64(8)
 			goto _9
 		_9:
@@ -46861,13 +46626,12 @@ func val_serial(tls *libc.TLS, v uintptr, data unsafe.Pointer) (r int32) {
 func rec_pad(tls *libc.TLS, t uintptr, r unsafe.Pointer, outlen unsafe.Pointer) (r1 uintptr) {
 	bp := tls.Alloc(34848)
 	defer tls.Free(34848)
-	var buf uintptr
+	var buf, v uintptr
 	var datalen, hp, hs, o size_t
 	var dl [2048]uint32_t
 	var hl, i, i1, i2, i3, i4, n int32
 	var tmp [9]uint8_t
 	var ty [2048]uint64_t
-	var v unsafe.Pointer
 	var v3 uint32
 	var v5 uint64
 	var _ /* dd at bp+12 */ [2048][8]uint8_t
@@ -46891,7 +46655,7 @@ func rec_pad(tls *libc.TLS, t uintptr, r unsafe.Pointer, outlen unsafe.Pointer) 
 		if !(i1 < (*mw_tab)(unsafe.Pointer(t)).Fnrec && i1 < int32(2048)) {
 			break
 		}
-		ty[i1] = uint64(val_serial(tls, (*mw_tab)(unsafe.Pointer(t)).Fdflt+uintptr(i1)*40, unsafe.Pointer(bp+12+uintptr(i1)*8)))
+		ty[i1] = uint64(val_serial(tls, (*mw_tab)(unsafe.Pointer(t)).Fdflt+uintptr(i1)*40, bp+12+uintptr(i1)*8))
 		if ty[i1] < uint64(12) {
 			*(*[12]uint8_t)(unsafe.Pointer(bp)) = [12]uint8_t{
 				1: uint8(1),
@@ -46959,9 +46723,9 @@ func rec_pad(tls *libc.TLS, t uintptr, r unsafe.Pointer, outlen unsafe.Pointer) 
 		if !(i4 < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 			break
 		}
-		v = unsafe.Pointer((*mw_tab)(unsafe.Pointer(t)).Fdflt + uintptr(i4)*40)
-		if *(*int32)(v) == int32(SQLITE_TEXT) || *(*int32)(v) == int32(SQLITE_BLOB) {
-			libc.Xmemcpy(tls, buf+uintptr(o), *(*uintptr)(unsafe.Add(v, 24)), uint64(*(*int32)(unsafe.Add(v, 32))))
+		v = (*mw_tab)(unsafe.Pointer(t)).Fdflt + uintptr(i4)*40
+		if (*mw_val)(unsafe.Pointer(v)).Ftype1 == int32(SQLITE_TEXT) || (*mw_val)(unsafe.Pointer(v)).Ftype1 == int32(SQLITE_BLOB) {
+			libc.Xmemcpy(tls, buf+uintptr(o), (*mw_val)(unsafe.Pointer(v)).Fp, uint64((*mw_val)(unsafe.Pointer(v)).Fn))
 		} else {
 			libc.Xmemcpy(tls, buf+uintptr(o), bp+12+uintptr(i4)*8, uint64(dl[i4]))
 		}
@@ -46985,7 +46749,7 @@ func name_is(tls *libc.TLS, a uintptr, b uintptr) (r uint8) {
 // C documentation
 //
 //	// the condition that picks a WITHOUT ROWID row by its key: the key columns are the first record columns (the parameters of a column are ?(2 + its place among the writable columns))
-func wr_pkconds(tls *libc.TLS, t unsafe.Pointer) (r uintptr) {
+func wr_pkconds(tls *libc.TLS, t uintptr) (r uintptr) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var a, c, v2 uintptr
@@ -46995,20 +46759,20 @@ func wr_pkconds(tls *libc.TLS, t unsafe.Pointer) (r uintptr) {
 	k = int32(1)
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(t, 28))) {
+		if !(i < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 			break
 		}
-		if !(*(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)) != 0) || i == *(*int32)(unsafe.Add(t, 32)) {
+		if !(*(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)) != 0) || i == (*mw_tab)(unsafe.Pointer(t)).Falias_rec {
 			goto _1
 		}
 		k = k + 1
-		if i < *(*int32)(unsafe.Add(t, 20)) {
+		if i < (*mw_tab)(unsafe.Pointer(t)).Fnpk_rec {
 			if *(*int8)(__ccgo_ptr(c)) != 0 {
 				v2 = __ccgo_ts + 3801
 			} else {
 				v2 = __ccgo_ts + 243
 			}
-			a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3807, libc.VaList(bp+8, c, v2, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)), k))
+			a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3807, libc.VaList(bp+8, c, v2, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)), k))
 			(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, c)
 			c = a
 		}
@@ -47020,7 +46784,7 @@ func wr_pkconds(tls *libc.TLS, t unsafe.Pointer) (r uintptr) {
 	return c
 }
 
-func tstmt_prepare(tls *libc.TLS, h uintptr, t unsafe.Pointer, s uintptr) (r int32) {
+func tstmt_prepare(tls *libc.TLS, h uintptr, t uintptr, s uintptr) (r int32) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var a, cols, conds, marks, pk, rid uintptr
@@ -47029,7 +46793,7 @@ func tstmt_prepare(tls *libc.TLS, h uintptr, t unsafe.Pointer, s uintptr) (r int
 	var used uint8
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = a, c, cols, conds, i, i1, i2, k, marks, pk, q, rc, rid, used, v4, v5
 	rid = libc.UintptrFromInt32(0)
-	if !(*(*uint8)(unsafe.Add(t, 17)) != 0) {
+	if !((*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid != 0) {
 		c = 0
 		for {
 			if !(c < int32(3) && !(rid != 0)) {
@@ -47038,10 +46802,10 @@ func tstmt_prepare(tls *libc.TLS, h uintptr, t unsafe.Pointer, s uintptr) (r int
 			used = libc.BoolUint8(false1 != 0)
 			i = 0
 			for {
-				if !(i < *(*int32)(unsafe.Add(t, 28))) {
+				if !(i < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 					break
 				}
-				if *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)) != 0 && name_is(tls, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)), cand[c]) != 0 {
+				if *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)) != 0 && name_is(tls, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)), cand[c]) != 0 {
 					used = libc.BoolUint8(true1 != 0)
 				}
 				goto _2
@@ -47067,26 +46831,26 @@ func tstmt_prepare(tls *libc.TLS, h uintptr, t unsafe.Pointer, s uintptr) (r int
 	k = int32(1)
 	i1 = 0
 	for {
-		if !(i1 < *(*int32)(unsafe.Add(t, 28))) {
+		if !(i1 < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 			break
 		}
-		if !(*(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i1)*8)) != 0) || i1 == *(*int32)(unsafe.Add(t, 32)) {
+		if !(*(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i1)*8)) != 0) || i1 == (*mw_tab)(unsafe.Pointer(t)).Falias_rec {
 			goto _3
 		}
 		k = k + 1
-		a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3838, libc.VaList(bp+8, cols, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i1)*8))))
+		a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3838, libc.VaList(bp+8, cols, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i1)*8))))
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, cols)
 		cols = a
 		a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3846, libc.VaList(bp+8, marks, k))
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, marks)
 		marks = a
-		if *(*uint8)(unsafe.Add(t, 17)) != 0 && i1 < *(*int32)(unsafe.Add(t, 20)) {
-			a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3853, libc.VaList(bp+8, conds, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i1)*8)), k))
+		if (*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid != 0 && i1 < (*mw_tab)(unsafe.Pointer(t)).Fnpk_rec {
+			a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3853, libc.VaList(bp+8, conds, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i1)*8)), k))
 		} else {
-			if *(*uintptr)(unsafe.Add(t, 48)) != 0 && *(*uint8)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 48)) + uintptr(i1))) != 0 {
-				a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3869, libc.VaList(bp+8, conds, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i1)*8)), k, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i1)*8)), k))
+			if (*mw_tab)(unsafe.Pointer(t)).Fnoaff != 0 && *(*uint8)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Fnoaff + uintptr(i1))) != 0 {
+				a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3869, libc.VaList(bp+8, conds, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i1)*8)), k, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i1)*8)), k))
 			} else {
-				a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3934, libc.VaList(bp+8, conds, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i1)*8)), k))
+				a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3934, libc.VaList(bp+8, conds, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i1)*8)), k))
 			}
 		}
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, conds)
@@ -47096,9 +46860,9 @@ func tstmt_prepare(tls *libc.TLS, h uintptr, t unsafe.Pointer, s uintptr) (r int
 		;
 		i1 = i1 + 1
 	}
-	if *(*uint8)(unsafe.Add(t, 17)) != 0 {
+	if (*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid != 0 {
 		pk = wr_pkconds(tls, t)
-		q[0] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3968, libc.VaList(bp+8, *(*uintptr)(unsafe.Add(t, 8)), conds))
+		q[0] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3968, libc.VaList(bp+8, (*mw_tab)(unsafe.Pointer(t)).Fname, conds))
 		if *(*int8)(__ccgo_ptr(cols)) != 0 {
 			v4 = int32(1)
 		} else {
@@ -47109,13 +46873,13 @@ func tstmt_prepare(tls *libc.TLS, h uintptr, t unsafe.Pointer, s uintptr) (r int
 		} else {
 			v5 = 0
 		}
-		q[int32(1)] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3997, libc.VaList(bp+8, *(*uintptr)(unsafe.Add(t, 8)), cols+uintptr(v4), marks+uintptr(v5)))
-		q[int32(2)] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4029, libc.VaList(bp+8, *(*uintptr)(unsafe.Add(t, 8)), pk))
+		q[int32(1)] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3997, libc.VaList(bp+8, (*mw_tab)(unsafe.Pointer(t)).Fname, cols+uintptr(v4), marks+uintptr(v5)))
+		q[int32(2)] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4029, libc.VaList(bp+8, (*mw_tab)(unsafe.Pointer(t)).Fname, pk))
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, pk)
 	} else {
-		q[0] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4055, libc.VaList(bp+8, *(*uintptr)(unsafe.Add(t, 8)), rid, conds))
-		q[int32(1)] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4088, libc.VaList(bp+8, *(*uintptr)(unsafe.Add(t, 8)), rid, cols, marks))
-		q[int32(2)] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4124, libc.VaList(bp+8, *(*uintptr)(unsafe.Add(t, 8)), rid))
+		q[0] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4055, libc.VaList(bp+8, (*mw_tab)(unsafe.Pointer(t)).Fname, rid, conds))
+		q[int32(1)] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4088, libc.VaList(bp+8, (*mw_tab)(unsafe.Pointer(t)).Fname, rid, cols, marks))
+		q[int32(2)] = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4124, libc.VaList(bp+8, (*mw_tab)(unsafe.Pointer(t)).Fname, rid))
 	}
 	rc = SQLITE_OK
 	if q[0] != 0 && (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fprepare_v2})))(tls, h, q[0], -int32(1), s, libc.UintptrFromInt32(0)) != SQLITE_OK {
@@ -47154,7 +46918,7 @@ var cand = [3]uintptr{
 const BIND_ALL = 0
 const BIND_MASK = 1
 const BIND_KEY = 2 // BIND_MASK: just the columns of `only` (an UPDATE), and the key of a WITHOUT ROWID row; BIND_KEY: just the key (its DELETE)
-func bind_row(tls *libc.TLS, st uintptr, t unsafe.Pointer, rowid int64_t, r unsafe.Pointer, mode int32, only uint64_t) (r1 int32) {
+func bind_row(tls *libc.TLS, st uintptr, t uintptr, rowid int64_t, r unsafe.Pointer, mode int32, only uint64_t) (r1 int32) {
 	var bit, i, k int32
 	var key, take uint8
 	_, _, _, _, _ = bit, i, k, key, take
@@ -47165,13 +46929,13 @@ func bind_row(tls *libc.TLS, st uintptr, t unsafe.Pointer, rowid int64_t, r unsa
 	bit = 0
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(t, 28))) {
+		if !(i < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 			break
 		}
-		if !(*(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)) != 0) || i == *(*int32)(unsafe.Add(t, 32)) {
+		if !(*(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)) != 0) || i == (*mw_tab)(unsafe.Pointer(t)).Falias_rec {
 			goto _1
 		}
-		key = libc.BoolUint8(*(*uint8)(unsafe.Add(t, 17)) != 0 && i < *(*int32)(unsafe.Add(t, 20)))
+		key = libc.BoolUint8((*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid != 0 && i < (*mw_tab)(unsafe.Pointer(t)).Fnpk_rec)
 		take = libc.BoolUint8(mode == int32(BIND_ALL) || mode == int32(BIND_MASK) && (bit < int32(64) && only>>bit&uint64(1) != 0 || key != 0) || mode == int32(BIND_KEY) && key != 0)
 		bit = bit + 1
 		if !(take != 0) {
@@ -47193,23 +46957,23 @@ func bind_row(tls *libc.TLS, st uintptr, t unsafe.Pointer, rowid int64_t, r unsa
 //
 //	// The columns of the record that an update changes, as a bit set over the writable columns (in order); false if the table has too many of them. An UPDATE that names a column that has not changed (an indexed one
 //	// especially) writes the pages of its index: other transactions that only read those pages would be refused for it.
-func changed_mask(tls *libc.TLS, t unsafe.Pointer, o unsafe.Pointer, n unsafe.Pointer, mask unsafe.Pointer) (r uint8) {
+func changed_mask(tls *libc.TLS, t uintptr, o unsafe.Pointer, n unsafe.Pointer, mask unsafe.Pointer) (r uint8) {
 	var bit, i int32
 	_, _ = bit, i
 	bit = 0
 	*(*uint64_t)(mask) = uint64(0)
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(t, 28))) {
+		if !(i < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 			break
 		}
-		if !(*(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)) != 0) || i == *(*int32)(unsafe.Add(t, 32)) {
+		if !(*(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)) != 0) || i == (*mw_tab)(unsafe.Pointer(t)).Falias_rec {
 			goto _1
 		}
 		if bit >= int32(64) {
 			return libc.BoolUint8(false1 != 0)
 		}
-		if *(*uint8)(unsafe.Add(t, 17)) != 0 && i < *(*int32)(unsafe.Add(t, 20)) {
+		if (*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid != 0 && i < (*mw_tab)(unsafe.Pointer(t)).Fnpk_rec {
 			bit = bit + 1
 			goto _1
 		} // (the key is the identity of the row: it does not change)
@@ -47225,22 +46989,21 @@ func changed_mask(tls *libc.TLS, t unsafe.Pointer, o unsafe.Pointer, n unsafe.Po
 	return libc.BoolUint8(true1 != 0)
 }
 
-func update_stmt(tls *libc.TLS, h uintptr, t unsafe.Pointer, ts unsafe.Pointer, mask uint64_t) (r uintptr) {
+func update_stmt(tls *libc.TLS, h uintptr, t uintptr, ts uintptr, mask uint64_t) (r uintptr) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var a, pk, q, rid, sets, v6 uintptr
 	var bit, c, i, i1, k, k1, rc, slot, v4 int32
 	var used uint8
-	var v9 unsafe.Pointer
 	var _ /* st at bp+0 */ uintptr
-	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = a, bit, c, i, i1, k, k1, pk, q, rc, rid, sets, slot, used, v4, v6, v9
+	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = a, bit, c, i, i1, k, k1, pk, q, rc, rid, sets, slot, used, v4, v6
 	k = 0
 	for {
-		if !(k < *(*int32)(unsafe.Add(ts, 152))) {
+		if !(k < (*tstmt)(unsafe.Pointer(ts)).Fnupd) {
 			break
 		}
-		if *(*uint64_t)(unsafe.Add(unsafe.Add(ts, 24), uintptr(k)*16)) == mask {
-			return *(*uintptr)(unsafe.Add(unsafe.Add(unsafe.Add(ts, 24), uintptr(k)*16), 8))
+		if (*(*ucache)(__ccgo_ptr(ts + 24 + uintptr(k)*16))).Fmask == mask {
+			return (*(*ucache)(__ccgo_ptr(ts + 24 + uintptr(k)*16))).Fst
 		}
 		goto _1
 	_1:
@@ -47256,10 +47019,10 @@ func update_stmt(tls *libc.TLS, h uintptr, t unsafe.Pointer, ts unsafe.Pointer, 
 		used = libc.BoolUint8(false1 != 0)
 		i = 0
 		for {
-			if !(i < *(*int32)(unsafe.Add(t, 28))) {
+			if !(i < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 				break
 			}
-			if *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)) != 0 && name_is(tls, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i)*8)), cand1[c]) != 0 {
+			if *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)) != 0 && name_is(tls, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i)*8)), cand1[c]) != 0 {
 				used = libc.BoolUint8(true1 != 0)
 			}
 			goto _3
@@ -47278,18 +47041,18 @@ func update_stmt(tls *libc.TLS, h uintptr, t unsafe.Pointer, ts unsafe.Pointer, 
 	}
 	sets = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+243, 0)
 	bit = 0
-	if *(*uint8)(unsafe.Add(t, 17)) != 0 {
-		v4 = *(*int32)(unsafe.Add(t, 20))
+	if (*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid != 0 {
+		v4 = (*mw_tab)(unsafe.Pointer(t)).Fnpk_rec
 	} else {
 		v4 = 0
 	}
 	k1 = int32(1) + v4 // (a WITHOUT ROWID row is found by its key: ?2.. are the key columns, the new values follow)
 	i1 = 0
 	for {
-		if !(i1 < *(*int32)(unsafe.Add(t, 28))) {
+		if !(i1 < (*mw_tab)(unsafe.Pointer(t)).Fnrec) {
 			break
 		}
-		if !(*(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i1)*8)) != 0) || i1 == *(*int32)(unsafe.Add(t, 32)) {
+		if !(*(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i1)*8)) != 0) || i1 == (*mw_tab)(unsafe.Pointer(t)).Falias_rec {
 			goto _5
 		}
 		if mask>>bit&uint64(1) != 0 {
@@ -47299,7 +47062,7 @@ func update_stmt(tls *libc.TLS, h uintptr, t unsafe.Pointer, ts unsafe.Pointer, 
 			} else {
 				v6 = __ccgo_ts + 243
 			}
-			a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3807, libc.VaList(bp+16, sets, v6, *(*uintptr)(__ccgo_ptr(*(*uintptr)(unsafe.Add(t, 40)) + uintptr(i1)*8)), k1))
+			a = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+3807, libc.VaList(bp+16, sets, v6, *(*uintptr)(__ccgo_ptr((*mw_tab)(unsafe.Pointer(t)).Frec_name + uintptr(i1)*8)), k1))
 			(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, sets)
 			sets = a
 		}
@@ -47309,12 +47072,12 @@ func update_stmt(tls *libc.TLS, h uintptr, t unsafe.Pointer, ts unsafe.Pointer, 
 		;
 		i1 = i1 + 1
 	}
-	if *(*uint8)(unsafe.Add(t, 17)) != 0 {
+	if (*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid != 0 {
 		pk = wr_pkconds(tls, t)
-		q = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4155, libc.VaList(bp+16, *(*uintptr)(unsafe.Add(t, 8)), sets, pk))
+		q = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4155, libc.VaList(bp+16, (*mw_tab)(unsafe.Pointer(t)).Fname, sets, pk))
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, pk)
 	} else {
-		q = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4183, libc.VaList(bp+16, *(*uintptr)(unsafe.Add(t, 8)), sets, rid))
+		q = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+4183, libc.VaList(bp+16, (*mw_tab)(unsafe.Pointer(t)).Fname, sets, rid))
 	}
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffree})))(tls, sets)
 	*(*uintptr)(__ccgo_ptr(bp)) = libc.UintptrFromInt32(0)
@@ -47328,19 +47091,19 @@ func update_stmt(tls *libc.TLS, h uintptr, t unsafe.Pointer, ts unsafe.Pointer, 
 	if rc != SQLITE_OK {
 		return libc.UintptrFromInt32(0)
 	}
-	if *(*int32)(unsafe.Add(ts, 152)) < int32(8) {
-		v9 = unsafe.Add(ts, 152)
-		v4 = *(*int32)(v9)
-		*(*int32)(v9) = *(*int32)(v9) + 1
+	if (*tstmt)(unsafe.Pointer(ts)).Fnupd < int32(8) {
+		v6 = ts + 152
+		v4 = *(*int32)(unsafe.Pointer(v6))
+		*(*int32)(unsafe.Pointer(v6)) = *(*int32)(unsafe.Pointer(v6)) + 1
 		slot = v4
 	} else {
-		v9 = unsafe.Add(ts, 156)
-		v4 = *(*int32)(v9)
-		*(*int32)(v9) = *(*int32)(v9) + 1
+		v6 = ts + 156
+		v4 = *(*int32)(unsafe.Pointer(v6))
+		*(*int32)(unsafe.Pointer(v6)) = *(*int32)(unsafe.Pointer(v6)) + 1
 		slot = v4 & int32(7)
-		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, *(*uintptr)(unsafe.Add(unsafe.Add(unsafe.Add(ts, 24), uintptr(slot)*16), 8)))
+		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffinalize})))(tls, (*(*ucache)(__ccgo_ptr(ts + 24 + uintptr(slot)*16))).Fst)
 	}
-	*(*ucache)(unsafe.Add(unsafe.Add(ts, 24), uintptr(slot)*16)) = ucache{
+	*(*ucache)(__ccgo_ptr(ts + 24 + uintptr(slot)*16)) = ucache{
 		Fmask: mask,
 		Fst:   *(*uintptr)(__ccgo_ptr(bp)),
 	}
@@ -47375,7 +47138,7 @@ type rb_req = struct {
 // C documentation
 //
 //	// One row change in the open transaction of the helper: SQLITE_OK replayed, MW_CONFLICT a true conflict (the row changed, a constraint), SQLITE_BUSY lost a race.
-func apply_chg(tls *libc.TLS, h uintptr, lt uintptr, ts uintptr, c unsafe.Pointer) (r int32) {
+func apply_chg(tls *libc.TLS, h uintptr, lt uintptr, ts uintptr, c uintptr) (r int32) {
 	bp := tls.Alloc(32784)
 	defer tls.Free(32784)
 	var l uint32_t
@@ -47385,14 +47148,14 @@ func apply_chg(tls *libc.TLS, h uintptr, lt uintptr, ts uintptr, c unsafe.Pointe
 	var rc, src, v2, v3 int32
 	var _ /* oldr at bp+0 */ rec_t
 	_, _, _, _, _, _, _, _, _, _, _ = l, mask, nb, newr, ob, rc, src, us, v1, v2, v3
-	if !((*tstmt)(unsafe.Pointer(ts)).Fready != 0) && tstmt_prepare(tls, h, unsafe.Pointer(lt), ts) != SQLITE_OK {
+	if !((*tstmt)(unsafe.Pointer(ts)).Fready != 0) && tstmt_prepare(tls, h, lt, ts) != SQLITE_OK {
 		return int32(MW_CONFLICT3)
 	}
 	ob = libc.UintptrFromInt32(0)
 	nb = libc.UintptrFromInt32(0)
 	rc = int32(MW_CONFLICT3)
-	if *(*uintptr)(unsafe.Add(c, 24)) != 0 {
-		if !(rec_parse(tls, __ccgo_ptr(bp), *(*uintptr)(unsafe.Add(c, 24)), *(*uint32_t)(unsafe.Add(c, 32))) != 0) || (*(*rec_t)(__ccgo_ptr(bp))).Fn > (*mw_tab)(unsafe.Pointer(lt)).Fnrec {
+	if (*mw_chg)(unsafe.Pointer(c)).Fold_rec != 0 {
+		if !(rec_parse(tls, __ccgo_ptr(bp), (*mw_chg)(unsafe.Pointer(c)).Fold_rec, (*mw_chg)(unsafe.Pointer(c)).Fold_len) != 0) || (*(*rec_t)(__ccgo_ptr(bp))).Fn > (*mw_tab)(unsafe.Pointer(lt)).Fnrec {
 			goto out
 		}
 		if (*(*rec_t)(__ccgo_ptr(bp))).Fn < (*mw_tab)(unsafe.Pointer(lt)).Fnrec {
@@ -47402,8 +47165,8 @@ func apply_chg(tls *libc.TLS, h uintptr, lt uintptr, ts uintptr, c unsafe.Pointe
 			}
 		} // (a row written before an ALTER TABLE ADD COLUMN: its missing columns are defaults)
 	}
-	if *(*uintptr)(unsafe.Add(c, 40)) != 0 {
-		if !(rec_parse(tls, unsafe.Pointer(&newr), *(*uintptr)(unsafe.Add(c, 40)), *(*uint32_t)(unsafe.Add(c, 48))) != 0) || newr.Fn > (*mw_tab)(unsafe.Pointer(lt)).Fnrec {
+	if (*mw_chg)(unsafe.Pointer(c)).Fnew_rec != 0 {
+		if !(rec_parse(tls, unsafe.Pointer(&newr), (*mw_chg)(unsafe.Pointer(c)).Fnew_rec, (*mw_chg)(unsafe.Pointer(c)).Fnew_len) != 0) || newr.Fn > (*mw_tab)(unsafe.Pointer(lt)).Fnrec {
 			goto out
 		}
 		if newr.Fn < (*mw_tab)(unsafe.Pointer(lt)).Fnrec {
@@ -47413,8 +47176,8 @@ func apply_chg(tls *libc.TLS, h uintptr, lt uintptr, ts uintptr, c unsafe.Pointe
 			}
 		}
 	}
-	if *(*uintptr)(unsafe.Add(c, 24)) != 0 { // it is the row that the transaction saw
-		if bind_row(tls, (*tstmt)(unsafe.Pointer(ts)).Fsel, unsafe.Pointer(lt), *(*int64_t)(unsafe.Add(c, 16)), __ccgo_ptr(bp), int32(BIND_ALL), uint64(0)) != SQLITE_OK {
+	if (*mw_chg)(unsafe.Pointer(c)).Fold_rec != 0 { // it is the row that the transaction saw
+		if bind_row(tls, (*tstmt)(unsafe.Pointer(ts)).Fsel, lt, (*mw_chg)(unsafe.Pointer(c)).Frowid, __ccgo_ptr(bp), int32(BIND_ALL), uint64(0)) != SQLITE_OK {
 			goto out
 		}
 		src = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstep})))(tls, (*tstmt)(unsafe.Pointer(ts)).Fsel)
@@ -47427,20 +47190,20 @@ func apply_chg(tls *libc.TLS, h uintptr, lt uintptr, ts uintptr, c unsafe.Pointe
 			goto out
 		}
 	}
-	if *(*int32)(c) == int32(3) {
+	if (*mw_chg)(unsafe.Pointer(c)).Fkind == int32(3) {
 		if (*mw_tab)(unsafe.Pointer(lt)).Fwithout_rowid != 0 {
 			v1 = bp
 		} else {
 			v1 = libc.UintptrFromInt32(0)
 		}
-		if bind_row(tls, (*tstmt)(unsafe.Pointer(ts)).Fdel, unsafe.Pointer(lt), *(*int64_t)(unsafe.Add(c, 16)), unsafe.Pointer(v1), int32(BIND_KEY), uint64(0)) != SQLITE_OK {
+		if bind_row(tls, (*tstmt)(unsafe.Pointer(ts)).Fdel, lt, (*mw_chg)(unsafe.Pointer(c)).Frowid, unsafe.Pointer(v1), int32(BIND_KEY), uint64(0)) != SQLITE_OK {
 			goto out
 		}
 		src = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstep})))(tls, (*tstmt)(unsafe.Pointer(ts)).Fdel)
 		(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Freset})))(tls, (*tstmt)(unsafe.Pointer(ts)).Fdel)
 	} else {
-		if *(*int32)(c) == int32(2) {
-			if !(changed_mask(tls, unsafe.Pointer(lt), __ccgo_ptr(bp), unsafe.Pointer(&newr), unsafe.Pointer(&mask)) != 0) {
+		if (*mw_chg)(unsafe.Pointer(c)).Fkind == int32(2) {
+			if !(changed_mask(tls, lt, __ccgo_ptr(bp), unsafe.Pointer(&newr), unsafe.Pointer(&mask)) != 0) {
 				goto out
 			}
 			if mask == uint64(0) {
@@ -47450,17 +47213,17 @@ func apply_chg(tls *libc.TLS, h uintptr, lt uintptr, ts uintptr, c unsafe.Pointe
 			if (*mw_tab)(unsafe.Pointer(lt)).Fis_parent != 0 && mask&(*mw_tab)(unsafe.Pointer(lt)).Frefmask != 0 {
 				goto out
 			} // (a key that a foreign key refers to changes: the ON UPDATE actions are not replayed)
-			us = update_stmt(tls, h, unsafe.Pointer(lt), unsafe.Pointer(ts), mask)
+			us = update_stmt(tls, h, lt, ts, mask)
 			if !(us != 0) {
 				goto out
 			}
-			if bind_row(tls, us, unsafe.Pointer(lt), *(*int64_t)(unsafe.Add(c, 16)), unsafe.Pointer(&newr), int32(BIND_MASK), mask) != SQLITE_OK {
+			if bind_row(tls, us, lt, (*mw_chg)(unsafe.Pointer(c)).Frowid, unsafe.Pointer(&newr), int32(BIND_MASK), mask) != SQLITE_OK {
 				goto out
 			}
 			src = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstep})))(tls, us)
 			(*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Freset})))(tls, us)
 		} else {
-			if bind_row(tls, (*tstmt)(unsafe.Pointer(ts)).Fins, unsafe.Pointer(lt), *(*int64_t)(unsafe.Add(c, 16)), unsafe.Pointer(&newr), int32(BIND_ALL), uint64(0)) != SQLITE_OK {
+			if bind_row(tls, (*tstmt)(unsafe.Pointer(ts)).Fins, lt, (*mw_chg)(unsafe.Pointer(c)).Frowid, unsafe.Pointer(&newr), int32(BIND_ALL), uint64(0)) != SQLITE_OK {
 				goto out
 			}
 			src = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fstep})))(tls, (*tstmt)(unsafe.Pointer(ts)).Fins)
@@ -47492,35 +47255,34 @@ out:
 //	// when its parent goes), the deletes from the children to the parents and the inserts from the parents to the children (the rank of the table), so that the rows that the actions would take are already gone,
 //	// and a child that appeared meanwhile is dealt with by SQLite as it would have been in a serial execution (cascaded, or the delete refused). A parent table in which the request both deletes and inserts is
 //	// not replayed (a key that changes is a delete and an insert: the ON DELETE action would run), and neither is an update of a key that a foreign key refers to (the ON UPDATE action).
-func replay_req(tls *libc.TLS, h uintptr, R uintptr, rq unsafe.Pointer) (r1 int32) {
-	var c, c1, res, rt_prev unsafe.Pointer
-	var cat, fl, lt, lt1, lt_prev, v2 uintptr
+func replay_req(tls *libc.TLS, h uintptr, R uintptr, rq uintptr) (r1 int32) {
+	var c, c1, cat, fl, lt, lt1, lt_prev, res, rt_prev, v2 uintptr
 	var i, i1, ph, phase, r, rank, step, steps, v3, v4, v6 int32
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = c, c1, cat, fl, i, i1, lt, lt1, lt_prev, ph, phase, r, rank, res, rt_prev, step, steps, v2, v3, v4, v6
-	res = unsafe.Pointer(*(*uintptr)(unsafe.Add(rq, 8)))
+	res = (*rb_req)(unsafe.Pointer(rq)).Fres
 	cat = (*rb_state)(unsafe.Pointer(R)).Fcat
-	if *(*uint8)(unsafe.Add(rq, 20)) != 0 {
+	if (*rb_req)(unsafe.Pointer(rq)).Ffk != 0 {
 		fl = libc.Xcalloc(tls, uint64((*mw_cat)(unsafe.Pointer(cat)).Fn)+uint64(1), uint64(1))
 		if !(fl != 0) {
 			return int32(MW_CONFLICT3)
 		}
 		i = 0
 		for {
-			if !(i < *(*int32)(unsafe.Add(res, 8))) {
+			if !(i < (*mw_rd_result)(unsafe.Pointer(res)).Fn) {
 				break
 			}
-			c = unsafe.Pointer(*(*uintptr)(res) + uintptr(i)*56)
-			lt = Xmw_cat_by_name(tls, cat, (*mw_tab)(unsafe.Pointer(*(*uintptr)(unsafe.Add(c, 8)))).Fname)
+			c = (*mw_rd_result)(unsafe.Pointer(res)).Fchg + uintptr(i)*56
+			lt = Xmw_cat_by_name(tls, cat, (*mw_tab)(unsafe.Pointer((*mw_chg)(unsafe.Pointer(c)).Ftab)).Fname)
 			if !(lt != 0) {
 				libc.Xfree(tls, fl)
 				return int32(MW_CONFLICT3)
 			}
 			if (*mw_tab)(unsafe.Pointer(lt)).Fis_parent != 0 {
 				v2 = fl + uintptr((int64(lt)-int64((*mw_cat)(unsafe.Pointer(cat)).Ftabs))/128)
-				if *(*int32)(c) == int32(3) {
+				if (*mw_chg)(unsafe.Pointer(c)).Fkind == int32(3) {
 					v3 = int32(1)
 				} else {
-					if *(*int32)(c) == int32(1) {
+					if (*mw_chg)(unsafe.Pointer(c)).Fkind == int32(1) {
 						v4 = int32(2)
 					} else {
 						v4 = 0
@@ -47545,13 +47307,13 @@ func replay_req(tls *libc.TLS, h uintptr, R uintptr, rq unsafe.Pointer) (r1 int3
 		if !(ph < int32(3)) {
 			break
 		}
-		if *(*uint8)(unsafe.Add(rq, 20)) != 0 {
+		if (*rb_req)(unsafe.Pointer(rq)).Ffk != 0 {
 			v3 = withfk[ph]
 		} else {
 			v3 = plain[ph]
 		}
 		phase = v3
-		if *(*uint8)(unsafe.Add(rq, 20)) != 0 && phase != int32(2) {
+		if (*rb_req)(unsafe.Pointer(rq)).Ffk != 0 && phase != int32(2) {
 			v4 = (*mw_cat)(unsafe.Pointer(cat)).Fmaxrank
 		} else {
 			v4 = 0
@@ -47570,19 +47332,19 @@ func replay_req(tls *libc.TLS, h uintptr, R uintptr, rq unsafe.Pointer) (r1 int3
 			rank = v6
 			lt_prev = libc.UintptrFromInt32(0)
 			lt1 = libc.UintptrFromInt32(0)
-			rt_prev = nil
+			rt_prev = libc.UintptrFromInt32(0)
 			i1 = 0
 			for {
-				if !(i1 < *(*int32)(unsafe.Add(res, 8))) {
+				if !(i1 < (*mw_rd_result)(unsafe.Pointer(res)).Fn) {
 					break
 				}
-				c1 = unsafe.Pointer(*(*uintptr)(res) + uintptr(i1)*56)
-				if *(*int32)(c1) != phase {
+				c1 = (*mw_rd_result)(unsafe.Pointer(res)).Fchg + uintptr(i1)*56
+				if (*mw_chg)(unsafe.Pointer(c1)).Fkind != phase {
 					goto _10
 				}
-				if *(*uintptr)(unsafe.Add(c1, 8)) != uintptr(rt_prev) {
-					lt1 = Xmw_cat_by_name(tls, cat, (*mw_tab)(unsafe.Pointer(*(*uintptr)(unsafe.Add(c1, 8)))).Fname)
-					rt_prev = unsafe.Pointer(*(*uintptr)(unsafe.Add(c1, 8)))
+				if (*mw_chg)(unsafe.Pointer(c1)).Ftab != rt_prev {
+					lt1 = Xmw_cat_by_name(tls, cat, (*mw_tab)(unsafe.Pointer((*mw_chg)(unsafe.Pointer(c1)).Ftab)).Fname)
+					rt_prev = (*mw_chg)(unsafe.Pointer(c1)).Ftab
 					lt_prev = lt1
 				} else {
 					lt1 = lt_prev
@@ -47630,17 +47392,16 @@ var withfk = [3]int32{
 // C documentation
 //
 //	// All the requests of a batch in one transaction at the snapshot that the helper has now. SQLITE_OK: the transaction committed (or no request could be replayed: every state is final); SQLITE_BUSY: lost the race, again.
-func group_once(tls *libc.TLS, L unsafe.Pointer, R uintptr, b unsafe.Pointer, n int32) (r1 int32) {
+func group_once(tls *libc.TLS, L uintptr, R uintptr, b unsafe.Pointer, n int32) (r1 int32) {
 	bp := tls.Alloc(96)
 	defer tls.Free(96)
 	var cookie, order, v7 uint32_t
 	var crc, i, i1, i2, i3, i4, ok, r, rc, v2 int32
-	var h uintptr
-	var rq unsafe.Pointer
+	var h, rq uintptr
 	var _ /* sv at bp+0 */ uintptr
 	var _ /* ti at bp+8 */ mw_tx_info
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = cookie, crc, h, i, i1, i2, i3, i4, ok, order, r, rc, rq, v2, v7
-	h = *(*uintptr)(unsafe.Add(L, 120))
+	h = (*mw_lane)(unsafe.Pointer(L)).Frb_db
 	i = 0
 	for {
 		if !(i < n) {
@@ -47689,17 +47450,17 @@ func group_once(tls *libc.TLS, L unsafe.Pointer, R uintptr, b unsafe.Pointer, n 
 		if !(i2 < n) {
 			break
 		}
-		rq = unsafe.Pointer(*(*uintptr)(unsafe.Add(b, uintptr(i2)*8)))
+		rq = *(*uintptr)(unsafe.Add(b, uintptr(i2)*8))
 		// (the schema changed meanwhile; and the batch is replayed with the catalog of its leader, so a request of another snapshot is replayed only if that snapshot had the same schema: the cookie)
-		if *(*uint32_t)(unsafe.Add(rq, 16)) != cookie || *(*uint32_t)(unsafe.Add(rq, 16)) != (*mw_cat)(unsafe.Pointer((*rb_state)(unsafe.Pointer(R)).Fcat)).Fcookie || int32(*(*uint8)(unsafe.Add(rq, 20))) != int32((*rb_req)(unsafe.Pointer(*(*uintptr)(b))).Ffk) {
-			*(*int32)(unsafe.Add(rq, 24)) = int32(2)
+		if (*rb_req)(unsafe.Pointer(rq)).Fcookie != cookie || (*rb_req)(unsafe.Pointer(rq)).Fcookie != (*mw_cat)(unsafe.Pointer((*rb_state)(unsafe.Pointer(R)).Fcat)).Fcookie || int32((*rb_req)(unsafe.Pointer(rq)).Ffk) != int32((*rb_req)(unsafe.Pointer(*(*uintptr)(b))).Ffk) {
+			(*rb_req)(unsafe.Pointer(rq)).Fstate = int32(2)
 			goto _4
 		}
 		(*(*func(*libc.TLS, uintptr, uintptr, sqlite3_callback, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fexec})))(tls, h, __ccgo_ts+4251, libc.UintptrFromInt32(0), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
 		r = replay_req(tls, h, R, rq)
 		if r == SQLITE_OK {
 			(*(*func(*libc.TLS, uintptr, uintptr, sqlite3_callback, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fexec})))(tls, h, __ccgo_ts+4263, libc.UintptrFromInt32(0), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
-			*(*int32)(unsafe.Add(rq, 24)) = int32(1)
+			(*rb_req)(unsafe.Pointer(rq)).Fstate = int32(1)
 			ok = ok + 1
 		} else {
 			if r == int32(SQLITE_BUSY) {
@@ -47708,7 +47469,7 @@ func group_once(tls *libc.TLS, L unsafe.Pointer, R uintptr, b unsafe.Pointer, n 
 			} else {
 				(*(*func(*libc.TLS, uintptr, uintptr, sqlite3_callback, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fexec})))(tls, h, __ccgo_ts+4273, libc.UintptrFromInt32(0), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
 				(*(*func(*libc.TLS, uintptr, uintptr, sqlite3_callback, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fexec})))(tls, h, __ccgo_ts+4263, libc.UintptrFromInt32(0), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
-				*(*int32)(unsafe.Add(rq, 24)) = int32(2)
+				(*rb_req)(unsafe.Pointer(rq)).Fstate = int32(2)
 			}
 		} // (a true conflict: this request alone is taken back)
 		goto _4
@@ -47770,7 +47531,7 @@ func group_once(tls *libc.TLS, L unsafe.Pointer, R uintptr, b unsafe.Pointer, n 
 	return SQLITE_OK
 }
 
-func run_batch(tls *libc.TLS, L unsafe.Pointer, b unsafe.Pointer, n int32) {
+func run_batch(tls *libc.TLS, L uintptr, b unsafe.Pointer, n int32) {
 	bp := tls.Alloc(96)
 	defer tls.Free(96)
 	var R, __atomic_compare_exchange_ptr, __atomic_load_ptr, db, hl uintptr
@@ -47784,8 +47545,8 @@ func run_batch(tls *libc.TLS, L unsafe.Pointer, b unsafe.Pointer, n int32) {
 	var _ /* m at bp+48 */ uint64_t
 	var _ /* q at bp+0 */ [40]int8
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = R, __atomic_compare_exchange_ptr, __atomic_load_ptr, att, attempt, closed, db, done, hl, i, i1, i2, i3, lvl, t0, v6, v7, v8
-	db = *(*uintptr)(L)
-	R = *(*uintptr)(unsafe.Add(L, 128))
+	db = (*mw_lane)(unsafe.Pointer(L)).Fdb
+	R = (*mw_lane)(unsafe.Pointer(L)).Frb_state
 	t0 = now_ns2(tls)
 	if helper_open(tls, L) != SQLITE_OK {
 		i = 0
@@ -47803,7 +47564,7 @@ func run_batch(tls *libc.TLS, L unsafe.Pointer, b unsafe.Pointer, n int32) {
 	}
 	// The helper commits the whole batch: at the strongest level that any of its connections asked for (a connection with synchronous=FULL must not get a commit that is not durable because the
 	// leader of the batch has OFF).
-	lvl = *(*int32)(unsafe.Add(L, 352))
+	lvl = (*mw_lane)(unsafe.Pointer(L)).Fsync_level
 	i1 = 0
 	for {
 		if !(i1 < n) {
@@ -47819,12 +47580,12 @@ func run_batch(tls *libc.TLS, L unsafe.Pointer, b unsafe.Pointer, n int32) {
 	}
 	if (*rb_state)(unsafe.Pointer(R)).Fsync != lvl {
 		libc.X__builtin_snprintf(tls, bp, uint64(40), __ccgo_ts+4299, libc.VaList(bp+80, lvl))
-		(*(*func(*libc.TLS, uintptr, uintptr, sqlite3_callback, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fexec})))(tls, *(*uintptr)(unsafe.Add(L, 120)), bp, libc.UintptrFromInt32(0), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
+		(*(*func(*libc.TLS, uintptr, uintptr, sqlite3_callback, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fexec})))(tls, (*mw_lane)(unsafe.Pointer(L)).Frb_db, bp, libc.UintptrFromInt32(0), libc.UintptrFromInt32(0), libc.UintptrFromInt32(0))
 		(*rb_state)(unsafe.Pointer(R)).Fsync = lvl
 	}
 	hl = libc.UintptrFromInt32(0)
 	*(*uintptr)(__ccgo_ptr(bp + 40)) = libc.UintptrFromInt32(0)
-	if (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffile_control})))(tls, *(*uintptr)(unsafe.Add(L, 120)), __ccgo_ts+4294, int32(MW_FCNTL_LANE_PTR3), bp+40) == SQLITE_OK {
+	if (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Ffile_control})))(tls, (*mw_lane)(unsafe.Pointer(L)).Frb_db, __ccgo_ts+4294, int32(MW_FCNTL_LANE_PTR3), bp+40) == SQLITE_OK {
 		hl = *(*uintptr)(__ccgo_ptr(bp + 40))
 	}
 	if (*mw_db)(unsafe.Pointer(db)).Fmp != 0 {
@@ -47936,7 +47697,7 @@ func cat_get(tls *libc.TLS, lane uintptr, cookie uint32_t) (r uintptr) {
 // C documentation
 //
 //	// The commit of `lane` conflicted on pages that it wrote: replay its row changes. SQLITE_OK: committed at *out_epoch (the lane's own pages are not published); MW_CONFLICT: refused.
-func mw_lane_rebase__ccgo_gp(tls *libc.TLS, lane uintptr, imgs uintptr, cookie uint32_t, out_epoch unsafe.Pointer) (r int32) {
+func Xmw_lane_rebase(tls *libc.TLS, lane uintptr, imgs uintptr, cookie uint32_t, out_epoch uintptr) (r int32) {
 	bp := tls.Alloc(112)
 	defer tls.Free(112)
 	var R, db, x uintptr
@@ -47958,7 +47719,7 @@ func mw_lane_rebase__ccgo_gp(tls *libc.TLS, lane uintptr, imgs uintptr, cookie u
 		(*mw_lane)(unsafe.Pointer(lane)).Frb_state = R
 	} // (-1: the helper's level was not set yet; 0 is a level, synchronous=OFF)
 	if !((*rb_state)(unsafe.Pointer(R)).Fcat != 0) || (*mw_cat)(unsafe.Pointer((*rb_state)(unsafe.Pointer(R)).Fcat)).Fcookie != cookie {
-		state_reset_stmts(tls, unsafe.Pointer(R))
+		state_reset_stmts(tls, R)
 		Xmw_cat_free(tls, (*rb_state)(unsafe.Pointer(R)).Fcat)
 		(*rb_state)(unsafe.Pointer(R)).Fcat = cat_get(tls, lane, cookie)
 		if (*rb_state)(unsafe.Pointer(R)).Fcat != 0 {
@@ -48023,7 +47784,7 @@ func mw_lane_rebase__ccgo_gp(tls *libc.TLS, lane uintptr, imgs uintptr, cookie u
 				batch[v1] = x
 			}
 			libc.Xpthread_mutex_unlock(tls, db+2696)
-			run_batch(tls, unsafe.Pointer(lane), unsafe.Pointer(&batch), n)
+			run_batch(tls, lane, unsafe.Pointer(&batch), n)
 			libc.Xpthread_mutex_lock(tls, db+2696)
 			i = 0
 			for {
@@ -48045,16 +47806,12 @@ func mw_lane_rebase__ccgo_gp(tls *libc.TLS, lane uintptr, imgs uintptr, cookie u
 	libc.Xpthread_mutex_unlock(tls, db+2696)
 	Xmw_rd_result_free(tls, bp)
 	if (*(*rb_req)(__ccgo_ptr(bp + 32))).Fstate == int32(1) {
-		*(*uint64_t)(out_epoch) = (*(*rb_req)(__ccgo_ptr(bp + 32))).Fepoch
+		*(*uint64_t)(__ccgo_ptr(out_epoch)) = (*(*rb_req)(__ccgo_ptr(bp + 32))).Fepoch
 		(*mw_lane)(unsafe.Pointer(lane)).Ftx.Fcommit_epoch = (*(*rb_req)(__ccgo_ptr(bp + 32))).Fepoch
 		(*mw_lane)(unsafe.Pointer(lane)).Ftx.Fcommit_order = (*(*rb_req)(__ccgo_ptr(bp + 32))).Forder
 		return SQLITE_OK
 	}
 	return int32(MW_CONFLICT3)
-}
-
-func Xmw_lane_rebase(tls *libc.TLS, lane uintptr, imgs uintptr, cookie uint32_t, out_epoch uintptr) int32 {
-	return mw_lane_rebase__ccgo_gp(tls, lane, imgs, cookie, unsafe.Pointer(out_epoch))
 }
 
 const MW_FCNTL_LANE_PTR4 = 0x4d57000b
@@ -48067,25 +47824,25 @@ const SQLITE_OPEN_READWRITE6 = 0x00000002
 const SQLITE_OPEN_URI2 = 0x00000040
 const __LONG_LONG_MAX__2 = 0x7fffffffffffffff
 
-func rd321(tls *libc.TLS, p unsafe.Pointer) (r uint32_t) {
-	return uint32(*(*uint8_t)(p))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(unsafe.Add(p, 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(unsafe.Add(p, 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(unsafe.Add(p, 3)))
+func rd321(tls *libc.TLS, p uintptr) (r uint32_t) {
+	return uint32(*(*uint8_t)(__ccgo_ptr(p)))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(__ccgo_ptr(p + 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(__ccgo_ptr(p + 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(__ccgo_ptr(p + 3)))
 }
 
-func rd161(tls *libc.TLS, p unsafe.Pointer) (r uint16_t) {
-	return uint16(uint32(*(*uint8_t)(p))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(unsafe.Add(p, 1))))
+func rd161(tls *libc.TLS, p uintptr) (r uint16_t) {
+	return uint16(uint32(*(*uint8_t)(__ccgo_ptr(p)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(__ccgo_ptr(p + 1))))
 }
 
-func wr32(tls *libc.TLS, p unsafe.Pointer, v uint32_t) {
-	*(*uint8_t)(p) = uint8(v >> libc.Int32FromInt32(24))
-	*(*uint8_t)(unsafe.Add(p, 1)) = uint8(v >> libc.Int32FromInt32(16))
-	*(*uint8_t)(unsafe.Add(p, 2)) = uint8(v >> libc.Int32FromInt32(8))
-	*(*uint8_t)(unsafe.Add(p, 3)) = uint8(v)
+func wr32(tls *libc.TLS, p uintptr, v uint32_t) {
+	*(*uint8_t)(__ccgo_ptr(p)) = uint8(v >> libc.Int32FromInt32(24))
+	*(*uint8_t)(__ccgo_ptr(p + 1)) = uint8(v >> libc.Int32FromInt32(16))
+	*(*uint8_t)(__ccgo_ptr(p + 2)) = uint8(v >> libc.Int32FromInt32(8))
+	*(*uint8_t)(__ccgo_ptr(p + 3)) = uint8(v)
 }
 
 // C documentation
 //
 //	// SQLite varint: returns the length (1..9) or 0 if it runs past `end`.
-func rd_varint2(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.Pointer) (r int32) {
+func rd_varint2(tls *libc.TLS, p uintptr, end uintptr, out unsafe.Pointer) (r int32) {
 	var i int32
 	var v uint64_t
 	_, _ = i, v
@@ -48095,11 +47852,11 @@ func rd_varint2(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.
 		if !(i < int32(8)) {
 			break
 		}
-		if uintptr(unsafe.Add(p, uintptr(i))) >= uintptr(end) {
+		if p+uintptr(i) >= end {
 			return 0
 		}
-		v = v<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(unsafe.Add(p, uintptr(i))))&libc.Int32FromInt32(0x7f))
-		if !(int32(*(*uint8_t)(unsafe.Add(p, uintptr(i))))&libc.Int32FromInt32(0x80) != 0) {
+		v = v<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))&libc.Int32FromInt32(0x7f))
+		if !(int32(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))&libc.Int32FromInt32(0x80) != 0) {
 			*(*uint64_t)(out) = v
 			return i + int32(1)
 		}
@@ -48108,10 +47865,10 @@ func rd_varint2(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.
 		;
 		i = i + 1
 	}
-	if uintptr(unsafe.Add(p, 8)) >= uintptr(end) {
+	if p+uintptr(8) >= end {
 		return 0
 	}
-	*(*uint64_t)(out) = v<<libc.Int32FromInt32(8) | uint64(*(*uint8_t)(unsafe.Add(p, 8)))
+	*(*uint64_t)(out) = v<<libc.Int32FromInt32(8) | uint64(*(*uint8_t)(__ccgo_ptr(p + 8)))
 	return int32(9)
 }
 
@@ -48323,70 +48080,70 @@ type rctx = struct {
 	Fcur_slot int32
 }
 
-func enqueue(tls *libc.TLS, c unsafe.Pointer, p uint32_t, kind int32) {
+func enqueue(tls *libc.TLS, c uintptr, p uint32_t, kind int32) {
 	var i uint32_t
 	var v1 int32
-	var v2 unsafe.Pointer
+	var v2 uintptr
 	_, _, _ = i, v1, v2
-	i = p - *(*uint32_t)(c) - uint32(1)
-	*(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 32)) + uintptr(i)*4)) = *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 32)) + uintptr(i)*4)) + 1
-	if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 32)) + uintptr(i)*4)) > uint32(1) || int32(*(*uint8_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 24)) + uintptr(i)))) != int32(K_NONE) && int32(*(*uint8_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 24)) + uintptr(i)))) != kind {
-		*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+	i = p - (*rctx)(unsafe.Pointer(c)).Flo - uint32(1)
+	*(*uint32_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Frefs + uintptr(i)*4)) = *(*uint32_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Frefs + uintptr(i)*4)) + 1
+	if *(*uint32_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Frefs + uintptr(i)*4)) > uint32(1) || int32(*(*uint8_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Fkind + uintptr(i)))) != int32(K_NONE) && int32(*(*uint8_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Fkind + uintptr(i)))) != kind {
+		(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 		return
 	}
-	*(*uint8_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 24)) + uintptr(i))) = uint8(kind)
-	if *(*int32)(unsafe.Add(c, 48)) == *(*int32)(unsafe.Add(c, 52)) {
-		*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+	*(*uint8_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Fkind + uintptr(i))) = uint8(kind)
+	if (*rctx)(unsafe.Pointer(c)).Fqn == (*rctx)(unsafe.Pointer(c)).Fqcap {
+		(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 		return
 	}
-	v2 = unsafe.Add(c, 48)
-	v1 = *(*int32)(v2)
-	*(*int32)(v2) = *(*int32)(v2) + 1
-	*(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 40)) + uintptr(v1)*4)) = p
+	v2 = c + 48
+	v1 = *(*int32)(unsafe.Pointer(v2))
+	*(*int32)(unsafe.Pointer(v2)) = *(*int32)(unsafe.Pointer(v2)) + 1
+	*(*uint32_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Fqueue + uintptr(v1)*4)) = p
 }
 
 // C documentation
 //
 //	// Rewrites the reference stored at `loc` if it points into the old new-page range.
-func patch(tls *libc.TLS, c unsafe.Pointer, loc uintptr, kind int32) {
+func patch(tls *libc.TLS, c uintptr, loc uintptr, kind int32) {
 	var cap1, v1 int32
 	var nr uintptr
 	var p uint32_t
 	_, _, _, _ = cap1, nr, p, v1
-	p = rd321(tls, unsafe.Pointer(loc))
-	if p > *(*uint32_t)(c) && p <= *(*uint32_t)(unsafe.Add(c, 4)) {
-		if *(*int32)(unsafe.Add(c, 72)) == *(*int32)(unsafe.Add(c, 76)) {
-			if *(*int32)(unsafe.Add(c, 76)) != 0 {
-				v1 = *(*int32)(unsafe.Add(c, 76)) * int32(2)
+	p = rd321(tls, loc)
+	if p > (*rctx)(unsafe.Pointer(c)).Flo && p <= (*rctx)(unsafe.Pointer(c)).Fhi {
+		if (*rctx)(unsafe.Pointer(c)).Fnrec == (*rctx)(unsafe.Pointer(c)).Fcaprec {
+			if (*rctx)(unsafe.Pointer(c)).Fcaprec != 0 {
+				v1 = (*rctx)(unsafe.Pointer(c)).Fcaprec * int32(2)
 			} else {
 				v1 = int32(32)
 			}
 			cap1 = v1
-			nr = libc.Xrealloc(tls, *(*uintptr)(unsafe.Add(c, 64)), uint64(cap1)*uint64(12))
+			nr = libc.Xrealloc(tls, (*rctx)(unsafe.Pointer(c)).Frec, uint64(cap1)*uint64(12))
 			if !(nr != 0) {
-				*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+				(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 				return
 			}
-			*(*uintptr)(unsafe.Add(c, 64)) = nr
-			*(*int32)(unsafe.Add(c, 76)) = cap1
+			(*rctx)(unsafe.Pointer(c)).Frec = nr
+			(*rctx)(unsafe.Pointer(c)).Fcaprec = cap1
 		}
 		(*(*struct {
 			Fslot int32
 			Foff  uint32_t
 			Forig uint32_t
-		})(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 64)) + uintptr(*(*int32)(unsafe.Add(c, 72)))*12))).Fslot = *(*int32)(unsafe.Add(c, 88))
+		})(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Frec + uintptr((*rctx)(unsafe.Pointer(c)).Fnrec)*12))).Fslot = (*rctx)(unsafe.Pointer(c)).Fcur_slot
 		(*(*struct {
 			Fslot int32
 			Foff  uint32_t
 			Forig uint32_t
-		})(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 64)) + uintptr(*(*int32)(unsafe.Add(c, 72)))*12))).Foff = uint32(int64(loc) - int64(*(*uintptr)(unsafe.Add(c, 80))))
+		})(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Frec + uintptr((*rctx)(unsafe.Pointer(c)).Fnrec)*12))).Foff = uint32(int64(loc) - int64((*rctx)(unsafe.Pointer(c)).Fcur_base))
 		(*(*struct {
 			Fslot int32
 			Foff  uint32_t
 			Forig uint32_t
-		})(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 64)) + uintptr(*(*int32)(unsafe.Add(c, 72)))*12))).Forig = p
-		*(*int32)(unsafe.Add(c, 72)) = *(*int32)(unsafe.Add(c, 72)) + 1
-		wr32(tls, unsafe.Pointer(loc), p+*(*uint32_t)(unsafe.Add(c, 8)))
+		})(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Frec + uintptr((*rctx)(unsafe.Pointer(c)).Fnrec)*12))).Forig = p
+		(*rctx)(unsafe.Pointer(c)).Fnrec = (*rctx)(unsafe.Pointer(c)).Fnrec + 1
+		wr32(tls, loc, p+(*rctx)(unsafe.Pointer(c)).Fdelta)
 		enqueue(tls, c, p, kind)
 	}
 }
@@ -48394,17 +48151,16 @@ func patch(tls *libc.TLS, c unsafe.Pointer, loc uintptr, kind int32) {
 // C documentation
 //
 //	// Rewrites the references held by one b-tree page (`pg` = a private copy of its image).
-func patch_btree_page(tls *libc.TLS, c unsafe.Pointer, pg uintptr) {
+func patch_btree_page(tls *libc.TLS, c uintptr, pg uintptr) {
 	var U, hdr, i, local, maxLocal, minLocal, n, ncell, off, v1 int32
-	var cp, q uintptr
-	var end unsafe.Pointer
+	var cp, end, q uintptr
 	var interior uint8
 	var payload, rowid uint64_t
 	var type1 uint8_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = U, cp, end, hdr, i, interior, local, maxLocal, minLocal, n, ncell, off, payload, q, rowid, type1, v1
 	type1 = *(*uint8_t)(__ccgo_ptr(pg))
 	if int32(type1) != int32(0x02) && int32(type1) != int32(0x05) && int32(type1) != int32(0x0a) && int32(type1) != int32(0x0d) {
-		*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+		(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 		return
 	}
 	interior = libc.BoolUint8(int32(type1) == int32(0x02) || int32(type1) == int32(0x05))
@@ -48414,15 +48170,15 @@ func patch_btree_page(tls *libc.TLS, c unsafe.Pointer, pg uintptr) {
 		v1 = int32(8)
 	}
 	hdr = v1
-	ncell = int32(rd161(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(3))))
-	if hdr+int32(2)*ncell > *(*int32)(unsafe.Add(c, 12)) {
-		*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+	ncell = int32(rd161(tls, pg+uintptr(3)))
+	if hdr+int32(2)*ncell > (*rctx)(unsafe.Pointer(c)).Fpgsz {
+		(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 		return
 	}
 	if interior != 0 {
 		patch(tls, c, pg+uintptr(8), int32(K_BTREE))
 	}
-	U = *(*int32)(unsafe.Add(c, 16))
+	U = (*rctx)(unsafe.Pointer(c)).Fusable
 	minLocal = (U-int32(12))*int32(32)/int32(255) - int32(23)
 	if int32(type1) == int32(0x0d) {
 		v1 = U - int32(35)
@@ -48430,15 +48186,15 @@ func patch_btree_page(tls *libc.TLS, c unsafe.Pointer, pg uintptr) {
 		v1 = (U-int32(12))*int32(64)/int32(255) - int32(23)
 	}
 	maxLocal = v1 // (SQLite: minLocal is the same for every page type)
-	end = unsafe.Pointer(pg + uintptr(*(*int32)(unsafe.Add(c, 12))))
+	end = pg + uintptr((*rctx)(unsafe.Pointer(c)).Fpgsz)
 	i = 0
 	for {
-		if !(i < ncell && *(*uint8)(unsafe.Add(c, 56)) != 0) {
+		if !(i < ncell && (*rctx)(unsafe.Pointer(c)).Fok != 0) {
 			break
 		}
-		off = int32(rd161(tls, unsafe.Pointer(pg+uintptr(hdr)+uintptr(libc.Int32FromInt32(2)*i))))
-		if off < hdr+int32(2)*ncell || off+int32(4) > *(*int32)(unsafe.Add(c, 12)) {
-			*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+		off = int32(rd161(tls, pg+uintptr(hdr)+uintptr(int32(2)*i)))
+		if off < hdr+int32(2)*ncell || off+int32(4) > (*rctx)(unsafe.Pointer(c)).Fpgsz {
+			(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 			return
 		}
 		cp = pg + uintptr(off)
@@ -48453,16 +48209,16 @@ func patch_btree_page(tls *libc.TLS, c unsafe.Pointer, pg uintptr) {
 		}
 		payload = uint64(0)
 		rowid = uint64(0)
-		n = rd_varint2(tls, unsafe.Pointer(q), end, unsafe.Pointer(&payload))
+		n = rd_varint2(tls, q, end, unsafe.Pointer(&payload))
 		if !(n != 0) {
-			*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+			(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 			return
 		}
 		q = q + uintptr(n)
 		if int32(type1) == int32(0x0d) {
-			n = rd_varint2(tls, unsafe.Pointer(q), end, unsafe.Pointer(&rowid))
+			n = rd_varint2(tls, q, end, unsafe.Pointer(&rowid))
 			if !(n != 0) {
-				*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+				(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 				return
 			}
 			q = q + uintptr(n)
@@ -48472,8 +48228,8 @@ func patch_btree_page(tls *libc.TLS, c unsafe.Pointer, pg uintptr) {
 			if local > maxLocal {
 				local = minLocal
 			}
-			if q+uintptr(local)+uintptr(4) > uintptr(end) {
-				*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+			if q+uintptr(local)+uintptr(4) > end {
+				(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 				return
 			}
 			patch(tls, c, q+uintptr(local), int32(K_OVERFLOW))
@@ -48539,22 +48295,21 @@ func rprep_free(tls *libc.TLS, P uintptr) {
 // C documentation
 //
 //	// Phase 1: everything that does not depend on the exact end of the file. Returns SQLITE_OK (P is filled and owns what it allocated), or the final result of the relocation (MW_RELOC_NA, an error).
-func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs unsafe.Pointer, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, P uintptr) (r int32) {
+func reloc_phase1(tls *libc.TLS, lane uintptr, pgnos uintptr, imgs uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, P uintptr) (r int32) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var b, i, i1, i11, i2, i3, i4, ncf, nnew, pgsz, qi, r1, reserved, result, slot, v4 int32
-	var c, db, f, nim, our1 unsafe.Pointer
-	var cf, latest, snap1, st uintptr
+	var c, cf, db, f, latest, nim, our1, snap1, st uintptr
 	var ctr0, cur0, delta0, growth, k, pq uint32_t
 	var fail, real_conflict uint8
 	var _ /* e_merge at bp+0 */ uint64_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = b, c, cf, ctr0, cur0, db, delta0, f, fail, growth, i, i1, i11, i2, i3, i4, k, latest, ncf, nim, nnew, our1, pgsz, pq, qi, r1, real_conflict, reserved, result, slot, snap1, st, v4
-	db = unsafe.Pointer(*(*uintptr)(lane))
+	db = (*mw_lane)(unsafe.Pointer(lane)).Fdb
 	_ = db
-	st = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore
+	st = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore
 	pgsz = (*mw_store)(unsafe.Pointer(st)).Fpgsz
 	libc.Xmemset(tls, P, 0, uint64(288))
-	if *(*int32)(unsafe.Add(lane, 8696)) != 0 || ws_dbsize <= snap_dbsize {
+	if (*mw_lane)(unsafe.Pointer(lane)).Fown_n != 0 || ws_dbsize <= snap_dbsize {
 		return NA(tls, int32(1))
 	}
 	growth = ws_dbsize - snap_dbsize
@@ -48565,10 +48320,10 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		if !(i < n) {
 			break
 		}
-		if *(*uint32_t)(unsafe.Add(pgnos, uintptr(i)*4)) == uint32(1) {
+		if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4)) == uint32(1) {
 			i11 = i
 		}
-		if *(*uint32_t)(unsafe.Add(pgnos, uintptr(i)*4)) > snap_dbsize {
+		if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4)) > snap_dbsize {
 			nnew = nnew + 1
 		}
 		goto _1
@@ -48581,17 +48336,17 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 	} // page 1 must be written, and the new pages must be the whole range
 	// page 1 may differ from the snapshot's only in the change counter, the in-header size and version-valid-for
 	snap1 = P + 188
-	r1 = Xmw_store_read(tls, st, uint32(1), *(*uint64_t)(unsafe.Add(lane, 272)), uint32(0), uint32(100), snap1)
+	r1 = Xmw_store_read(tls, st, uint32(1), (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch, uint32(0), uint32(100), snap1)
 	if r1 < 0 {
 		return NA(tls, int32(3))
 	}
 	if r1 == 0 { // (page 1 never written since the file was created: the real file's)
-		f = unsafe.Pointer(*(*uintptr)(unsafe.Add(lane, 8)))
-		if !(f != nil) || (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods)).FxRead})))(tls, *(*uintptr)(unsafe.Add(f, 8)), snap1, int32(100), 0) != SQLITE_OK {
+		f = (*mw_lane)(unsafe.Pointer(lane)).Ffile
+		if !(f != 0) || (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods)).FxRead})))(tls, (*mw_file)(unsafe.Pointer(f)).Freal1, snap1, int32(100), 0) != SQLITE_OK {
 			return NA(tls, int32(3))
 		}
 	}
-	our1 = unsafe.Pointer(*(*uintptr)(unsafe.Add(imgs, uintptr(i11)*8)))
+	our1 = *(*uintptr)(__ccgo_ptr(imgs + uintptr(i11)*8))
 	b = 0
 	for {
 		if !(b < int32(100)) {
@@ -48600,7 +48355,7 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		if b >= int32(24) && b < int32(32) || b >= int32(92) && b < int32(96) {
 			goto _2
 		}
-		if int32(*(*uint8_t)(__ccgo_ptr(snap1 + uintptr(b)))) != int32(*(*uint8_t)(unsafe.Add(our1, uintptr(b)))) {
+		if int32(*(*uint8_t)(__ccgo_ptr(snap1 + uintptr(b)))) != int32(*(*uint8_t)(__ccgo_ptr(our1 + uintptr(b)))) {
 			return NA(tls, int32(4))
 		}
 		goto _2
@@ -48608,7 +48363,7 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		;
 		b = b + 1
 	}
-	reserved = int32(*(*uint8_t)(unsafe.Add(our1, 20)))
+	reserved = int32(*(*uint8_t)(__ccgo_ptr(our1 + 20)))
 	latest = libc.Xmalloc(tls, uint64(pgsz))
 	if !(latest != 0) {
 		return int32(SQLITE_NOMEM)
@@ -48619,9 +48374,9 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		libc.Xfree(tls, latest)
 		return NA(tls, int32(5))
 	}
-	cur0 = rd321(tls, unsafe.Pointer(latest+libc.UintptrFromInt32(28)))
-	ctr0 = rd321(tls, unsafe.Pointer(latest+libc.UintptrFromInt32(24)))
-	if rd321(tls, unsafe.Pointer(latest+libc.UintptrFromInt32(92))) != ctr0 || cur0 < snap_dbsize || libc.Xmemcmp(tls, latest+uintptr(40), snap1+uintptr(40), uint64(4)) != 0 || libc.Xmemcmp(tls, latest+uintptr(16), snap1+uintptr(16), uint64(6)) != 0 {
+	cur0 = rd321(tls, latest+uintptr(28))
+	ctr0 = rd321(tls, latest+uintptr(24))
+	if rd321(tls, latest+uintptr(92)) != ctr0 || cur0 < snap_dbsize || libc.Xmemcmp(tls, latest+uintptr(40), snap1+uintptr(40), uint64(4)) != 0 || libc.Xmemcmp(tls, latest+uintptr(16), snap1+uintptr(16), uint64(6)) != 0 {
 		libc.Xfree(tls, latest)
 		return NA(tls, int32(6))
 	}
@@ -48643,8 +48398,8 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		if !(i1 < n && !(real_conflict != 0)) {
 			break
 		}
-		if *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4)) != uint32(1) && *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4)) <= snap_dbsize && Xmw_store_head_epoch(tls, st, *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4))) > *(*uint64_t)(unsafe.Add(lane, 272)) {
-			if int32(*(*uint8_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(imgs, uintptr(i1)*8))))) == int32(0x05) && !(*(*uint8)(unsafe.Add(lane, 200)) != 0) {
+		if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4)) != uint32(1) && *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4)) <= snap_dbsize && Xmw_store_head_epoch(tls, st, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4))) > (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch {
+			if int32(*(*uint8_t)(__ccgo_ptr(*(*uintptr)(__ccgo_ptr(imgs + uintptr(i1)*8))))) == int32(0x05) && !((*mw_lane)(unsafe.Pointer(lane)).Fnomerge != 0) {
 				v4 = ncf
 				ncf = ncf + 1
 				*(*int32)(__ccgo_ptr(cf + uintptr(v4)*4)) = i1
@@ -48678,18 +48433,18 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		Fqcap:   int32(growth),
 		Fok:     libc.BoolUint8(true1 != 0),
 	}
-	c = unsafe.Pointer(P + 48)
-	*(*uintptr)(unsafe.Add(c, 24)) = libc.Xcalloc(tls, uint64(growth), uint64(1))
-	*(*uintptr)(unsafe.Add(c, 32)) = libc.Xcalloc(tls, uint64(growth), uint64(4))
-	*(*uintptr)(unsafe.Add(c, 40)) = libc.Xmalloc(tls, uint64(growth)*uint64(4))
+	c = P + 48
+	(*rctx)(unsafe.Pointer(c)).Fkind = libc.Xcalloc(tls, uint64(growth), uint64(1))
+	(*rctx)(unsafe.Pointer(c)).Frefs = libc.Xcalloc(tls, uint64(growth), uint64(4))
+	(*rctx)(unsafe.Pointer(c)).Fqueue = libc.Xmalloc(tls, uint64(growth)*uint64(4))
 	(*rprep)(unsafe.Pointer(P)).Fslot_of_new = libc.Xmalloc(tls, uint64(growth)*uint64(4)) // index in the write set of each new page
-	fail = libc.BoolUint8(!((*rprep)(unsafe.Pointer(P)).Fnim != 0) || !((*rprep)(unsafe.Pointer(P)).Fnpg != 0) || !(*(*uintptr)(unsafe.Add(c, 24)) != 0) || !(*(*uintptr)(unsafe.Add(c, 32)) != 0) || !(*(*uintptr)(unsafe.Add(c, 40)) != 0) || !((*rprep)(unsafe.Pointer(P)).Fslot_of_new != 0))
+	fail = libc.BoolUint8(!((*rprep)(unsafe.Pointer(P)).Fnim != 0) || !((*rprep)(unsafe.Pointer(P)).Fnpg != 0) || !((*rctx)(unsafe.Pointer(c)).Fkind != 0) || !((*rctx)(unsafe.Pointer(c)).Frefs != 0) || !((*rctx)(unsafe.Pointer(c)).Fqueue != 0) || !((*rprep)(unsafe.Pointer(P)).Fslot_of_new != 0))
 	i2 = 0
 	for {
 		if !(i2 < n && !(fail != 0)) {
 			break
 		}
-		if *(*uint32_t)(unsafe.Add(pgnos, uintptr(i2)*4)) > snap_dbsize && (*(*uint32_t)(unsafe.Add(pgnos, uintptr(i2)*4)) > ws_dbsize || *(*uint32_t)(unsafe.Add(pgnos, uintptr(i2)*4))-snap_dbsize > growth) {
+		if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i2)*4)) > snap_dbsize && (*(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i2)*4)) > ws_dbsize || *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i2)*4))-snap_dbsize > growth) {
 			fail = libc.BoolUint8(true1 != 0)
 		}
 		goto _5
@@ -48707,9 +48462,9 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 			fail = libc.BoolUint8(true1 != 0)
 			break
 		}
-		libc.Xmemcpy(tls, *(*uintptr)(__ccgo_ptr((*rprep)(unsafe.Pointer(P)).Fnim + uintptr(i3)*8)), *(*uintptr)(unsafe.Add(imgs, uintptr(i3)*8)), uint64(pgsz))
-		if *(*uint32_t)(unsafe.Add(pgnos, uintptr(i3)*4)) > snap_dbsize {
-			*(*int32)(__ccgo_ptr((*rprep)(unsafe.Pointer(P)).Fslot_of_new + uintptr(*(*uint32_t)(unsafe.Add(pgnos, uintptr(i3)*4))-snap_dbsize-uint32(1))*4)) = i3
+		libc.Xmemcpy(tls, *(*uintptr)(__ccgo_ptr((*rprep)(unsafe.Pointer(P)).Fnim + uintptr(i3)*8)), *(*uintptr)(__ccgo_ptr(imgs + uintptr(i3)*8)), uint64(pgsz))
+		if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i3)*4)) > snap_dbsize {
+			*(*int32)(__ccgo_ptr((*rprep)(unsafe.Pointer(P)).Fslot_of_new + uintptr(*(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i3)*4))-snap_dbsize-uint32(1))*4)) = i3
 		}
 		goto _6
 	_6:
@@ -48718,16 +48473,16 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		(*rprep)(unsafe.Pointer(P)).Fmade = (*rprep)(unsafe.Pointer(P)).Fmade + 1
 	}
 	if !(fail != 0) {
-		nim = unsafe.Pointer((*rprep)(unsafe.Pointer(P)).Fnim)
+		nim = (*rprep)(unsafe.Pointer(P)).Fnim
 		i4 = 0
 		for {
-			if !(i4 < n && *(*uint8)(unsafe.Add(c, 56)) != 0) {
+			if !(i4 < n && (*rctx)(unsafe.Pointer(c)).Fok != 0) {
 				break
 			}
-			if *(*uint32_t)(unsafe.Add(pgnos, uintptr(i4)*4)) != uint32(1) && *(*uint32_t)(unsafe.Add(pgnos, uintptr(i4)*4)) <= snap_dbsize {
-				*(*uintptr)(unsafe.Add(c, 80)) = *(*uintptr)(unsafe.Add(nim, uintptr(i4)*8))
-				*(*int32)(unsafe.Add(c, 88)) = i4
-				patch_btree_page(tls, c, *(*uintptr)(unsafe.Add(nim, uintptr(i4)*8)))
+			if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i4)*4)) != uint32(1) && *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i4)*4)) <= snap_dbsize {
+				(*rctx)(unsafe.Pointer(c)).Fcur_base = *(*uintptr)(__ccgo_ptr(nim + uintptr(i4)*8))
+				(*rctx)(unsafe.Pointer(c)).Fcur_slot = i4
+				patch_btree_page(tls, c, *(*uintptr)(__ccgo_ptr(nim + uintptr(i4)*8)))
 			}
 			goto _7
 		_7:
@@ -48736,17 +48491,17 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		}
 		qi = 0
 		for {
-			if !(qi < *(*int32)(unsafe.Add(c, 48)) && *(*uint8)(unsafe.Add(c, 56)) != 0) {
+			if !(qi < (*rctx)(unsafe.Pointer(c)).Fqn && (*rctx)(unsafe.Pointer(c)).Fok != 0) {
 				break
 			} // the new pages, in reference order
-			pq = *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 40)) + uintptr(qi)*4))
+			pq = *(*uint32_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Fqueue + uintptr(qi)*4))
 			slot = *(*int32)(__ccgo_ptr((*rprep)(unsafe.Pointer(P)).Fslot_of_new + uintptr(pq-snap_dbsize-uint32(1))*4))
-			*(*uintptr)(unsafe.Add(c, 80)) = *(*uintptr)(unsafe.Add(nim, uintptr(slot)*8))
-			*(*int32)(unsafe.Add(c, 88)) = slot
-			if int32(*(*uint8_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 24)) + uintptr(pq-snap_dbsize-uint32(1))))) == int32(K_BTREE) {
-				patch_btree_page(tls, c, *(*uintptr)(unsafe.Add(nim, uintptr(slot)*8)))
+			(*rctx)(unsafe.Pointer(c)).Fcur_base = *(*uintptr)(__ccgo_ptr(nim + uintptr(slot)*8))
+			(*rctx)(unsafe.Pointer(c)).Fcur_slot = slot
+			if int32(*(*uint8_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Fkind + uintptr(pq-snap_dbsize-uint32(1))))) == int32(K_BTREE) {
+				patch_btree_page(tls, c, *(*uintptr)(__ccgo_ptr(nim + uintptr(slot)*8)))
 			} else {
-				patch(tls, c, *(*uintptr)(unsafe.Add(nim, uintptr(slot)*8)), int32(K_OVERFLOW))
+				patch(tls, c, *(*uintptr)(__ccgo_ptr(nim + uintptr(slot)*8)), int32(K_OVERFLOW))
 			} // overflow page: its first 4 bytes point to the next one
 			goto _8
 		_8:
@@ -48755,11 +48510,11 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 		}
 		k = uint32(0)
 		for {
-			if !(k < growth && *(*uint8)(unsafe.Add(c, 56)) != 0) {
+			if !(k < growth && (*rctx)(unsafe.Pointer(c)).Fok != 0) {
 				break
 			}
-			if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 32)) + uintptr(k)*4)) != uint32(1) {
-				*(*uint8)(unsafe.Add(c, 56)) = libc.BoolUint8(false1 != 0)
+			if *(*uint32_t)(__ccgo_ptr((*rctx)(unsafe.Pointer(c)).Frefs + uintptr(k)*4)) != uint32(1) {
+				(*rctx)(unsafe.Pointer(c)).Fok = libc.BoolUint8(false1 != 0)
 			}
 			goto _9
 		_9:
@@ -48770,7 +48525,7 @@ func reloc_phase1(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs
 	if fail != 0 {
 		result = int32(SQLITE_NOMEM)
 	} else {
-		if !(*(*uint8)(unsafe.Add(c, 56)) != 0) {
+		if !((*rctx)(unsafe.Pointer(c)).Fok != 0) {
 			result = NA(tls, int32(30))
 		}
 	}
@@ -48800,11 +48555,11 @@ type rprep_box = struct {
 	Fp rprep
 }
 
-func mw_lane_reloc_prepare__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, pgnos unsafe.Pointer, imgs unsafe.Pointer, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t) {
+func Xmw_lane_reloc_prepare(tls *libc.TLS, lane uintptr, pgnos uintptr, imgs uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t) {
 	var b uintptr
 	_ = b
-	mw_lane_reloc_discard__ccgo_gp(tls, lane)
-	if *(*uint8)(unsafe.Add(lane, 221)) != 0 || *(*int32)(unsafe.Add(lane, 8696)) != 0 || ws_dbsize <= snap_dbsize {
+	Xmw_lane_reloc_discard(tls, lane)
+	if (*mw_lane)(unsafe.Pointer(lane)).Fnoreloc != 0 || (*mw_lane)(unsafe.Pointer(lane)).Fown_n != 0 || ws_dbsize <= snap_dbsize {
 		return
 	}
 	b = libc.Xmalloc(tls, uint64(288))
@@ -48815,28 +48570,20 @@ func mw_lane_reloc_prepare__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, pgnos un
 		libc.Xfree(tls, b)
 		return
 	}
-	*(*uintptr)(unsafe.Add(lane, 8720)) = b
-}
-
-func Xmw_lane_reloc_prepare(tls *libc.TLS, lane uintptr, pgnos uintptr, imgs uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t) {
-	mw_lane_reloc_prepare__ccgo_gp(tls, unsafe.Pointer(lane), unsafe.Pointer(pgnos), unsafe.Pointer(imgs), n, ws_dbsize, snap_dbsize)
-}
-
-func mw_lane_reloc_discard__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
-	var b uintptr
-	_ = b
-	b = *(*uintptr)(unsafe.Add(lane, 8720))
-	if !(b != 0) {
-		return
-	}
-	libc.X__atomic_fetch_addUint64(tls, *(*uintptr)(lane)+288, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
-	*(*uintptr)(unsafe.Add(lane, 8720)) = libc.UintptrFromInt32(0)
-	rprep_free(tls, b)
-	libc.Xfree(tls, b)
+	(*mw_lane)(unsafe.Pointer(lane)).Frprep = b
 }
 
 func Xmw_lane_reloc_discard(tls *libc.TLS, lane uintptr) {
-	mw_lane_reloc_discard__ccgo_gp(tls, unsafe.Pointer(lane))
+	var b uintptr
+	_ = b
+	b = (*mw_lane)(unsafe.Pointer(lane)).Frprep
+	if !(b != 0) {
+		return
+	}
+	libc.X__atomic_fetch_addUint64(tls, (*mw_lane)(unsafe.Pointer(lane)).Fdb+288, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
+	(*mw_lane)(unsafe.Pointer(lane)).Frprep = libc.UintptrFromInt32(0)
+	rprep_free(tls, b)
+	libc.Xfree(tls, b)
 }
 
 // C documentation
@@ -48844,14 +48591,13 @@ func Xmw_lane_reloc_discard(tls *libc.TLS, lane uintptr) {
 //	// Publishes the transaction again with its new pages moved above the current end of the file. Returns SQLITE_OK if it committed,
 //	// MW_RELOC_NA if the conflict is not a growth-only one (or a check failed), MW_CONFLICT if the attempts were beaten by other extensions,
 //	// or another code for a real error.
-func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, pgnos unsafe.Pointer, imgs unsafe.Pointer, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch uintptr) (r int32) {
+func Xmw_lane_relocate(tls *libc.TLS, lane uintptr, v0 uintptr, pgnos uintptr, imgs uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch uintptr) (r int32) {
 	bp := tls.Alloc(1184)
 	defer tls.Free(1184)
-	var P, __atomic_load_ptr, __atomic_load_ptr1, basei, db, latest, mbuf, merged, nim, npg, pre, rch, snap1, st, theirs, v2 uintptr
+	var P, __atomic_load_ptr, __atomic_load_ptr1, basei, cf, db, f, latest, mbuf, merged, nim, npg, pre, rch, snap1, st, theirs, v2 uintptr
 	var a, attempt, b, br, i1, i11, j, k, k1, k2, k3, ncf, nmerged, nown, pgsz, prc, rc, reserved, result, slot int32
 	var c rctx
 	var ce, ep, t, t0, th0, thp0, tm0, trl0, v10, v11 uint64_t
-	var cf, f unsafe.Pointer
 	var ctr, cur, delta, delta0, growth, new_size, pending, pg, snap_dbsize_ uint32_t
 	var i, v16 uint32
 	var merged_ok, used_pre uint8
@@ -48871,7 +48617,7 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 	pgsz = (*mw_store)(unsafe.Pointer(st)).Fpgsz
 	latest = libc.Xmalloc(tls, uint64(pgsz))
 	if !(latest != 0) {
-		mw_lane_reloc_discard__ccgo_gp(tls, unsafe.Pointer(lane))
+		Xmw_lane_reloc_discard(tls, lane)
 		return int32(SQLITE_NOMEM)
 	}
 	result = int32(MW_CONFLICT3)
@@ -48895,8 +48641,8 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 			libc.X__atomic_fetch_addUint64(tls, db+280, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			used_pre = libc.BoolUint8(true1 != 0)
 		} else {
-			mw_lane_reloc_discard__ccgo_gp(tls, unsafe.Pointer(lane))
-			prc = reloc_phase1(tls, unsafe.Pointer(lane), pgnos, imgs, n, ws_dbsize, snap_dbsize, P)
+			Xmw_lane_reloc_discard(tls, lane)
+			prc = reloc_phase1(tls, lane, pgnos, imgs, n, ws_dbsize, snap_dbsize, P)
 			if prc != SQLITE_OK {
 				result = prc
 				break
@@ -48913,7 +48659,7 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 		snap1 = P + 188
 		nim = (*rprep)(unsafe.Pointer(P)).Fnim
 		npg = (*rprep)(unsafe.Pointer(P)).Fnpg
-		cf = unsafe.Pointer((*rprep)(unsafe.Pointer(P)).Fcf)
+		cf = (*rprep)(unsafe.Pointer(P)).Fcf
 		mbuf = (*rprep)(unsafe.Pointer(P)).Fmbuf
 		c = (*rprep)(unsafe.Pointer(P)).Fc
 		*(*uint64_t)(__ccgo_ptr(bp + 288)) = (*rprep)(unsafe.Pointer(P)).Fe_merge
@@ -49016,10 +48762,10 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 		ctr = uint32(0)
 		new_size = uint32(0)
 		if rc == SQLITE_OK {
-			cur = rd321(tls, unsafe.Pointer(latest+libc.UintptrFromInt32(28)))
-			ctr = rd321(tls, unsafe.Pointer(latest+libc.UintptrFromInt32(24)))
+			cur = rd321(tls, latest+uintptr(28))
+			ctr = rd321(tls, latest+uintptr(24))
 			new_size = cur + (ws_dbsize - snap_dbsize)
-			if rd321(tls, unsafe.Pointer(latest+libc.UintptrFromInt32(92))) != ctr || cur < snap_dbsize || libc.Xmemcmp(tls, latest+uintptr(40), snap1+uintptr(40), uint64(4)) != 0 || libc.Xmemcmp(tls, latest+uintptr(16), snap1+uintptr(16), uint64(6)) != 0 {
+			if rd321(tls, latest+uintptr(92)) != ctr || cur < snap_dbsize || libc.Xmemcmp(tls, latest+uintptr(40), snap1+uintptr(40), uint64(4)) != 0 || libc.Xmemcmp(tls, latest+uintptr(16), snap1+uintptr(16), uint64(6)) != 0 {
 				rc = NA(tls, int32(6))
 			} else {
 				if cur == snap_dbsize {
@@ -49042,7 +48788,7 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 					if !(k < c.Fnrec) {
 						break
 					}
-					wr32(tls, unsafe.Pointer(*(*uintptr)(__ccgo_ptr(nim + uintptr((*(*struct {
+					wr32(tls, *(*uintptr)(__ccgo_ptr(nim + uintptr((*(*struct {
 						Fslot int32
 						Foff  uint32_t
 						Forig uint32_t
@@ -49050,7 +48796,7 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 						Fslot int32
 						Foff  uint32_t
 						Forig uint32_t
-					})(__ccgo_ptr(c.Frec + uintptr(k)*12))).Foff)), (*(*struct {
+					})(__ccgo_ptr(c.Frec + uintptr(k)*12))).Foff), (*(*struct {
 						Fslot int32
 						Foff  uint32_t
 						Forig uint32_t
@@ -49066,10 +48812,10 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 				if !(i1 < n) {
 					break
 				}
-				if *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4)) > snap_dbsize {
-					v16 = *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4)) + delta
+				if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4)) > snap_dbsize {
+					v16 = *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4)) + delta
 				} else {
-					v16 = *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4))
+					v16 = *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4))
 				}
 				*(*uint32_t)(__ccgo_ptr(npg + uintptr(i1)*4)) = v16
 				goto _15
@@ -49079,9 +48825,9 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 			}
 			// page 1: the latest one, counter + 1, size extended (the transaction changed nothing else on it)
 			libc.Xmemcpy(tls, *(*uintptr)(__ccgo_ptr(nim + uintptr(i11)*8)), latest, uint64(pgsz))
-			wr32(tls, unsafe.Pointer(*(*uintptr)(__ccgo_ptr(nim + uintptr(i11)*8))+libc.UintptrFromInt32(24)), ctr+uint32(1))
-			wr32(tls, unsafe.Pointer(*(*uintptr)(__ccgo_ptr(nim + uintptr(i11)*8))+libc.UintptrFromInt32(92)), ctr+uint32(1))
-			wr32(tls, unsafe.Pointer(*(*uintptr)(__ccgo_ptr(nim + uintptr(i11)*8))+libc.UintptrFromInt32(28)), new_size)
+			wr32(tls, *(*uintptr)(__ccgo_ptr(nim + uintptr(i11)*8))+uintptr(24), ctr+uint32(1))
+			wr32(tls, *(*uintptr)(__ccgo_ptr(nim + uintptr(i11)*8))+uintptr(92), ctr+uint32(1))
+			wr32(tls, *(*uintptr)(__ccgo_ptr(nim + uintptr(i11)*8))+uintptr(28), new_size)
 			nown = 0
 			nmerged = 0
 			(*(*[65]uint32_t)(__ccgo_ptr(bp + 312)))[nown] = uint32(1)
@@ -49092,26 +48838,26 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 				if !(k1 < ncf && rc == SQLITE_OK) {
 					break
 				}
-				slot = *(*int32)(unsafe.Add(cf, uintptr(k1)*4))
+				slot = *(*int32)(__ccgo_ptr(cf + uintptr(k1)*4))
 				theirs = mbuf
 				basei = mbuf + uintptr(pgsz)
 				merged = mbuf + uintptr(uint64(2)*uint64(pgsz))
 				*(*uint64_t)(__ccgo_ptr(bp + 1096)) = uint64(0)
-				if nown >= int32(65) || !(Xmw_store_head_image(tls, st, *(*uint32_t)(unsafe.Add(pgnos, uintptr(slot)*4)), theirs, bp+1096) != 0) {
+				if nown >= int32(65) || !(Xmw_store_head_image(tls, st, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(slot)*4)), theirs, bp+1096) != 0) {
 					rc = NA(tls, int32(31))
 					break
 				}
 				if *(*uint64_t)(__ccgo_ptr(bp + 1096)) <= (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch {
 					goto _17
 				} // (no longer newer than our snapshot)
-				br = Xmw_store_read(tls, st, *(*uint32_t)(unsafe.Add(pgnos, uintptr(slot)*4)), (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch, uint32(0), uint32(pgsz), basei)
+				br = Xmw_store_read(tls, st, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(slot)*4)), (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch, uint32(0), uint32(pgsz), basei)
 				if br < 0 {
 					rc = NA(tls, int32(31))
 					break
 				}
 				if br == 0 {
-					f = unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Ffile)
-					if !(f != nil) || (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods)).FxRead})))(tls, *(*uintptr)(unsafe.Add(f, 8)), basei, pgsz, int64(*(*uint32_t)(unsafe.Add(pgnos, uintptr(slot)*4))-libc.Uint32FromInt32(1))*int64(pgsz)) != SQLITE_OK {
+					f = (*mw_lane)(unsafe.Pointer(lane)).Ffile
+					if !(f != 0) || (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods)).FxRead})))(tls, (*mw_file)(unsafe.Pointer(f)).Freal1, basei, pgsz, int64(*(*uint32_t)(__ccgo_ptr(pgnos + uintptr(slot)*4))-libc.Uint32FromInt32(1))*int64(pgsz)) != SQLITE_OK {
 						rc = NA(tls, int32(31))
 						break
 					}
@@ -49131,7 +48877,7 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 					break
 				}
 				libc.Xmemcpy(tls, *(*uintptr)(__ccgo_ptr(nim + uintptr(slot)*8)), merged, uint64(pgsz))
-				(*(*[65]uint32_t)(__ccgo_ptr(bp + 312)))[nown] = *(*uint32_t)(unsafe.Add(pgnos, uintptr(slot)*4))
+				(*(*[65]uint32_t)(__ccgo_ptr(bp + 312)))[nown] = *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(slot)*4))
 				(*(*[65]uint64_t)(__ccgo_ptr(bp + 576)))[nown] = *(*uint64_t)(__ccgo_ptr(bp + 1096))
 				nown = nown + 1
 				nmerged = nmerged + 1
@@ -49163,7 +48909,7 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 			if Xmw_timing_on != 0 {
 				Xmw_stage_add(tls, int32(MW_ST_H_PREP), Xmw_stage_now(tls)-thp0)
 			}
-			*(*mw_validate)(__ccgo_ptr(bp + 1104)) = *(*mw_validate)(v0)
+			*(*mw_validate)(__ccgo_ptr(bp + 1104)) = *(*mw_validate)(__ccgo_ptr(v0))
 			(*(*mw_validate)(__ccgo_ptr(bp + 1104))).Fown_pgnos = bp + 312
 			(*(*mw_validate)(__ccgo_ptr(bp + 1104))).Fown_epochs = bp + 576
 			(*(*mw_validate)(__ccgo_ptr(bp + 1104))).Fown_n = nown                              // page 1 and the merged pages were merged against the state at their epochs
@@ -49202,7 +48948,7 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 							if !(j < n) {
 								break
 							}
-							if *(*uint32_t)(unsafe.Add(pgnos, uintptr(j)*4)) == (*(*[65]uint32_t)(__ccgo_ptr(bp + 312)))[k3] {
+							if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(j)*4)) == (*(*[65]uint32_t)(__ccgo_ptr(bp + 312)))[k3] {
 								*(*uint64_t)(__ccgo_ptr(rch + uintptr(j)*8)) = uint64(0)
 							}
 							goto _24
@@ -49251,10 +48997,6 @@ func mw_lane_relocate__ccgo_gp(tls *libc.TLS, lane uintptr, v0 unsafe.Pointer, p
 	return result
 }
 
-func Xmw_lane_relocate(tls *libc.TLS, lane uintptr, v0 uintptr, pgnos uintptr, imgs uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch uintptr) int32 {
-	return mw_lane_relocate__ccgo_gp(tls, lane, unsafe.Pointer(v0), unsafe.Pointer(pgnos), unsafe.Pointer(imgs), n, ws_dbsize, snap_dbsize, sync, out_epoch)
-}
-
 const MAX_PAYLOAD = 2147483647
 const MW_CONFLICT4 = 0x4d57
 const MW_RELOC_NA4 = 0x4d5a
@@ -49283,34 +49025,34 @@ type rd_row = struct {
 	Fnchain int32
 }
 
-func be161(tls *libc.TLS, p unsafe.Pointer) (r int32) {
-	return int32(*(*uint8_t)(p))<<int32(8) | int32(*(*uint8_t)(unsafe.Add(p, 1)))
+func be161(tls *libc.TLS, p uintptr) (r int32) {
+	return int32(*(*uint8_t)(__ccgo_ptr(p)))<<int32(8) | int32(*(*uint8_t)(__ccgo_ptr(p + 1)))
 }
 
-func be322(tls *libc.TLS, p unsafe.Pointer) (r uint32_t) {
-	return uint32(*(*uint8_t)(p))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(unsafe.Add(p, 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(unsafe.Add(p, 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(unsafe.Add(p, 3)))
+func be322(tls *libc.TLS, p uintptr) (r uint32_t) {
+	return uint32(*(*uint8_t)(__ccgo_ptr(p)))<<libc.Int32FromInt32(24) | uint32(*(*uint8_t)(__ccgo_ptr(p + 1)))<<libc.Int32FromInt32(16) | uint32(*(*uint8_t)(__ccgo_ptr(p + 2)))<<libc.Int32FromInt32(8) | uint32(*(*uint8_t)(__ccgo_ptr(p + 3)))
 }
 
 // C documentation
 //
 //	// The largest payload of a cell that SQLite can have (SQLITE_MAX_LENGTH is at most 2^31-1): a larger one in a page is corruption, and its size must not reach an allocation
 //	// SQLite varint (1..9 bytes, big endian, 7 bits per byte, the 9th byte has 8)
-func varint(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.Pointer) (r int32) {
+func varint(tls *libc.TLS, p uintptr, end uintptr, out unsafe.Pointer) (r int32) {
 	var i int32
 	var v uint64_t
 	_, _ = i, v
 	v = uint64(0)
 	i = 0
 	for {
-		if !(i < int32(9) && uintptr(unsafe.Add(p, uintptr(i))) < uintptr(end)) {
+		if !(i < int32(9) && p+uintptr(i) < end) {
 			break
 		}
 		if i == int32(8) {
-			*(*uint64_t)(out) = v<<libc.Int32FromInt32(8) | uint64(*(*uint8_t)(unsafe.Add(p, uintptr(i))))
+			*(*uint64_t)(out) = v<<libc.Int32FromInt32(8) | uint64(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))
 			return int32(9)
 		}
-		v = v<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(unsafe.Add(p, uintptr(i))))&libc.Int32FromInt32(0x7f))
-		if !(int32(*(*uint8_t)(unsafe.Add(p, uintptr(i))))&libc.Int32FromInt32(0x80) != 0) {
+		v = v<<libc.Int32FromInt32(7) | uint64(int32(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))&libc.Int32FromInt32(0x7f))
+		if !(int32(*(*uint8_t)(__ccgo_ptr(p + uintptr(i))))&libc.Int32FromInt32(0x80) != 0) {
 			*(*uint64_t)(out) = v
 			return i + int32(1)
 		}
@@ -49325,11 +49067,11 @@ func varint(tls *libc.TLS, p unsafe.Pointer, end unsafe.Pointer, out unsafe.Poin
 // C documentation
 //
 //	// Page kind: 'L' table leaf, 'T' table interior, 'I' index leaf or interior, 'S' page 1 (schema), 'O' anything else (overflow, freelist, lock-byte...)
-func page_kind(tls *libc.TLS, pg unsafe.Pointer, pgno uint32_t) (r int8) {
+func page_kind(tls *libc.TLS, pg uintptr, pgno uint32_t) (r int8) {
 	if pgno == uint32(1) {
 		return int8('S')
 	}
-	switch int32(*(*uint8_t)(pg)) {
+	switch int32(*(*uint8_t)(__ccgo_ptr(pg))) {
 	case int32(0x0d):
 		return int8('L')
 	case int32(0x05):
@@ -49347,42 +49089,37 @@ func page_kind(tls *libc.TLS, pg unsafe.Pointer, pgno uint32_t) (r int8) {
 // C documentation
 //
 //	// Page `pgno` at the transaction's snapshot into `dst`; false if it does not exist there.
-func mw_rd_snap_page__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, pgno uint32_t, dst uintptr) (r uint8) {
-	var f unsafe.Pointer
+func Xmw_rd_snap_page(tls *libc.TLS, lane uintptr, pgno uint32_t, dst uintptr) (r uint8) {
+	var f, st uintptr
 	var pgsz uint32_t
 	var sr int32
-	var st uintptr
 	_, _, _, _ = f, pgsz, sr, st
-	st = (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore
+	st = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore
 	pgsz = uint32((*mw_store)(unsafe.Pointer(st)).Fpgsz)
-	if pgno == uint32(0) || pgno > *(*uint32_t)(unsafe.Add(lane, 216)) {
+	if pgno == uint32(0) || pgno > (*mw_lane)(unsafe.Pointer(lane)).Fdsz_val {
 		return libc.BoolUint8(false1 != 0)
 	}
-	sr = Xmw_store_read(tls, st, pgno, *(*uint64_t)(unsafe.Add(lane, 272)), uint32(0), pgsz, dst)
+	sr = Xmw_store_read(tls, st, pgno, (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch, uint32(0), pgsz, dst)
 	if sr < 0 {
 		return libc.BoolUint8(false1 != 0)
 	}
 	if sr > 0 {
 		return libc.BoolUint8(true1 != 0)
 	}
-	f = unsafe.Pointer(*(*uintptr)(unsafe.Add(lane, 8)))
-	return libc.BoolUint8((*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods)).FxRead})))(tls, *(*uintptr)(unsafe.Add(f, 8)), dst, int32(pgsz), int64(pgno-libc.Uint32FromInt32(1))*int64(pgsz)) == SQLITE_OK)
+	f = (*mw_lane)(unsafe.Pointer(lane)).Ffile
+	return libc.BoolUint8((*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods)).FxRead})))(tls, (*mw_file)(unsafe.Pointer(f)).Freal1, dst, int32(pgsz), int64(pgno-libc.Uint32FromInt32(1))*int64(pgsz)) == SQLITE_OK)
 }
 
-func Xmw_rd_snap_page(tls *libc.TLS, lane uintptr, pgno uint32_t, dst uintptr) uint8 {
-	return mw_rd_snap_page__ccgo_gp(tls, unsafe.Pointer(lane), pgno, dst)
-}
-
-func ws_image(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, pgno uint32_t) (r uintptr) {
+func ws_image(tls *libc.TLS, lane uintptr, imgs uintptr, pgno uint32_t) (r uintptr) {
 	var i int32
 	_ = i
 	i = 0
 	for {
-		if !(i < *(*int32)(unsafe.Add(lane, 8656))) {
+		if !(i < (*mw_lane)(unsafe.Pointer(lane)).Fws_n) {
 			break
 		}
-		if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i)*4)) == pgno {
-			return *(*uintptr)(unsafe.Add(imgs, uintptr(i)*8))
+		if *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i)*4)) == pgno {
+			return *(*uintptr)(__ccgo_ptr(imgs + uintptr(i)*8))
 		}
 		goto _1
 	_1:
@@ -49392,12 +49129,12 @@ func ws_image(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, pgno uint
 	return libc.UintptrFromInt32(0)
 }
 
-func cmp_u32__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int32) {
+func cmp_u321(tls *libc.TLS, a uintptr, b uintptr) (r int32) {
 	var x, y uint32_t
 	var v1 int32
 	_, _, _ = x, y, v1
-	x = *(*uint32_t)(a)
-	y = *(*uint32_t)(b)
+	x = *(*uint32_t)(__ccgo_ptr(a))
+	y = *(*uint32_t)(__ccgo_ptr(b))
 	if x < y {
 		v1 = -int32(1)
 	} else {
@@ -49406,21 +49143,17 @@ func cmp_u32__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int3
 	return v1
 }
 
-func cmp_u321(tls *libc.TLS, a uintptr, b uintptr) int32 {
-	return cmp_u32__ccgo_gp(tls, unsafe.Pointer(a), unsafe.Pointer(b))
-}
-
 // C documentation
 //
 //	// The freelist (trunk pages and the leaf pages they list) of the snapshot (new = false) or of the committed state of the transaction (new = true: its images win).
-func freelist_of(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_state uint8, page1 unsafe.Pointer, out unsafe.Pointer, n unsafe.Pointer, cap1 unsafe.Pointer, tmp uintptr) (r int32) {
+func freelist_of(tls *libc.TLS, lane uintptr, imgs uintptr, new_state uint8, page1 uintptr, out unsafe.Pointer, n unsafe.Pointer, cap1 unsafe.Pointer, tmp uintptr) (r int32) {
 	var cnt, k, next, pgsz, trunk uint32_t
 	var guard, v3 int32
-	var p, v2 uintptr
-	var tp, v4 unsafe.Pointer
+	var p, tp, v2 uintptr
+	var v4 unsafe.Pointer
 	_, _, _, _, _, _, _, _, _, _, _ = cnt, guard, k, next, p, pgsz, tp, trunk, v2, v3, v4
-	pgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore)).Fpgsz)
-	trunk = be322(tls, unsafe.Add(page1, 32))
+	pgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore)).Fpgsz)
+	trunk = be322(tls, page1+uintptr(32))
 	guard = 0
 	for {
 		if !(trunk != 0 && guard < int32(1000000)) {
@@ -49431,15 +49164,15 @@ func freelist_of(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_st
 		} else {
 			v2 = libc.UintptrFromInt32(0)
 		}
-		tp = unsafe.Pointer(v2)
-		if !(tp != nil) {
-			if !(mw_rd_snap_page__ccgo_gp(tls, lane, trunk, tmp) != 0) {
+		tp = v2
+		if !(tp != 0) {
+			if !(Xmw_rd_snap_page(tls, lane, trunk, tmp) != 0) {
 				return -int32(1)
 			}
-			tp = unsafe.Pointer(tmp)
+			tp = tmp
 		}
 		next = be322(tls, tp)
-		cnt = be322(tls, unsafe.Add(tp, 4))
+		cnt = be322(tls, tp+uintptr(4))
 		if cnt > (pgsz-uint32(8))/uint32(4) {
 			return -int32(1)
 		}
@@ -49463,7 +49196,7 @@ func freelist_of(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_st
 			v4 = n
 			v3 = *(*int32)(v4)
 			*(*int32)(v4) = *(*int32)(v4) + 1
-			*(*uint32_t)(__ccgo_ptr(*(*uintptr)(out) + uintptr(v3)*4)) = be322(tls, unsafe.Add(unsafe.Add(tp, 8), uintptr(uint32(4)*k)))
+			*(*uint32_t)(__ccgo_ptr(*(*uintptr)(out) + uintptr(v3)*4)) = be322(tls, tp+uintptr(8)+uintptr(uint32(4)*k))
 			goto _5
 		_5:
 			;
@@ -49568,18 +49301,18 @@ type own_cache = struct {
 	Froot uint32_t
 }
 
-func old_owner(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, pgno uint32_t, tmp uintptr, tmp2 uintptr) (r uint32_t) {
+func old_owner(tls *libc.TLS, lane uintptr, cat uintptr, pgno uint32_t, tmp uintptr, tmp2 uintptr) (r uint32_t) {
 	var P, k, key uint64_t
 	var a, c, depth, n2, nc, t, v1 int32
 	var co, next, off, page, pgsz uint32_t
-	var tab unsafe.Pointer
+	var tab uintptr
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = P, a, c, co, depth, k, key, n2, nc, next, off, page, pgsz, t, tab, v1
-	pgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore)).Fpgsz)
-	if !(mw_rd_snap_page__ccgo_gp(tls, lane, pgno, tmp) != 0) {
+	pgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore)).Fpgsz)
+	if !(Xmw_rd_snap_page(tls, lane, pgno, tmp) != 0) {
 		return uint32(0)
 	}
 	key = uint64(0)
-	nc = be161(tls, unsafe.Pointer(tmp+libc.UintptrFromInt32(3)))
+	nc = be161(tls, tmp+uintptr(3))
 	if !(nc != 0) {
 		return uint32(0)
 	}
@@ -49588,18 +49321,18 @@ func old_owner(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, pgno uint
 	} else {
 		v1 = int32(8)
 	}
-	off = uint32(be161(tls, unsafe.Pointer(tmp+uintptr(v1))))
+	off = uint32(be161(tls, tmp+uintptr(v1)))
 	if off+uint32(4) >= pgsz {
 		return uint32(0)
 	}
 	if int32(*(*uint8_t)(__ccgo_ptr(tmp))) == int32(0x0d) {
-		a = varint(tls, unsafe.Pointer(tmp+uintptr(off)), unsafe.Pointer(tmp+uintptr(pgsz)), unsafe.Pointer(&P))
-		if !(a != 0) || !(varint(tls, unsafe.Pointer(tmp+uintptr(off)+uintptr(a)), unsafe.Pointer(tmp+uintptr(pgsz)), unsafe.Pointer(&key)) != 0) {
+		a = varint(tls, tmp+uintptr(off), tmp+uintptr(pgsz), unsafe.Pointer(&P))
+		if !(a != 0) || !(varint(tls, tmp+uintptr(off)+uintptr(a), tmp+uintptr(pgsz), unsafe.Pointer(&key)) != 0) {
 			return uint32(0)
 		}
 	} else {
 		if int32(*(*uint8_t)(__ccgo_ptr(tmp))) == int32(0x05) {
-			if !(varint(tls, unsafe.Pointer(tmp+uintptr(off)+libc.UintptrFromInt32(4)), unsafe.Pointer(tmp+uintptr(pgsz)), unsafe.Pointer(&key)) != 0) {
+			if !(varint(tls, tmp+uintptr(off)+uintptr(4), tmp+uintptr(pgsz), unsafe.Pointer(&key)) != 0) {
 				return uint32(0)
 			}
 		} else {
@@ -49608,27 +49341,27 @@ func old_owner(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, pgno uint
 	}
 	t = 0
 	for {
-		if !(t < *(*int32)(unsafe.Add(cat, 8))) {
+		if !(t < (*mw_cat)(unsafe.Pointer(cat)).Fn) {
 			break
 		}
-		tab = unsafe.Pointer(*(*uintptr)(cat) + uintptr(t)*128)
-		if !(*(*uint8)(unsafe.Add(tab, 16)) != 0) || *(*uint8)(unsafe.Add(tab, 17)) != 0 || *(*uint32_t)(tab) <= uint32(1) {
+		tab = (*mw_cat)(unsafe.Pointer(cat)).Ftabs + uintptr(t)*128
+		if !((*mw_tab)(unsafe.Pointer(tab)).Fok != 0) || (*mw_tab)(unsafe.Pointer(tab)).Fwithout_rowid != 0 || (*mw_tab)(unsafe.Pointer(tab)).Froot <= uint32(1) {
 			goto _2
 		}
-		page = *(*uint32_t)(tab)
+		page = (*mw_tab)(unsafe.Pointer(tab)).Froot
 		depth = 0
 		for {
 			if !(depth < int32(24) && page != 0) {
 				break
 			}
 			if page == pgno {
-				return *(*uint32_t)(tab)
+				return (*mw_tab)(unsafe.Pointer(tab)).Froot
 			}
-			if !(mw_rd_snap_page__ccgo_gp(tls, lane, page, tmp2) != 0) || int32(*(*uint8_t)(__ccgo_ptr(tmp2))) != int32(0x05) {
+			if !(Xmw_rd_snap_page(tls, lane, page, tmp2) != 0) || int32(*(*uint8_t)(__ccgo_ptr(tmp2))) != int32(0x05) {
 				break
 			}
-			n2 = be161(tls, unsafe.Pointer(tmp2+libc.UintptrFromInt32(3)))
-			next = be322(tls, unsafe.Pointer(tmp2+libc.UintptrFromInt32(8)))
+			n2 = be161(tls, tmp2+uintptr(3))
+			next = be322(tls, tmp2+uintptr(8))
 			if uint32(12)+uint32(2)*uint32(n2) > pgsz {
 				break
 			}
@@ -49637,17 +49370,17 @@ func old_owner(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, pgno uint
 				if !(c < n2) {
 					break
 				}
-				co = uint32(be161(tls, unsafe.Pointer(tmp2+libc.UintptrFromInt32(12)+uintptr(libc.Int32FromInt32(2)*c))))
+				co = uint32(be161(tls, tmp2+uintptr(12)+uintptr(int32(2)*c)))
 				if co+uint32(5) > pgsz {
 					next = uint32(0)
 					break
 				}
-				if !(varint(tls, unsafe.Pointer(tmp2+uintptr(co)+libc.UintptrFromInt32(4)), unsafe.Pointer(tmp2+uintptr(pgsz)), unsafe.Pointer(&k)) != 0) {
+				if !(varint(tls, tmp2+uintptr(co)+uintptr(4), tmp2+uintptr(pgsz), unsafe.Pointer(&k)) != 0) {
 					next = uint32(0)
 					break
 				}
 				if key <= k {
-					next = be322(tls, unsafe.Pointer(tmp2+uintptr(co)))
+					next = be322(tls, tmp2+uintptr(co))
 					break
 				}
 				goto _4
@@ -49681,15 +49414,14 @@ type rowset = struct {
 // C documentation
 //
 //	// The payload of a cell: the local part, then (if it spilled) the overflow chain read from the images of the transaction (new state) or from its snapshot.
-func full_payload(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_state uint8, local uintptr, locallen uint32_t, total uint64_t, ovfl uint32_t, own unsafe.Pointer, chain unsafe.Pointer, nchain unsafe.Pointer) (r uint8) {
+func full_payload(tls *libc.TLS, lane uintptr, imgs uintptr, new_state uint8, local uintptr, locallen uint32_t, total uint64_t, ovfl uint32_t, own uintptr, chain uintptr, nchain uintptr) (r uint8) {
 	var buf, next, pg, tmp, v2 uintptr
 	var got, take size_t
 	var guard, v4 int32
 	var pgsz uint32_t
 	var v3 uint64
-	var v5 unsafe.Pointer
-	_, _, _, _, _, _, _, _, _, _, _, _ = buf, got, guard, next, pg, pgsz, take, tmp, v2, v3, v4, v5
-	pgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore)).Fpgsz)
+	_, _, _, _, _, _, _, _, _, _, _ = buf, got, guard, next, pg, pgsz, take, tmp, v2, v3, v4
+	pgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore)).Fpgsz)
 	buf = libc.Xmalloc(tls, total+uint64(1))
 	tmp = libc.Xmalloc(tls, uint64(pgsz))
 	if !(buf != 0) || !(tmp != 0) {
@@ -49711,7 +49443,7 @@ func full_payload(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_s
 		}
 		pg = v2
 		if !(pg != 0) {
-			if !(mw_rd_snap_page__ccgo_gp(tls, lane, ovfl, tmp) != 0) {
+			if !(Xmw_rd_snap_page(tls, lane, ovfl, tmp) != 0) {
 				libc.Xfree(tls, buf)
 				libc.Xfree(tls, tmp)
 				return libc.BoolUint8(false1 != 0)
@@ -49724,22 +49456,22 @@ func full_payload(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_s
 			v3 = uint64(pgsz - uint32(4))
 		}
 		take = v3
-		if chain != nil {
-			next = libc.Xrealloc(tls, *(*uintptr)(chain), uint64(*(*int32)(nchain)+libc.Int32FromInt32(1))*uint64(4))
+		if chain != 0 {
+			next = libc.Xrealloc(tls, *(*uintptr)(__ccgo_ptr(chain)), uint64(*(*int32)(__ccgo_ptr(nchain))+libc.Int32FromInt32(1))*uint64(4))
 			if !(next != 0) {
 				libc.Xfree(tls, buf)
 				libc.Xfree(tls, tmp)
 				return libc.BoolUint8(false1 != 0)
 			}
-			*(*uintptr)(chain) = next
-			v5 = nchain
-			v4 = *(*int32)(v5)
-			*(*int32)(v5) = *(*int32)(v5) + 1
-			*(*uint32_t)(__ccgo_ptr(*(*uintptr)(chain) + uintptr(v4)*4)) = ovfl
+			*(*uintptr)(__ccgo_ptr(chain)) = next
+			v2 = nchain
+			v4 = *(*int32)(unsafe.Pointer(v2))
+			*(*int32)(unsafe.Pointer(v2)) = *(*int32)(unsafe.Pointer(v2)) + 1
+			*(*uint32_t)(__ccgo_ptr(*(*uintptr)(__ccgo_ptr(chain)) + uintptr(v4)*4)) = ovfl
 		}
 		libc.Xmemcpy(tls, buf+uintptr(got), pg+uintptr(4), take)
 		got = got + take
-		ovfl = be322(tls, unsafe.Pointer(pg))
+		ovfl = be322(tls, pg)
 		goto _1
 	_1:
 		;
@@ -49750,23 +49482,22 @@ func full_payload(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_s
 		libc.Xfree(tls, buf)
 		return libc.BoolUint8(false1 != 0)
 	}
-	*(*uintptr)(own) = buf
+	*(*uintptr)(__ccgo_ptr(own)) = buf
 	return libc.BoolUint8(true1 != 0)
 }
 
 // C documentation
 //
 //	// Adds the rows of one table leaf page (0x0d).
-func rows_of(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_state uint8, pg uintptr, pgsz uint32_t, rs uintptr, root uint32_t, cat uintptr) (r1 int32) {
+func rows_of(tls *libc.TLS, lane uintptr, imgs uintptr, new_state uint8, pg uintptr, pgsz uint32_t, rs uintptr, root uint32_t, cat uintptr) (r1 int32) {
 	var K, M, U, X, local, off, ovfl uint32_t
 	var P, rid uint64_t
 	var a, b, i, nc, ncap, v1 int32
-	var c, p, r, tab, v5 uintptr
-	var end unsafe.Pointer
+	var c, end, p, r, tab, v5 uintptr
 	var v3 uint32
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = K, M, P, U, X, a, b, c, end, i, local, nc, ncap, off, ovfl, p, r, rid, tab, v1, v3, v5
 	tab = Xmw_cat_by_root(tls, cat, root)
-	nc = be161(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(3)))
+	nc = be161(tls, pg+uintptr(3))
 	if uint32(8)+uint32(2)*uint32(nc) > pgsz {
 		return -int32(1)
 	}
@@ -49795,18 +49526,18 @@ func rows_of(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_state 
 		if !(i < nc) {
 			break
 		}
-		off = uint32(be161(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(8)+uintptr(libc.Int32FromInt32(2)*i))))
+		off = uint32(be161(tls, pg+uintptr(8)+uintptr(int32(2)*i)))
 		if off < uint32(8) || off >= pgsz {
 			return -int32(1)
 		}
 		c = pg + uintptr(off)
-		end = unsafe.Pointer(pg + uintptr(pgsz))
+		end = pg + uintptr(pgsz)
 		rid = uint64(0)
-		a = varint(tls, unsafe.Pointer(c), end, unsafe.Pointer(&P))
+		a = varint(tls, c, end, unsafe.Pointer(&P))
 		if !(a != 0) {
 			return -int32(1)
 		}
-		b = varint(tls, unsafe.Pointer(c+uintptr(a)), end, unsafe.Pointer(&rid))
+		b = varint(tls, c+uintptr(a), end, unsafe.Pointer(&rid))
 		if !(b != 0) {
 			return -int32(1)
 		}
@@ -49823,12 +49554,12 @@ func rows_of(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_state 
 				v3 = M
 			}
 			local = v3
-			if c+uintptr(a)+uintptr(b)+uintptr(local)+uintptr(4) > uintptr(end) {
+			if c+uintptr(a)+uintptr(b)+uintptr(local)+uintptr(4) > end {
 				return -int32(1)
 			}
-			ovfl = be322(tls, unsafe.Pointer(c+uintptr(a)+uintptr(b)+uintptr(local)))
+			ovfl = be322(tls, c+uintptr(a)+uintptr(b)+uintptr(local))
 		} else {
-			if c+uintptr(a)+uintptr(b)+uintptr(local) > uintptr(end) {
+			if c+uintptr(a)+uintptr(b)+uintptr(local) > end {
 				return -int32(1)
 			}
 		}
@@ -49848,7 +49579,7 @@ func rows_of(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_state 
 			} else {
 				v5 = libc.UintptrFromInt32(0)
 			}
-			if full_payload(tls, lane, imgs, new_state, (*rd_row)(unsafe.Pointer(r)).Frec, local, P, ovfl, unsafe.Pointer(r+40), unsafe.Pointer(v5), unsafe.Pointer(r+72)) != 0 {
+			if full_payload(tls, lane, imgs, new_state, (*rd_row)(unsafe.Pointer(r)).Frec, local, P, ovfl, r+40, v5, r+72) != 0 {
 				(*rd_row)(unsafe.Pointer(r)).Frec = (*rd_row)(unsafe.Pointer(r)).Fown
 				(*rd_row)(unsafe.Pointer(r)).Freclen = uint32(P)
 			} else {
@@ -49869,37 +49600,36 @@ func rows_of(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_state 
 //	// A page of this kind belongs to a WITHOUT ROWID table or to an index, and nothing in the page says which. At the snapshot the interior pages of the trees of the WITHOUT ROWID tables are walked (the
 //	// leaves are not read: the tree is as deep on every path) and every page they list is known (S: page -> root). In the committed state of the transaction a page that one of its written interior pages lists
 //	// belongs where that page belongs; any other page is where the snapshot had it. A page that is in neither is an index's.
-func s_build(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, S unsafe.Pointer, tmp uintptr) (r int32) {
+func s_build(tls *libc.TLS, lane uintptr, cat uintptr, S unsafe.Pointer, tmp uintptr) (r int32) {
 	var c, d, depth, nc, reads, t, v3 int32
 	var ch, off, pg, pgsz uint32_t
 	var cn, i, nl, nn, v9 size_t
-	var lvl, np, nxt uintptr
-	var tab unsafe.Pointer
+	var lvl, np, nxt, tab uintptr
 	var v8 uint64
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = c, ch, cn, d, depth, i, lvl, nc, nl, nn, np, nxt, off, pg, pgsz, reads, t, tab, v3, v8, v9
-	pgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore)).Fpgsz)
+	pgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore)).Fpgsz)
 	reads = 0
 	t = 0
 	for {
-		if !(t < *(*int32)(unsafe.Add(cat, 8))) {
+		if !(t < (*mw_cat)(unsafe.Pointer(cat)).Fn) {
 			break
 		}
-		tab = unsafe.Pointer(*(*uintptr)(cat) + uintptr(t)*128)
-		if !(*(*uint8)(unsafe.Add(tab, 17)) != 0) || *(*uint32_t)(tab) <= uint32(1) {
+		tab = (*mw_cat)(unsafe.Pointer(cat)).Ftabs + uintptr(t)*128
+		if !((*mw_tab)(unsafe.Pointer(tab)).Fwithout_rowid != 0) || (*mw_tab)(unsafe.Pointer(tab)).Froot <= uint32(1) {
 			goto _1
 		}
-		if !(ov_put(tls, S, *(*uint32_t)(tab), *(*uint32_t)(tab)) != 0) {
+		if !(ov_put(tls, S, (*mw_tab)(unsafe.Pointer(tab)).Froot, (*mw_tab)(unsafe.Pointer(tab)).Froot) != 0) {
 			return -int32(1)
 		}
 		depth = 0
-		pg = *(*uint32_t)(tab)
+		pg = (*mw_tab)(unsafe.Pointer(tab)).Froot
 		for {
 			if !(depth < int32(40)) {
 				break
 			} // how many levels of interior pages: down the right edge
 			reads = reads + 1
 			v3 = reads
-			if v3 > int32(200000) || !(mw_rd_snap_page__ccgo_gp(tls, lane, pg, tmp) != 0) {
+			if v3 > int32(200000) || !(Xmw_rd_snap_page(tls, lane, pg, tmp) != 0) {
 				return -int32(1)
 			}
 			if int32(*(*uint8_t)(__ccgo_ptr(tmp))) == int32(0x0a) {
@@ -49908,7 +49638,7 @@ func s_build(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, S unsafe.Po
 			if int32(*(*uint8_t)(__ccgo_ptr(tmp))) != int32(0x02) {
 				return -int32(1)
 			}
-			pg = be322(tls, unsafe.Pointer(tmp+libc.UintptrFromInt32(8)))
+			pg = be322(tls, tmp+uintptr(8))
 			goto _2
 		_2:
 			;
@@ -49922,7 +49652,7 @@ func s_build(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, S unsafe.Po
 		if !(lvl != 0) {
 			return -int32(1)
 		}
-		*(*uint32_t)(__ccgo_ptr(lvl)) = *(*uint32_t)(tab)
+		*(*uint32_t)(__ccgo_ptr(lvl)) = (*mw_tab)(unsafe.Pointer(tab)).Froot
 		d = 0
 		for {
 			if !(d < depth) {
@@ -49936,12 +49666,12 @@ func s_build(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, S unsafe.Po
 				}
 				reads = reads + 1
 				v3 = reads
-				if v3 > int32(200000) || !(mw_rd_snap_page__ccgo_gp(tls, lane, *(*uint32_t)(__ccgo_ptr(lvl + uintptr(i)*4)), tmp) != 0) || int32(*(*uint8_t)(__ccgo_ptr(tmp))) != int32(0x02) {
+				if v3 > int32(200000) || !(Xmw_rd_snap_page(tls, lane, *(*uint32_t)(__ccgo_ptr(lvl + uintptr(i)*4)), tmp) != 0) || int32(*(*uint8_t)(__ccgo_ptr(tmp))) != int32(0x02) {
 					libc.Xfree(tls, lvl)
 					libc.Xfree(tls, nxt)
 					return -int32(1)
 				}
-				nc = be161(tls, unsafe.Pointer(tmp+libc.UintptrFromInt32(3)))
+				nc = be161(tls, tmp+uintptr(3))
 				if uint32(12)+uint32(2)*uint32(nc) > pgsz {
 					libc.Xfree(tls, lvl)
 					libc.Xfree(tls, nxt)
@@ -49953,17 +49683,17 @@ func s_build(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, S unsafe.Po
 						break
 					}
 					if c < 0 {
-						ch = be322(tls, unsafe.Pointer(tmp+libc.UintptrFromInt32(8)))
+						ch = be322(tls, tmp+uintptr(8))
 					} else {
-						off = uint32(be161(tls, unsafe.Pointer(tmp+libc.UintptrFromInt32(12)+uintptr(libc.Int32FromInt32(2)*c))))
+						off = uint32(be161(tls, tmp+uintptr(12)+uintptr(int32(2)*c)))
 						if off+uint32(4) > pgsz {
 							libc.Xfree(tls, lvl)
 							libc.Xfree(tls, nxt)
 							return -int32(1)
 						}
-						ch = be322(tls, unsafe.Pointer(tmp+uintptr(off)))
+						ch = be322(tls, tmp+uintptr(off))
 					}
-					if !(ov_put(tls, S, ch, *(*uint32_t)(tab)) != 0) {
+					if !(ov_put(tls, S, ch, (*mw_tab)(unsafe.Pointer(tab)).Froot) != 0) {
 						libc.Xfree(tls, lvl)
 						libc.Xfree(tls, nxt)
 						return -int32(1)
@@ -50019,23 +49749,22 @@ func s_build(tls *libc.TLS, lane unsafe.Pointer, cat unsafe.Pointer, S unsafe.Po
 }
 
 func is_wr_root(tls *libc.TLS, cat uintptr, pg uint32_t) (r uint8) {
-	var t unsafe.Pointer
+	var t uintptr
 	_ = t
-	t = unsafe.Pointer(Xmw_cat_by_root(tls, cat, pg))
-	return libc.BoolUint8(t != nil && *(*uint8)(unsafe.Add(t, 17)) != 0)
+	t = Xmw_cat_by_root(tls, cat, pg)
+	return libc.BoolUint8(t != 0 && (*mw_tab)(unsafe.Pointer(t)).Fwithout_rowid != 0)
 }
 
 // C documentation
 //
 //	// Adds the rows of one page of a WITHOUT ROWID table (leaf 0x0a or interior 0x02). The key of a row is the serial types and bytes of its first `npk` columns.
-func rows_of_index(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_state uint8, pg uintptr, pgsz uint32_t, rs uintptr, root uint32_t, cat uintptr) (r1 int32) {
+func rows_of_index(tls *libc.TLS, lane uintptr, imgs uintptr, new_state uint8, pg uintptr, pgsz uint32_t, rs uintptr, root uint32_t, cat uintptr) (r1 int32) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var K, M, U, X, hdr, hp, kl, local, off, ovfl, pos uint32_t
 	var P, hs, l, t uint64_t
 	var a, col, h, i, k, nc, ncap, v1 int32
-	var c, kb, p, r, tab, v6 uintptr
-	var end unsafe.Pointer
+	var c, end, kb, p, r, tab, v6 uintptr
 	var interior uint8
 	var v4 uint32
 	var v9 uint64
@@ -50048,7 +49777,7 @@ func rows_of_index(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_
 		v1 = int32(8)
 	}
 	hdr = uint32(v1)
-	nc = be161(tls, unsafe.Pointer(pg+libc.UintptrFromInt32(3)))
+	nc = be161(tls, pg+uintptr(3))
 	if hdr+uint32(2)*uint32(nc) > pgsz {
 		return -int32(1)
 	}
@@ -50077,16 +49806,16 @@ func rows_of_index(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_
 		if !(i < nc) {
 			break
 		}
-		off = uint32(be161(tls, unsafe.Pointer(pg+uintptr(hdr)+uintptr(libc.Int32FromInt32(2)*i))))
+		off = uint32(be161(tls, pg+uintptr(hdr)+uintptr(int32(2)*i)))
 		if off < hdr || off >= pgsz {
 			return -int32(1)
 		}
 		c = pg + uintptr(off)
-		end = unsafe.Pointer(pg + uintptr(pgsz))
+		end = pg + uintptr(pgsz)
 		if interior != 0 {
 			c = c + uintptr(4)
 		}
-		a = varint(tls, unsafe.Pointer(c), end, unsafe.Pointer(&P))
+		a = varint(tls, c, end, unsafe.Pointer(&P))
 		if !(a != 0) {
 			return -int32(1)
 		}
@@ -50103,12 +49832,12 @@ func rows_of_index(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_
 				v4 = M
 			}
 			local = v4
-			if c+uintptr(a)+uintptr(local)+uintptr(4) > uintptr(end) {
+			if c+uintptr(a)+uintptr(local)+uintptr(4) > end {
 				return -int32(1)
 			}
-			ovfl = be322(tls, unsafe.Pointer(c+uintptr(a)+uintptr(local)))
+			ovfl = be322(tls, c+uintptr(a)+uintptr(local))
 		} else {
-			if c+uintptr(a)+uintptr(local) > uintptr(end) {
+			if c+uintptr(a)+uintptr(local) > end {
 				return -int32(1)
 			}
 		}
@@ -50127,7 +49856,7 @@ func rows_of_index(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_
 			} else {
 				v6 = libc.UintptrFromInt32(0)
 			}
-			if full_payload(tls, lane, imgs, new_state, (*rd_row)(unsafe.Pointer(r)).Frec, local, P, ovfl, unsafe.Pointer(r+40), unsafe.Pointer(v6), unsafe.Pointer(r+72)) != 0 {
+			if full_payload(tls, lane, imgs, new_state, (*rd_row)(unsafe.Pointer(r)).Frec, local, P, ovfl, r+40, v6, r+72) != 0 {
 				(*rd_row)(unsafe.Pointer(r)).Frec = (*rd_row)(unsafe.Pointer(r)).Fown
 				(*rd_row)(unsafe.Pointer(r)).Freclen = uint32(P)
 			} else {
@@ -50135,7 +49864,7 @@ func rows_of_index(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_
 			}
 		}
 		if !((*rd_row)(unsafe.Pointer(r)).Fbad != 0) {
-			h = varint(tls, unsafe.Pointer((*rd_row)(unsafe.Pointer(r)).Frec), unsafe.Pointer((*rd_row)(unsafe.Pointer(r)).Frec+uintptr((*rd_row)(unsafe.Pointer(r)).Freclen)), unsafe.Pointer(&hs))
+			h = varint(tls, (*rd_row)(unsafe.Pointer(r)).Frec, (*rd_row)(unsafe.Pointer(r)).Frec+uintptr((*rd_row)(unsafe.Pointer(r)).Freclen), unsafe.Pointer(&hs))
 			if !(h != 0) || hs > uint64((*rd_row)(unsafe.Pointer(r)).Freclen) {
 				(*rd_row)(unsafe.Pointer(r)).Fbad = libc.BoolUint8(true1 != 0)
 			} else {
@@ -50150,7 +49879,7 @@ func rows_of_index(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_
 				}
 				kb = v6
 				for kb != 0 && col < (*mw_tab)(unsafe.Pointer(tab)).Fnpk_rec && uint64(hp) < hs {
-					k = varint(tls, unsafe.Pointer((*rd_row)(unsafe.Pointer(r)).Frec+uintptr(hp)), unsafe.Pointer((*rd_row)(unsafe.Pointer(r)).Frec+uintptr(hs)), unsafe.Pointer(&t))
+					k = varint(tls, (*rd_row)(unsafe.Pointer(r)).Frec+uintptr(hp), (*rd_row)(unsafe.Pointer(r)).Frec+uintptr(hs), unsafe.Pointer(&t))
 					if !(k != 0) {
 						(*rd_row)(unsafe.Pointer(r)).Fbad = libc.BoolUint8(true1 != 0)
 						break
@@ -50197,30 +49926,30 @@ func rows_of_index(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, new_
 	return 0
 }
 
-func row_cmp__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int32) {
+func row_cmp(tls *libc.TLS, a uintptr, b uintptr) (r int32) {
 	var c, v1 int32
-	var p, q unsafe.Pointer
+	var p, q uintptr
 	_, _, _, _ = c, p, q, v1
 	p = a
 	q = b
-	if *(*uint32_t)(p) != *(*uint32_t)(q) {
-		if *(*uint32_t)(p) < *(*uint32_t)(q) {
+	if (*rd_row)(unsafe.Pointer(p)).Froot != (*rd_row)(unsafe.Pointer(q)).Froot {
+		if (*rd_row)(unsafe.Pointer(p)).Froot < (*rd_row)(unsafe.Pointer(q)).Froot {
 			v1 = -int32(1)
 		} else {
 			v1 = int32(1)
 		}
 		return v1
 	}
-	if *(*uintptr)(unsafe.Add(p, 8)) != 0 && (*mw_tab)(unsafe.Pointer(*(*uintptr)(unsafe.Add(p, 8)))).Fwithout_rowid != 0 {
-		if *(*uint32_t)(unsafe.Add(p, 56)) != *(*uint32_t)(unsafe.Add(q, 56)) {
-			if *(*uint32_t)(unsafe.Add(p, 56)) < *(*uint32_t)(unsafe.Add(q, 56)) {
+	if (*rd_row)(unsafe.Pointer(p)).Ftab != 0 && (*mw_tab)(unsafe.Pointer((*rd_row)(unsafe.Pointer(p)).Ftab)).Fwithout_rowid != 0 {
+		if (*rd_row)(unsafe.Pointer(p)).Fklen != (*rd_row)(unsafe.Pointer(q)).Fklen {
+			if (*rd_row)(unsafe.Pointer(p)).Fklen < (*rd_row)(unsafe.Pointer(q)).Fklen {
 				v1 = -int32(1)
 			} else {
 				v1 = int32(1)
 			}
 			return v1
 		}
-		c = libc.Xmemcmp(tls, *(*uintptr)(unsafe.Add(p, 48)), *(*uintptr)(unsafe.Add(q, 48)), uint64(*(*uint32_t)(unsafe.Add(p, 56))))
+		c = libc.Xmemcmp(tls, (*rd_row)(unsafe.Pointer(p)).Fkbuf, (*rd_row)(unsafe.Pointer(q)).Fkbuf, uint64((*rd_row)(unsafe.Pointer(p)).Fklen))
 		if c < 0 {
 			v1 = -int32(1)
 		} else {
@@ -50228,16 +49957,12 @@ func row_cmp__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int3
 		}
 		return v1
 	}
-	if *(*int64_t)(unsafe.Add(p, 16)) < *(*int64_t)(unsafe.Add(q, 16)) {
+	if (*rd_row)(unsafe.Pointer(p)).Frowid < (*rd_row)(unsafe.Pointer(q)).Frowid {
 		v1 = -int32(1)
 	} else {
-		v1 = libc.BoolInt32(*(*int64_t)(unsafe.Add(p, 16)) > *(*int64_t)(unsafe.Add(q, 16)))
+		v1 = libc.BoolInt32((*rd_row)(unsafe.Pointer(p)).Frowid > (*rd_row)(unsafe.Pointer(q)).Frowid)
 	}
 	return v1
-}
-
-func row_cmp(tls *libc.TLS, a uintptr, b uintptr) int32 {
-	return row_cmp__ccgo_gp(tls, unsafe.Pointer(a), unsafe.Pointer(b))
 }
 
 func rows_free(tls *libc.TLS, rs unsafe.Pointer) {
@@ -50278,16 +50003,15 @@ func dup_bytes(tls *libc.TLS, p uintptr, n uint32_t) (r uintptr) {
 // C documentation
 //
 //	// Computes the row changes of the write set. The caller frees the result with mw_rd_result_free. res->unsupported: not NULL when the write set holds something that is not decoded exactly.
-func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe.Pointer, cat uintptr, res uintptr) (r1 int32) {
+func Xmw_rowdiff_compute(tls *libc.TLS, lane uintptr, imgs uintptr, cat uintptr, res uintptr) (r1 int32) {
 	bp := tls.Alloc(80)
 	defer tls.Free(80)
 	var S, cm, ov ovmap
 	var _q, _q1, _q2, _q3, c, c1, c2, cfn, cfo, g, i, i1, i10, i2, i3, i4, i5, i6, i7, i8, i9, j, k, k1, k2, k3, nc, nc1, nfn, nfo, nkeeps, nnch, noc, nout, pass, q, unresolved, v12, v15, v8 int32
 	var before, ch, ch1, cur, hdr, off, off1, par, pgsz, r, root, root1, root2, root3, root4, wroot uint32_t
-	var cp, cp1, cp2, cp3, fn, fo, keeps, nch, next, nk, nk1, nk2, nk3, oldimg, out, p1new, p1old, t1, t2, why, v2 uintptr
+	var cp, cp1, cp2, cp3, fn, fo, keeps, nch, next, nk, nk1, nk2, nk3, o, o1, oldimg, out, p1new, p1old, pg1, pg2, pi, st, t1, t2, tab, tab1, tab2, tab3, tab4, tab5, w, w1, why, x, v2 uintptr
 	var have_old, have_p1, in_fn, in_fo, s_ready, touched uint8
 	var kn int8
-	var o, o1, pg1, pg2, pi, st, tab, tab1, tab2, tab3, tab4, tab5, w, w1, x unsafe.Pointer
 	var oc [64]own_cache
 	var _ /* newr at bp+16 */ rowset
 	var _ /* oldr at bp+0 */ rowset
@@ -50296,8 +50020,8 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 	var _ /* pg at bp+44 */ uint32_t
 	var _ /* pgno at bp+36 */ uint32_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = S, _q, _q1, _q2, _q3, before, c, c1, c2, cfn, cfo, ch, ch1, cm, cp, cp1, cp2, cp3, cur, fn, fo, g, have_old, have_p1, hdr, i, i1, i10, i2, i3, i4, i5, i6, i7, i8, i9, in_fn, in_fo, j, k, k1, k2, k3, keeps, kn, nc, nc1, nch, next, nfn, nfo, nk, nk1, nk2, nk3, nkeeps, nnch, noc, nout, o, o1, oc, off, off1, oldimg, out, ov, p1new, p1old, par, pass, pg1, pg2, pgsz, pi, q, r, root, root1, root2, root3, root4, s_ready, st, t1, t2, tab, tab1, tab2, tab3, tab4, tab5, touched, unresolved, w, w1, why, wroot, x, v12, v15, v2, v8
-	st = unsafe.Pointer((*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fstore)
-	pgsz = uint32(*(*int32)(st))
+	st = (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fstore
+	pgsz = uint32((*mw_store)(unsafe.Pointer(st)).Fpgsz)
 	libc.Xmemset(tls, res, 0, uint64(24))
 	*(*rowset)(__ccgo_ptr(bp)) = rowset{}
 	*(*rowset)(__ccgo_ptr(bp + 16)) = rowset{}
@@ -50311,12 +50035,12 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 	nfo = 0
 	cfo = 0 // the freelist at the snapshot: those pages hold stale rows that are not rows
 	p1old = libc.Xmalloc(tls, uint64(pgsz))
-	have_p1 = libc.BoolUint8(p1old != 0 && oldimg != 0 && mw_rd_snap_page__ccgo_gp(tls, lane, uint32(1), p1old) != 0)
+	have_p1 = libc.BoolUint8(p1old != 0 && oldimg != 0 && Xmw_rd_snap_page(tls, lane, uint32(1), p1old) != 0)
 	if !(have_p1 != 0) || !(oldimg != 0) || !(t1 != 0) || !(t2 != 0) {
 		why = __ccgo_ts + 5782
 	}
-	if !(why != 0) && be322(tls, unsafe.Pointer(p1old+libc.UintptrFromInt32(36))) > uint32(0) {
-		if freelist_of(tls, lane, imgs, libc.BoolUint8(false1 != 0), unsafe.Pointer(p1old), unsafe.Pointer(&fo), unsafe.Pointer(&nfo), unsafe.Pointer(&cfo), oldimg) < 0 {
+	if !(why != 0) && be322(tls, p1old+uintptr(36)) > uint32(0) {
+		if freelist_of(tls, lane, imgs, libc.BoolUint8(false1 != 0), p1old, unsafe.Pointer(&fo), unsafe.Pointer(&nfo), unsafe.Pointer(&cfo), oldimg) < 0 {
 			why = __ccgo_ts + 5805
 		} else {
 			libc.Xqsort(tls, fo, uint64(nfo), uint64(4), __ccgo_fp(cmp_u321))
@@ -50330,10 +50054,10 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 		touched = libc.BoolUint8(p1new != libc.UintptrFromInt32(0))
 		i = 0
 		for {
-			if !(i < *(*int32)(unsafe.Add(lane, 8656)) && !(touched != 0) && nfo != 0) {
+			if !(i < (*mw_lane)(unsafe.Pointer(lane)).Fws_n && !(touched != 0) && nfo != 0) {
 				break
 			}
-			*(*uint32_t)(__ccgo_ptr(bp + 32)) = *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i)*4))
+			*(*uint32_t)(__ccgo_ptr(bp + 32)) = *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i)*4))
 			if libc.Xbsearch(tls, bp+32, fo, uint64(nfo), uint64(4), __ccgo_fp(cmp_u321)) != 0 {
 				touched = libc.BoolUint8(true1 != 0)
 			}
@@ -50358,7 +50082,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 			} else {
 				v2 = p1old
 			}
-			if freelist_of(tls, lane, imgs, libc.BoolUint8(true1 != 0), unsafe.Pointer(v2), unsafe.Pointer(&fn), unsafe.Pointer(&nfn), unsafe.Pointer(&cfn), oldimg) < 0 {
+			if freelist_of(tls, lane, imgs, libc.BoolUint8(true1 != 0), v2, unsafe.Pointer(&fn), unsafe.Pointer(&nfn), unsafe.Pointer(&cfn), oldimg) < 0 {
 				why = __ccgo_ts + 5805
 			} else {
 				libc.Xqsort(tls, fn, uint64(nfn), uint64(4), __ccgo_fp(cmp_u321))
@@ -50373,14 +50097,14 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 	if !(why != 0) && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 {
 		i1 = 0
 		for {
-			if !(i1 < *(*int32)(unsafe.Add(lane, 8656)) && !(why != 0)) {
+			if !(i1 < (*mw_lane)(unsafe.Pointer(lane)).Fws_n && !(why != 0)) {
 				break
 			}
-			pg1 = unsafe.Pointer(*(*uintptr)(unsafe.Add(imgs, uintptr(i1)*8)))
-			if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i1)*4)) == uint32(1) || int32(*(*uint8_t)(pg1)) != int32(0x05) && int32(*(*uint8_t)(pg1)) != int32(0x02) {
+			pg1 = *(*uintptr)(__ccgo_ptr(imgs + uintptr(i1)*8))
+			if *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i1)*4)) == uint32(1) || int32(*(*uint8_t)(__ccgo_ptr(pg1))) != int32(0x05) && int32(*(*uint8_t)(__ccgo_ptr(pg1))) != int32(0x02) {
 				goto _3
 			}
-			nc = be161(tls, unsafe.Add(pg1, 3))
+			nc = be161(tls, pg1+uintptr(3))
 			hdr = uint32(12)
 			if hdr+uint32(2)*uint32(nc) > pgsz {
 				why = __ccgo_ts + 5833
@@ -50392,15 +50116,15 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 					break
 				}
 				if c < 0 {
-					ch = be322(tls, unsafe.Add(pg1, 8))
+					ch = be322(tls, pg1+uintptr(8))
 				} else {
-					off = uint32(be161(tls, unsafe.Add(unsafe.Add(pg1, uintptr(hdr)), uintptr(int32(2)*c))))
+					off = uint32(be161(tls, pg1+uintptr(hdr)+uintptr(int32(2)*c)))
 					if off+uint32(4) > pgsz {
 						goto _4
 					}
-					ch = be322(tls, unsafe.Add(pg1, uintptr(off)))
+					ch = be322(tls, pg1+uintptr(off))
 				}
-				if !(ov_put(tls, unsafe.Pointer(&cm), ch, *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i1)*4))) != 0) {
+				if !(ov_put(tls, unsafe.Pointer(&cm), ch, *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i1)*4))) != 0) {
 					why = __ccgo_ts + 673
 					break
 				}
@@ -50426,18 +50150,18 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 			before = ov.Fn
 			i2 = 0
 			for {
-				if !(i2 < *(*int32)(unsafe.Add(lane, 8656)) && !(why != 0)) {
+				if !(i2 < (*mw_lane)(unsafe.Pointer(lane)).Fws_n && !(why != 0)) {
 					break
 				}
-				pg2 = unsafe.Pointer(*(*uintptr)(unsafe.Add(imgs, uintptr(i2)*8)))
-				if *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i2)*4)) == uint32(1) || int32(*(*uint8_t)(pg2)) != int32(0x05) {
+				pg2 = *(*uintptr)(__ccgo_ptr(imgs + uintptr(i2)*8))
+				if *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i2)*4)) == uint32(1) || int32(*(*uint8_t)(__ccgo_ptr(pg2))) != int32(0x05) {
 					goto _6
 				}
 				r = uint32(0)
-				if Xmw_cat_by_root(tls, cat, *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i2)*4))) != 0 {
-					r = *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i2)*4))
+				if Xmw_cat_by_root(tls, cat, *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i2)*4))) != 0 {
+					r = *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i2)*4))
 				} else {
-					r = ov_get(tls, unsafe.Pointer(&ov), *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i2)*4)))
+					r = ov_get(tls, unsafe.Pointer(&ov), *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i2)*4)))
 					if !(r != 0) {
 						r = uint32(0)
 						_q = 0
@@ -50445,7 +50169,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 							if !(_q < noc) {
 								break
 							}
-							if oc[_q].Fpg == *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i2)*4)) {
+							if oc[_q].Fpg == *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i2)*4)) {
 								r = oc[_q].Froot
 							}
 							goto _7
@@ -50454,12 +50178,12 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 							_q = _q + 1
 						}
 						if !(r != 0) && !(why != 0) {
-							r = old_owner(tls, lane, unsafe.Pointer(cat), *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i2)*4)), t1, t2)
+							r = old_owner(tls, lane, cat, *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i2)*4)), t1, t2)
 							if r != 0 && noc < int32(64) {
 								v8 = noc
 								noc = noc + 1
 								oc[v8] = own_cache{
-									Fpg:   *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i2)*4)),
+									Fpg:   *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i2)*4)),
 									Froot: r,
 								}
 							}
@@ -50470,7 +50194,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 					unresolved = unresolved + 1
 					goto _6
 				}
-				nc1 = be161(tls, unsafe.Add(pg2, 3))
+				nc1 = be161(tls, pg2+uintptr(3))
 				if uint32(12)+uint32(2)*uint32(nc1) > pgsz {
 					why = __ccgo_ts + 5833
 					break
@@ -50481,13 +50205,13 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 						break
 					}
 					if c1 < 0 {
-						ch1 = be322(tls, unsafe.Add(pg2, 8))
+						ch1 = be322(tls, pg2+uintptr(8))
 					} else {
-						off1 = uint32(be161(tls, unsafe.Add(unsafe.Add(pg2, 12), uintptr(int32(2)*c1))))
+						off1 = uint32(be161(tls, pg2+uintptr(12)+uintptr(int32(2)*c1)))
 						if off1+uint32(4) > pgsz {
 							goto _9
 						}
-						ch1 = be322(tls, unsafe.Add(pg2, uintptr(off1)))
+						ch1 = be322(tls, pg2+uintptr(off1))
 					}
 					if !(ov_put(tls, unsafe.Pointer(&ov), ch1, r) != 0) {
 						why = __ccgo_ts + 673
@@ -50514,11 +50238,11 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 	}
 	i3 = 0
 	for {
-		if !(i3 < *(*int32)(unsafe.Add(lane, 8656)) && !(why != 0)) {
+		if !(i3 < (*mw_lane)(unsafe.Pointer(lane)).Fws_n && !(why != 0)) {
 			break
 		}
-		*(*uint32_t)(__ccgo_ptr(bp + 36)) = *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i3)*4))
-		kn = page_kind(tls, unsafe.Pointer(*(*uintptr)(unsafe.Add(imgs, uintptr(i3)*8))), *(*uint32_t)(__ccgo_ptr(bp + 36)))
+		*(*uint32_t)(__ccgo_ptr(bp + 36)) = *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i3)*4))
+		kn = page_kind(tls, *(*uintptr)(__ccgo_ptr(imgs + uintptr(i3)*8)), *(*uint32_t)(__ccgo_ptr(bp + 36)))
 		if int32(kn) == int32('S') || int32(kn) == int32('T') {
 			goto _10
 		}
@@ -50546,7 +50270,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 						_q1 = _q1 + 1
 					}
 					if !(root != 0) && !(why != 0) {
-						root = old_owner(tls, lane, unsafe.Pointer(cat), *(*uint32_t)(__ccgo_ptr(bp + 36)), t1, t2)
+						root = old_owner(tls, lane, cat, *(*uint32_t)(__ccgo_ptr(bp + 36)), t1, t2)
 						if root != 0 && noc < int32(64) {
 							v8 = noc
 							noc = noc + 1
@@ -50562,12 +50286,12 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 				why = __ccgo_ts + 5866
 				break
 			}
-			tab = unsafe.Pointer(Xmw_cat_by_root(tls, cat, root))
-			if !(tab != nil) || !(*(*uint8)(unsafe.Add(tab, 16)) != 0) {
+			tab = Xmw_cat_by_root(tls, cat, root)
+			if !(tab != 0) || !((*mw_tab)(unsafe.Pointer(tab)).Fok != 0) {
 				why = __ccgo_ts + 5930
 				break
 			}
-			if rows_of(tls, lane, imgs, libc.BoolUint8(true1 != 0), *(*uintptr)(unsafe.Add(imgs, uintptr(i3)*8)), pgsz, bp+16, root, cat) < 0 {
+			if rows_of(tls, lane, imgs, libc.BoolUint8(true1 != 0), *(*uintptr)(__ccgo_ptr(imgs + uintptr(i3)*8)), pgsz, bp+16, root, cat) < 0 {
 				why = __ccgo_ts + 5974
 				break
 			}
@@ -50575,7 +50299,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 		if int32(kn) == int32('I') && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 && !(in_fn != 0) { // a page of a WITHOUT ROWID table, or of an index
 			if !(why != 0) && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 && !(s_ready != 0) {
 				s_ready = libc.BoolUint8(true1 != 0)
-				if s_build(tls, lane, unsafe.Pointer(cat), unsafe.Pointer(&S), t1) < 0 {
+				if s_build(tls, lane, cat, unsafe.Pointer(&S), t1) < 0 {
 					why = __ccgo_ts + 6002
 				}
 			}
@@ -50598,8 +50322,8 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 					root1 = ov_get(tls, unsafe.Pointer(&S), cur)
 					break
 				}
-				pi = unsafe.Pointer(ws_image(tls, lane, imgs, par))
-				if !(pi != nil) || int32(*(*uint8_t)(pi)) != int32(0x02) {
+				pi = ws_image(tls, lane, imgs, par)
+				if !(pi != 0) || int32(*(*uint8_t)(__ccgo_ptr(pi))) != int32(0x02) {
 					break
 				}
 				cur = par
@@ -50609,12 +50333,12 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 				g = g + 1
 			}
 			if root1 != 0 {
-				tab1 = unsafe.Pointer(Xmw_cat_by_root(tls, cat, root1))
-				if !(tab1 != nil) || !(*(*uint8)(unsafe.Add(tab1, 16)) != 0) {
+				tab1 = Xmw_cat_by_root(tls, cat, root1)
+				if !(tab1 != 0) || !((*mw_tab)(unsafe.Pointer(tab1)).Fok != 0) {
 					why = __ccgo_ts + 5930
 					break
 				}
-				if rows_of_index(tls, lane, imgs, libc.BoolUint8(true1 != 0), *(*uintptr)(unsafe.Add(imgs, uintptr(i3)*8)), pgsz, bp+16, root1, cat) < 0 {
+				if rows_of_index(tls, lane, imgs, libc.BoolUint8(true1 != 0), *(*uintptr)(__ccgo_ptr(imgs + uintptr(i3)*8)), pgsz, bp+16, root1, cat) < 0 {
 					why = __ccgo_ts + 6057
 					break
 				}
@@ -50622,13 +50346,13 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 		}
 		// the same page as the snapshot had it (a page that did not exist yet has no old rows)
 		have_old = libc.BoolUint8(false1 != 0)
-		if *(*uint32_t)(__ccgo_ptr(bp + 36)) <= *(*uint32_t)(unsafe.Add(lane, 216)) && mw_rd_snap_page__ccgo_gp(tls, lane, *(*uint32_t)(__ccgo_ptr(bp + 36)), oldimg) != 0 {
+		if *(*uint32_t)(__ccgo_ptr(bp + 36)) <= (*mw_lane)(unsafe.Pointer(lane)).Fdsz_val && Xmw_rd_snap_page(tls, lane, *(*uint32_t)(__ccgo_ptr(bp + 36)), oldimg) != 0 {
 			have_old = libc.BoolUint8(true1 != 0)
 		}
-		if have_old != 0 && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 && int32(page_kind(tls, unsafe.Pointer(oldimg), *(*uint32_t)(__ccgo_ptr(bp + 36)))) == int32('I') && !(in_fo != 0) {
+		if have_old != 0 && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 && int32(page_kind(tls, oldimg, *(*uint32_t)(__ccgo_ptr(bp + 36)))) == int32('I') && !(in_fo != 0) {
 			if !(why != 0) && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 && !(s_ready != 0) {
 				s_ready = libc.BoolUint8(true1 != 0)
-				if s_build(tls, lane, unsafe.Pointer(cat), unsafe.Pointer(&S), t1) < 0 {
+				if s_build(tls, lane, cat, unsafe.Pointer(&S), t1) < 0 {
 					why = __ccgo_ts + 6002
 				}
 			}
@@ -50637,8 +50361,8 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 			}
 			root2 = ov_get(tls, unsafe.Pointer(&S), *(*uint32_t)(__ccgo_ptr(bp + 36)))
 			if root2 != 0 {
-				tab2 = unsafe.Pointer(Xmw_cat_by_root(tls, cat, root2))
-				if !(tab2 != nil) || !(*(*uint8)(unsafe.Add(tab2, 16)) != 0) {
+				tab2 = Xmw_cat_by_root(tls, cat, root2)
+				if !(tab2 != 0) || !((*mw_tab)(unsafe.Pointer(tab2)).Fok != 0) {
 					why = __ccgo_ts + 5930
 					break
 				}
@@ -50664,7 +50388,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 				}
 			}
 		}
-		if have_old != 0 && int32(page_kind(tls, unsafe.Pointer(oldimg), *(*uint32_t)(__ccgo_ptr(bp + 36)))) == int32('L') && !(in_fo != 0) {
+		if have_old != 0 && int32(page_kind(tls, oldimg, *(*uint32_t)(__ccgo_ptr(bp + 36)))) == int32('L') && !(in_fo != 0) {
 			root3 = uint32(0)
 			_q2 = 0
 			for {
@@ -50680,7 +50404,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 				_q2 = _q2 + 1
 			}
 			if !(root3 != 0) && !(why != 0) {
-				root3 = old_owner(tls, lane, unsafe.Pointer(cat), *(*uint32_t)(__ccgo_ptr(bp + 36)), t1, t2)
+				root3 = old_owner(tls, lane, cat, *(*uint32_t)(__ccgo_ptr(bp + 36)), t1, t2)
 				if root3 != 0 && noc < int32(64) {
 					v8 = noc
 					noc = noc + 1
@@ -50694,8 +50418,8 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 				why = __ccgo_ts + 5866
 				break
 			}
-			tab3 = unsafe.Pointer(Xmw_cat_by_root(tls, cat, root3))
-			if !(tab3 != nil) || !(*(*uint8)(unsafe.Add(tab3, 16)) != 0) {
+			tab3 = Xmw_cat_by_root(tls, cat, root3)
+			if !(tab3 != 0) || !((*mw_tab)(unsafe.Pointer(tab3)).Fok != 0) {
 				why = __ccgo_ts + 5930
 				break
 			}
@@ -50738,13 +50462,13 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 		if ws_image(tls, lane, imgs, *(*uint32_t)(__ccgo_ptr(bp + 40))) != 0 {
 			goto _20
 		} // rewritten: handled in the loop above
-		if !(mw_rd_snap_page__ccgo_gp(tls, lane, *(*uint32_t)(__ccgo_ptr(bp + 40)), oldimg) != 0) {
+		if !(Xmw_rd_snap_page(tls, lane, *(*uint32_t)(__ccgo_ptr(bp + 40)), oldimg) != 0) {
 			goto _20
 		}
-		if int32(page_kind(tls, unsafe.Pointer(oldimg), *(*uint32_t)(__ccgo_ptr(bp + 40)))) == int32('I') && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 {
+		if int32(page_kind(tls, oldimg, *(*uint32_t)(__ccgo_ptr(bp + 40)))) == int32('I') && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 {
 			if !(why != 0) && (*mw_cat)(unsafe.Pointer(cat)).Fhas_wr != 0 && !(s_ready != 0) {
 				s_ready = libc.BoolUint8(true1 != 0)
-				if s_build(tls, lane, unsafe.Pointer(cat), unsafe.Pointer(&S), t1) < 0 {
+				if s_build(tls, lane, cat, unsafe.Pointer(&S), t1) < 0 {
 					why = __ccgo_ts + 6002
 				}
 			}
@@ -50753,8 +50477,8 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 			}
 			wroot = ov_get(tls, unsafe.Pointer(&S), *(*uint32_t)(__ccgo_ptr(bp + 40)))
 			if wroot != 0 {
-				tab4 = unsafe.Pointer(Xmw_cat_by_root(tls, cat, wroot))
-				if !(tab4 != nil) || !(*(*uint8)(unsafe.Add(tab4, 16)) != 0) {
+				tab4 = Xmw_cat_by_root(tls, cat, wroot)
+				if !(tab4 != 0) || !((*mw_tab)(unsafe.Pointer(tab4)).Fok != 0) {
 					why = __ccgo_ts + 5930
 					break
 				}
@@ -50781,7 +50505,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 			}
 			goto _20
 		}
-		if int32(page_kind(tls, unsafe.Pointer(oldimg), *(*uint32_t)(__ccgo_ptr(bp + 40)))) != int32('L') {
+		if int32(page_kind(tls, oldimg, *(*uint32_t)(__ccgo_ptr(bp + 40)))) != int32('L') {
 			goto _20
 		}
 		root4 = uint32(0)
@@ -50799,7 +50523,7 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 			_q3 = _q3 + 1
 		}
 		if !(root4 != 0) && !(why != 0) {
-			root4 = old_owner(tls, lane, unsafe.Pointer(cat), *(*uint32_t)(__ccgo_ptr(bp + 40)), t1, t2)
+			root4 = old_owner(tls, lane, cat, *(*uint32_t)(__ccgo_ptr(bp + 40)), t1, t2)
 			if root4 != 0 && noc < int32(64) {
 				v8 = noc
 				noc = noc + 1
@@ -50813,8 +50537,8 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 			why = __ccgo_ts + 6105
 			break
 		}
-		tab5 = unsafe.Pointer(Xmw_cat_by_root(tls, cat, root4))
-		if !(tab5 != nil) || !(*(*uint8)(unsafe.Add(tab5, 16)) != 0) {
+		tab5 = Xmw_cat_by_root(tls, cat, root4)
+		if !(tab5 != 0) || !((*mw_tab)(unsafe.Pointer(tab5)).Fok != 0) {
 			why = __ccgo_ts + 5930
 			break
 		}
@@ -50879,11 +50603,11 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 		libc.Xqsort(tls, nch, uint64(nnch), uint64(4), __ccgo_fp(cmp_u321))
 		i4 = 0
 		for {
-			if !(i4 < *(*int32)(unsafe.Add(lane, 8656)) && !(why != 0)) {
+			if !(i4 < (*mw_lane)(unsafe.Pointer(lane)).Fws_n && !(why != 0)) {
 				break
 			}
-			*(*uint32_t)(__ccgo_ptr(bp + 44)) = *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i4)*4))
-			if *(*uint32_t)(__ccgo_ptr(bp + 44)) == uint32(1) || int32(page_kind(tls, unsafe.Pointer(*(*uintptr)(unsafe.Add(imgs, uintptr(i4)*8))), *(*uint32_t)(__ccgo_ptr(bp + 44)))) != int32('O') {
+			*(*uint32_t)(__ccgo_ptr(bp + 44)) = *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i4)*4))
+			if *(*uint32_t)(__ccgo_ptr(bp + 44)) == uint32(1) || int32(page_kind(tls, *(*uintptr)(__ccgo_ptr(imgs + uintptr(i4)*8)), *(*uint32_t)(__ccgo_ptr(bp + 44)))) != int32('O') {
 				goto _30
 			}
 			if nfn != 0 && libc.Xbsearch(tls, bp+44, fn, uint64(nfn), uint64(4), __ccgo_fp(cmp_u321)) != 0 || nfo != 0 && libc.Xbsearch(tls, bp+44, fo, uint64(nfo), uint64(4), __ccgo_fp(cmp_u321)) != 0 {
@@ -50960,10 +50684,10 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 		libc.Xfprintf(tls, libc.X__acrt_iob_func(tls, uint32(2)), __ccgo_ts+6241, 0)
 		i7 = 0
 		for {
-			if !(i7 < *(*int32)(unsafe.Add(lane, 8656))) {
+			if !(i7 < (*mw_lane)(unsafe.Pointer(lane)).Fws_n) {
 				break
 			}
-			libc.Xfprintf(tls, libc.X__acrt_iob_func(tls, uint32(2)), __ccgo_ts+6253, libc.VaList(bp+56, *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i7)*4)), int32(page_kind(tls, unsafe.Pointer(*(*uintptr)(unsafe.Add(imgs, uintptr(i7)*8))), *(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(lane, 8648)) + uintptr(i7)*4))))))
+			libc.Xfprintf(tls, libc.X__acrt_iob_func(tls, uint32(2)), __ccgo_ts+6253, libc.VaList(bp+56, *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i7)*4)), int32(page_kind(tls, *(*uintptr)(__ccgo_ptr(imgs + uintptr(i7)*8)), *(*uint32_t)(__ccgo_ptr((*mw_lane)(unsafe.Pointer(lane)).Fws_pgnos + uintptr(i7)*4))))))
 			goto _34
 		_34:
 			;
@@ -51011,53 +50735,53 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 			if j >= (*(*rowset)(__ccgo_ptr(bp + 16))).Fn {
 				v12 = -int32(1)
 			} else {
-				v12 = row_cmp__ccgo_gp(tls, unsafe.Pointer((*(*rowset)(__ccgo_ptr(bp))).Fa+uintptr(i10)*80), unsafe.Pointer((*(*rowset)(__ccgo_ptr(bp + 16))).Fa+uintptr(j)*80))
+				v12 = row_cmp(tls, (*(*rowset)(__ccgo_ptr(bp))).Fa+uintptr(i10)*80, (*(*rowset)(__ccgo_ptr(bp + 16))).Fa+uintptr(j)*80)
 			}
 			v8 = v12
 		}
 		c2 = v8
-		x = unsafe.Pointer(out + uintptr(nout)*56)
+		x = out + uintptr(nout)*56
 		if c2 < 0 {
 			v15 = i10
 			i10 = i10 + 1
-			o = unsafe.Pointer((*(*rowset)(__ccgo_ptr(bp))).Fa + uintptr(v15)*80)
-			*(*int32)(x) = int32(3)
-			*(*uintptr)(unsafe.Add(x, 8)) = *(*uintptr)(unsafe.Add(o, 8))
-			*(*int64_t)(unsafe.Add(x, 16)) = *(*int64_t)(unsafe.Add(o, 16))
-			*(*uintptr)(unsafe.Add(x, 24)) = dup_bytes(tls, *(*uintptr)(unsafe.Add(o, 24)), *(*uint32_t)(unsafe.Add(o, 32)))
-			*(*uint32_t)(unsafe.Add(x, 32)) = *(*uint32_t)(unsafe.Add(o, 32))
+			o = (*(*rowset)(__ccgo_ptr(bp))).Fa + uintptr(v15)*80
+			(*mw_chg)(unsafe.Pointer(x)).Fkind = int32(3)
+			(*mw_chg)(unsafe.Pointer(x)).Ftab = (*rd_row)(unsafe.Pointer(o)).Ftab
+			(*mw_chg)(unsafe.Pointer(x)).Frowid = (*rd_row)(unsafe.Pointer(o)).Frowid
+			(*mw_chg)(unsafe.Pointer(x)).Fold_rec = dup_bytes(tls, (*rd_row)(unsafe.Pointer(o)).Frec, (*rd_row)(unsafe.Pointer(o)).Freclen)
+			(*mw_chg)(unsafe.Pointer(x)).Fold_len = (*rd_row)(unsafe.Pointer(o)).Freclen
 			nout = nout + 1
 		} else {
 			if c2 > 0 {
 				v8 = j
 				j = j + 1
-				w = unsafe.Pointer((*(*rowset)(__ccgo_ptr(bp + 16))).Fa + uintptr(v8)*80)
-				*(*int32)(x) = int32(1)
-				*(*uintptr)(unsafe.Add(x, 8)) = *(*uintptr)(unsafe.Add(w, 8))
-				*(*int64_t)(unsafe.Add(x, 16)) = *(*int64_t)(unsafe.Add(w, 16))
-				*(*uintptr)(unsafe.Add(x, 40)) = dup_bytes(tls, *(*uintptr)(unsafe.Add(w, 24)), *(*uint32_t)(unsafe.Add(w, 32)))
-				*(*uint32_t)(unsafe.Add(x, 48)) = *(*uint32_t)(unsafe.Add(w, 32))
+				w = (*(*rowset)(__ccgo_ptr(bp + 16))).Fa + uintptr(v8)*80
+				(*mw_chg)(unsafe.Pointer(x)).Fkind = int32(1)
+				(*mw_chg)(unsafe.Pointer(x)).Ftab = (*rd_row)(unsafe.Pointer(w)).Ftab
+				(*mw_chg)(unsafe.Pointer(x)).Frowid = (*rd_row)(unsafe.Pointer(w)).Frowid
+				(*mw_chg)(unsafe.Pointer(x)).Fnew_rec = dup_bytes(tls, (*rd_row)(unsafe.Pointer(w)).Frec, (*rd_row)(unsafe.Pointer(w)).Freclen)
+				(*mw_chg)(unsafe.Pointer(x)).Fnew_len = (*rd_row)(unsafe.Pointer(w)).Freclen
 				nout = nout + 1
 			} else {
 				v8 = i10
 				i10 = i10 + 1
-				o1 = unsafe.Pointer((*(*rowset)(__ccgo_ptr(bp))).Fa + uintptr(v8)*80)
+				o1 = (*(*rowset)(__ccgo_ptr(bp))).Fa + uintptr(v8)*80
 				v12 = j
 				j = j + 1
-				w1 = unsafe.Pointer((*(*rowset)(__ccgo_ptr(bp + 16))).Fa + uintptr(v12)*80)
-				if *(*uint32_t)(unsafe.Add(o1, 32)) != *(*uint32_t)(unsafe.Add(w1, 32)) || libc.Xmemcmp(tls, *(*uintptr)(unsafe.Add(o1, 24)), *(*uintptr)(unsafe.Add(w1, 24)), uint64(*(*uint32_t)(unsafe.Add(o1, 32)))) != 0 {
-					*(*int32)(x) = int32(2)
-					*(*uintptr)(unsafe.Add(x, 8)) = *(*uintptr)(unsafe.Add(w1, 8))
-					*(*int64_t)(unsafe.Add(x, 16)) = *(*int64_t)(unsafe.Add(w1, 16))
-					*(*uintptr)(unsafe.Add(x, 24)) = dup_bytes(tls, *(*uintptr)(unsafe.Add(o1, 24)), *(*uint32_t)(unsafe.Add(o1, 32)))
-					*(*uint32_t)(unsafe.Add(x, 32)) = *(*uint32_t)(unsafe.Add(o1, 32))
-					*(*uintptr)(unsafe.Add(x, 40)) = dup_bytes(tls, *(*uintptr)(unsafe.Add(w1, 24)), *(*uint32_t)(unsafe.Add(w1, 32)))
-					*(*uint32_t)(unsafe.Add(x, 48)) = *(*uint32_t)(unsafe.Add(w1, 32))
+				w1 = (*(*rowset)(__ccgo_ptr(bp + 16))).Fa + uintptr(v12)*80
+				if (*rd_row)(unsafe.Pointer(o1)).Freclen != (*rd_row)(unsafe.Pointer(w1)).Freclen || libc.Xmemcmp(tls, (*rd_row)(unsafe.Pointer(o1)).Frec, (*rd_row)(unsafe.Pointer(w1)).Frec, uint64((*rd_row)(unsafe.Pointer(o1)).Freclen)) != 0 {
+					(*mw_chg)(unsafe.Pointer(x)).Fkind = int32(2)
+					(*mw_chg)(unsafe.Pointer(x)).Ftab = (*rd_row)(unsafe.Pointer(w1)).Ftab
+					(*mw_chg)(unsafe.Pointer(x)).Frowid = (*rd_row)(unsafe.Pointer(w1)).Frowid
+					(*mw_chg)(unsafe.Pointer(x)).Fold_rec = dup_bytes(tls, (*rd_row)(unsafe.Pointer(o1)).Frec, (*rd_row)(unsafe.Pointer(o1)).Freclen)
+					(*mw_chg)(unsafe.Pointer(x)).Fold_len = (*rd_row)(unsafe.Pointer(o1)).Freclen
+					(*mw_chg)(unsafe.Pointer(x)).Fnew_rec = dup_bytes(tls, (*rd_row)(unsafe.Pointer(w1)).Frec, (*rd_row)(unsafe.Pointer(w1)).Freclen)
+					(*mw_chg)(unsafe.Pointer(x)).Fnew_len = (*rd_row)(unsafe.Pointer(w1)).Freclen
 					nout = nout + 1
 				}
 			}
 		}
-		if *(*uint32_t)(unsafe.Add(x, 32)) != 0 && !(*(*uintptr)(unsafe.Add(x, 24)) != 0) || *(*uint32_t)(unsafe.Add(x, 48)) != 0 && !(*(*uintptr)(unsafe.Add(x, 40)) != 0) {
+		if (*mw_chg)(unsafe.Pointer(x)).Fold_len != 0 && !((*mw_chg)(unsafe.Pointer(x)).Fold_rec != 0) || (*mw_chg)(unsafe.Pointer(x)).Fnew_len != 0 && !((*mw_chg)(unsafe.Pointer(x)).Fnew_rec != 0) {
 			(*mw_rd_result)(unsafe.Pointer(res)).Funsupported = __ccgo_ts + 673
 			break
 		}
@@ -51084,10 +50808,6 @@ func mw_rowdiff_compute__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, imgs unsafe
 	}
 	libc.Xfree(tls, keeps)
 	return 0
-}
-
-func Xmw_rowdiff_compute(tls *libc.TLS, lane uintptr, imgs uintptr, cat uintptr, res uintptr) int32 {
-	return mw_rowdiff_compute__ccgo_gp(tls, unsafe.Pointer(lane), unsafe.Pointer(imgs), cat, res)
 }
 
 func Xmw_rd_result_free(tls *libc.TLS, r uintptr) {
@@ -51397,17 +51117,17 @@ func pread_all1(tls *libc.TLS, fd1 int32, buf uintptr, n1 size_t, off1 off_t) (r
 	return SQLITE_OK
 }
 
-func seg_path(tls *libc.TLS, sl unsafe.Pointer, seg uint32_t, buf uintptr, n size_t) {
+func seg_path(tls *libc.TLS, sl uintptr, seg uint32_t, buf uintptr, n size_t) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
-	libc.X__builtin_snprintf(tls, buf, n, __ccgo_ts+6296, libc.VaList(bp+8, *(*uintptr)(sl), seg))
+	libc.X__builtin_snprintf(tls, buf, n, __ccgo_ts+6296, libc.VaList(bp+8, (*mw_seglog)(unsafe.Pointer(sl)).Fprefix, seg))
 }
 
-func rec_size(tls *libc.TLS, sl unsafe.Pointer, n int32, ext_len uint32_t) (r uint64_t) {
-	return uint64(REC_HDR_SIZE) + uint64(n)*(uint64(4)+uint64(*(*uint32_t)(unsafe.Add(sl, 8)))) + uint64(ext_len)
+func rec_size(tls *libc.TLS, sl uintptr, n int32, ext_len uint32_t) (r uint64_t) {
+	return uint64(REC_HDR_SIZE) + uint64(n)*(uint64(4)+uint64((*mw_seglog)(unsafe.Pointer(sl)).Fpgsz)) + uint64(ext_len)
 }
 
-func write_hdr(tls *libc.TLS, sl unsafe.Pointer, fd int32, base uint64_t) (r int32) {
+func write_hdr(tls *libc.TLS, sl uintptr, fd int32, base uint64_t) (r int32) {
 	bp := tls.Alloc(64)
 	defer tls.Free(64)
 	var _ /* h at bp+0 */ seg_hdr
@@ -51415,9 +51135,9 @@ func write_hdr(tls *libc.TLS, sl unsafe.Pointer, fd int32, base uint64_t) (r int
 	libc.Xmemcpy(tls, bp, __ccgo_ts+2480, uint64(8))
 	(*(*seg_hdr)(__ccgo_ptr(bp))).Fversion = uint32(1)
 	(*(*seg_hdr)(__ccgo_ptr(bp))).Ffeatures = 0
-	(*(*seg_hdr)(__ccgo_ptr(bp))).Fpgsz = *(*uint32_t)(unsafe.Add(sl, 8))
+	(*(*seg_hdr)(__ccgo_ptr(bp))).Fpgsz = (*mw_seglog)(unsafe.Pointer(sl)).Fpgsz
 	(*(*seg_hdr)(__ccgo_ptr(bp))).Fbase_epoch = base
-	(*(*seg_hdr)(__ccgo_ptr(bp))).Fsalt = *(*uint64_t)(unsafe.Add(sl, 16))
+	(*(*seg_hdr)(__ccgo_ptr(bp))).Fsalt = (*mw_seglog)(unsafe.Pointer(sl)).Fsalt
 	(*(*seg_hdr)(__ccgo_ptr(bp))).Fcksum = hdr_cksum1(tls, __ccgo_ptr(bp))
 	return pwrite_all1(tls, fd, bp, uint64(64), 0)
 }
@@ -51561,7 +51281,7 @@ func map_acquire_why(tls *libc.TLS, sl uintptr, seg uint32_t, why unsafe.Pointer
 				} // the slot's segment is still being read
 				map_drop(tls, m)
 			}
-			seg_path(tls, unsafe.Pointer(sl), seg, bp+44, uint64(600))
+			seg_path(tls, sl, seg, bp+44, uint64(600))
 			fd1 = Xmw_win_open(tls, bp+44, int32(_O_RDWR5), 0)
 			if fd1 < 0 {
 				e1 = *(*int32)(__ccgo_ptr(libc.X_errno(tls)))
@@ -51659,9 +51379,8 @@ func map_release(tls *libc.TLS, m uintptr) {
 func sync_dir_of1(tls *libc.TLS, path uintptr) {
 	bp := tls.Alloc(720)
 	defer tls.Free(720)
-	var a, b, v1, v2, v4 uintptr
+	var a, b, sl, v1, v2, v4 uintptr
 	var fd1 int32
-	var sl unsafe.Pointer
 	var _ /* dir at bp+0 */ [700]int8
 	_, _, _, _, _, _, _ = a, b, fd1, sl, v1, v2, v4
 	libc.X__builtin_snprintf(tls, bp, uint64(700), __ccgo_ts+783, libc.VaList(bp+712, path))
@@ -51676,12 +51395,12 @@ func sync_dir_of1(tls *libc.TLS, path uintptr) {
 	v2 = v4
 	goto _3
 _3:
-	sl = unsafe.Pointer(v2)
-	if sl != nil {
-		if uintptr(sl) == bp {
-			*(*int8)(unsafe.Add(sl, 1)) = 0
+	sl = v2
+	if sl != 0 {
+		if sl == bp {
+			*(*int8)(__ccgo_ptr(sl + 1)) = 0
 		} else {
-			*(*int8)(sl) = 0
+			*(*int8)(__ccgo_ptr(sl)) = 0
 		}
 	} else {
 		libc.X__builtin_snprintf(tls, bp, uint64(700), __ccgo_ts+2478, 0)
@@ -51696,7 +51415,7 @@ _3:
 	}
 }
 
-func seg_create(tls *libc.TLS, sl unsafe.Pointer, seg uint32_t, size uint64_t, base uint64_t, tmp uint8, fill uint8) (r int32) {
+func seg_create(tls *libc.TLS, sl uintptr, seg uint32_t, size uint64_t, base uint64_t, tmp uint8, fill uint8) (r int32) {
 	bp := tls.Alloc(640)
 	defer tls.Free(640)
 	var __atomic_load_ptr, z uintptr
@@ -51711,7 +51430,7 @@ func seg_create(tls *libc.TLS, sl unsafe.Pointer, seg uint32_t, size uint64_t, b
 	if tmp != 0 {
 		libc.Xstrncat(tls, bp+4, __ccgo_ts+6301, uint64(620)-libc.Xstrlen(tls, bp+4)-uint64(1))
 	}
-	fd1 = Xmw_win_open(tls, bp+4, libc.Int32FromInt32(_O_RDWR5)|libc.Int32FromInt32(_O_CREAT3)|libc.Int32FromInt32(_O_TRUNC5)|libc.Int32FromInt32(O_NOFOLLOW), libc.VaList(bp+632, int32(*(*mode_t)(unsafe.Add(sl, 32)))))
+	fd1 = Xmw_win_open(tls, bp+4, libc.Int32FromInt32(_O_RDWR5)|libc.Int32FromInt32(_O_CREAT3)|libc.Int32FromInt32(_O_TRUNC5)|libc.Int32FromInt32(O_NOFOLLOW), libc.VaList(bp+632, int32((*mw_seglog)(unsafe.Pointer(sl)).Fmode)))
 	if fd1 < 0 {
 		return int32(SQLITE_CANTOPEN)
 	}
@@ -51787,10 +51506,10 @@ func seg_create(tls *libc.TLS, sl unsafe.Pointer, seg uint32_t, size uint64_t, b
 	return rc
 }
 
-func seg_size_for(tls *libc.TLS, sl unsafe.Pointer, need uint64_t) (r uint64_t) {
+func seg_size_for(tls *libc.TLS, sl uintptr, need uint64_t) (r uint64_t) {
 	var s uint64_t
 	_ = s
-	s = *(*uint64_t)(unsafe.Add(sl, 24))
+	s = (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes
 	if uint64(MW_SEG_HDR)+need > s {
 		s = (uint64(MW_SEG_HDR) + need + uint64(libc.Uint32FromUint32(1)<<libc.Int32FromInt32(20)) - uint64(1)) & ^(uint64(libc.Uint32FromUint32(1)<<libc.Int32FromInt32(20)) - libc.Uint64FromInt32(1))
 	}
@@ -51820,12 +51539,12 @@ type segid = struct {
 	Fid uint32_t
 }
 
-func cmp_segid__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int32) {
+func cmp_segid(tls *libc.TLS, a uintptr, b uintptr) (r int32) {
 	var x, y uint32_t
 	var v1 int32
 	_, _, _ = x, y, v1
-	x = *(*uint32_t)(a)
-	y = *(*uint32_t)(b)
+	x = (*segid)(unsafe.Pointer(a)).Fid
+	y = (*segid)(unsafe.Pointer(b)).Fid
 	if x < y {
 		v1 = -int32(1)
 	} else {
@@ -51834,14 +51553,10 @@ func cmp_segid__ccgo_gp(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r in
 	return v1
 }
 
-func cmp_segid(tls *libc.TLS, a uintptr, b uintptr) int32 {
-	return cmp_segid__ccgo_gp(tls, unsafe.Pointer(a), unsafe.Pointer(b))
-}
-
 // C documentation
 //
 //	// Lists the existing segment ids (ascending) and removes "*.new" leftovers.
-func list_segments(tls *libc.TLS, sl unsafe.Pointer, dbpath uintptr, out unsafe.Pointer, nout unsafe.Pointer, clean uint8) (r int32) {
+func list_segments(tls *libc.TLS, sl uintptr, dbpath uintptr, out unsafe.Pointer, nout unsafe.Pointer, clean uint8) (r int32) {
 	bp := tls.Alloc(2160)
 	defer tls.Free(2160)
 	var a, b, d, e, nv, s, slash, v, v1, v2, v4 uintptr
@@ -51944,7 +51659,7 @@ _3:
 
 type __ccgo_fp__Xmw_seglog_open_1 = func(*libc.TLS, uintptr, uint64, uint32, int32, uintptr, uintptr, uintptr, uint32, uint64) int32
 
-func mw_seglog_open__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, __ccgo_fp_fn mw_seglog_replay_fn, ctx uintptr, base_out unsafe.Pointer, last_epoch_out unsafe.Pointer) (r int32) {
+func Xmw_seglog_open(tls *libc.TLS, db uintptr, __ccgo_fp_fn mw_seglog_replay_fn, ctx uintptr, base_out uintptr, last_epoch_out uintptr) (r int32) {
 	bp := tls.Alloc(4176)
 	defer tls.Free(4176)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, __atomic_store_ptr6, __atomic_store_ptr7, buf, ids, locs, nb, nl, np, pg, sh, sl, v1 uintptr
@@ -51986,14 +51701,14 @@ func mw_seglog_open__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, __ccgo_fp_fn mw_s
 	if !(sl != 0) {
 		return int32(SQLITE_NOMEM)
 	}
-	pl = libc.Xstrlen(tls, *(*uintptr)(db)) + uint64(8)
+	pl = libc.Xstrlen(tls, (*mw_db)(unsafe.Pointer(db)).Fpath) + uint64(8)
 	(*mw_seglog)(unsafe.Pointer(sl)).Fprefix = libc.Xmalloc(tls, pl)
 	if !((*mw_seglog)(unsafe.Pointer(sl)).Fprefix != 0) {
 		libc.Xfree(tls, sl)
 		return int32(SQLITE_NOMEM)
 	}
-	libc.X__builtin_snprintf(tls, (*mw_seglog)(unsafe.Pointer(sl)).Fprefix, pl, __ccgo_ts+6316, libc.VaList(bp+4160, *(*uintptr)(db)))
-	v1 = *(*uintptr)(db)
+	libc.X__builtin_snprintf(tls, (*mw_seglog)(unsafe.Pointer(sl)).Fprefix, pl, __ccgo_ts+6316, libc.VaList(bp+4160, (*mw_db)(unsafe.Pointer(db)).Fpath))
+	v1 = (*mw_db)(unsafe.Pointer(db)).Fpath
 	if v1 != 0 && mw_win_stat(tls, v1, bp+8) == 0 {
 		v4 = int32(uint16(int32((*(*stat)(__ccgo_ptr(bp + 8))).Fst_mode) & libc.Int32FromInt32(0666)))
 	} else {
@@ -52003,9 +51718,9 @@ func mw_seglog_open__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, __ccgo_fp_fn mw_s
 	goto _3
 _3:
 	(*mw_seglog)(unsafe.Pointer(sl)).Fmode = v2
-	(*mw_seglog)(unsafe.Pointer(sl)).Fpgsz = uint32((*mw_store)(unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 40)))).Fpgsz)
+	(*mw_seglog)(unsafe.Pointer(sl)).Fpgsz = uint32((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fstore)).Fpgsz)
 	(*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes = env_seg_bytes(tls)
-	(*mw_seglog)(unsafe.Pointer(sl)).Fshm = *(*uintptr)(unsafe.Add(db, 2936))
+	(*mw_seglog)(unsafe.Pointer(sl)).Fshm = (*mw_db)(unsafe.Pointer(db)).Fshm
 	(*mw_seglog)(unsafe.Pointer(sl)).Fzeros = libc.Xcalloc(tls, uint64(1), uint64(libc.Uint32FromUint32(1)<<libc.Int32FromInt32(20)))
 	if !((*mw_seglog)(unsafe.Pointer(sl)).Fzeros != 0) {
 		libc.Xfree(tls, (*mw_seglog)(unsafe.Pointer(sl)).Fprefix)
@@ -52024,11 +51739,11 @@ _3:
 		;
 		i = i + 1
 	}
-	*(*uintptr)(unsafe.Add(db, 2880)) = sl
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	(*mw_db)(unsafe.Pointer(db)).Fsl = sl
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	base = uint64(1)
 	last = uint64(1)
-	if !(*(*uint8)(unsafe.Add(db, 2904)) != 0) { // attach: the first opener has recovered everything
+	if !((*mw_db)(unsafe.Pointer(db)).Fmp_first != 0) { // attach: the first opener has recovered everything
 		// the salt is in the first live segment's header
 		// (a compaction may trim that segment between reading seg_min and opening it: read it again, the salt is the same in every segment)
 		fd2 = -int32(1)
@@ -52044,7 +51759,7 @@ _3:
 				v7 = *(*uint32_t)(__ccgo_ptr(bp + 128))
 			}
 			s = v7
-			seg_path(tls, unsafe.Pointer(sl), s, bp+132, uint64(620))
+			seg_path(tls, sl, s, bp+132, uint64(620))
 			fd2 = Xmw_win_open(tls, bp+132, _O_RDONLY5, 0)
 			ok = libc.BoolUint8(fd2 >= 0 && pread_all1(tls, fd2, bp+64, uint64(64), 0) == SQLITE_OK && libc.Xmemcmp(tls, bp+64, __ccgo_ts+2480, uint64(8)) == 0)
 			if !(ok != 0) && fd2 >= 0 {
@@ -52069,35 +51784,35 @@ _3:
 				libc.X__atomic_loadUint32(tls, __atomic_load_ptr2, bp+1372, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 				v7 = *(*uint32_t)(__ccgo_ptr(bp + 1372))
 			}
-			seg_path(tls, unsafe.Pointer(sl), v7, bp+752, uint64(620))
+			seg_path(tls, sl, v7, bp+752, uint64(620))
 			frc = Xmw_format_check(tls, __ccgo_ts+6329, bp+752, bp+64, __ccgo_ts+2480, (*(*seg_hdr)(__ccgo_ptr(bp + 64))).Fversion, (*(*seg_hdr)(__ccgo_ptr(bp + 64))).Ffeatures)
 			if frc != SQLITE_OK {
 				return frc
 			}
 		}
 		(*mw_seglog)(unsafe.Pointer(sl)).Fsalt = (*(*seg_hdr)(__ccgo_ptr(bp + 64))).Fsalt
-		if base_out != nil {
+		if base_out != 0 {
 			{
 				__atomic_load_ptr3 = sh + 32
 				libc.X__atomic_loadUint64(tls, __atomic_load_ptr3, bp+1376, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 				v9 = *(*uint64_t)(__ccgo_ptr(bp + 1376))
 			}
-			*(*uint64_t)(base_out) = v9
+			*(*uint64_t)(__ccgo_ptr(base_out)) = v9
 		}
-		if last_epoch_out != nil {
+		if last_epoch_out != 0 {
 			{
 				__atomic_load_ptr4 = sh + 16
 				libc.X__atomic_loadUint64(tls, __atomic_load_ptr4, bp+1384, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 				v9 = *(*uint64_t)(__ccgo_ptr(bp + 1384))
 			}
-			*(*uint64_t)(last_epoch_out) = v9
+			*(*uint64_t)(__ccgo_ptr(last_epoch_out)) = v9
 		}
 		return SQLITE_OK
 	}
 	// ---- the first opener: recovery
 	ids = libc.UintptrFromInt32(0)
 	nids = 0
-	rc = list_segments(tls, unsafe.Pointer(sl), *(*uintptr)(db), unsafe.Pointer(&ids), unsafe.Pointer(&nids), libc.BoolUint8(true1 != 0))
+	rc = list_segments(tls, sl, (*mw_db)(unsafe.Pointer(db)).Fpath, unsafe.Pointer(&ids), unsafe.Pointer(&nids), libc.BoolUint8(true1 != 0))
 	if rc != SQLITE_OK {
 		return rc
 	}
@@ -52106,7 +51821,7 @@ _3:
 	first_epoch_of_cur = uint64(2)
 	if nids == 0 {
 		(*(*func(*libc.TLS, int32, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Frandomness})))(tls, int32(8), sl+16)
-		rc = seg_create(tls, unsafe.Pointer(sl), uint32(1), (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes, base, libc.BoolUint8(false1 != 0), libc.BoolUint8(true1 != 0))
+		rc = seg_create(tls, sl, uint32(1), (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes, base, libc.BoolUint8(false1 != 0), libc.BoolUint8(true1 != 0))
 		if rc != SQLITE_OK {
 			libc.Xfree(tls, ids)
 			return rc
@@ -52125,7 +51840,7 @@ _3:
 			if !(i1 < nids) {
 				break
 			}
-			seg_path(tls, unsafe.Pointer(sl), (*(*segid)(__ccgo_ptr(ids + uintptr(i1)*4))).Fid, bp+1396, uint64(620))
+			seg_path(tls, sl, (*(*segid)(__ccgo_ptr(ids + uintptr(i1)*4))).Fid, bp+1396, uint64(620))
 			fd3 = Xmw_win_open(tls, bp+1396, _O_RDONLY5, 0)
 			if fd3 >= 0 && pread_all1(tls, fd3, bp+2016, uint64(64), 0) == SQLITE_OK && libc.Xmemcmp(tls, bp+2016, __ccgo_ts+2480, uint64(5)) == 0 && (libc.Xmemcmp(tls, bp+2016, __ccgo_ts+2480, uint64(8)) != 0 || (*(*seg_hdr)(__ccgo_ptr(bp + 2016))).Fcksum == hdr_cksum1(tls, __ccgo_ptr(bp+2016))) { // (a segment of this engine: of this format?)
 				frc1 = Xmw_format_check(tls, __ccgo_ts+6329, bp+1396, bp+2016, __ccgo_ts+2480, (*(*seg_hdr)(__ccgo_ptr(bp + 2016))).Fversion, (*(*seg_hdr)(__ccgo_ptr(bp + 2016))).Ffeatures)
@@ -52170,7 +51885,7 @@ _3:
 			if !(i2 < nids && !(stop != 0) && rc == SQLITE_OK) {
 				break
 			}
-			seg_path(tls, unsafe.Pointer(sl), (*(*segid)(__ccgo_ptr(ids + uintptr(i2)*4))).Fid, bp+2080, uint64(620))
+			seg_path(tls, sl, (*(*segid)(__ccgo_ptr(ids + uintptr(i2)*4))).Fid, bp+2080, uint64(620))
 			fd4 = Xmw_win_open(tls, bp+2080, int32(_O_RDWR5), 0)
 			if fd4 < 0 {
 				if *(*int32)(__ccgo_ptr(libc.X_errno(tls))) != int32(ENOENT) {
@@ -52309,7 +52024,7 @@ _3:
 				break
 			}
 			if (*(*segid)(__ccgo_ptr(ids + uintptr(j)*4))).Fid > cur_seg {
-				seg_path(tls, unsafe.Pointer(sl), (*(*segid)(__ccgo_ptr(ids + uintptr(j)*4))).Fid, bp+2800, uint64(620))
+				seg_path(tls, sl, (*(*segid)(__ccgo_ptr(ids + uintptr(j)*4))).Fid, bp+2800, uint64(620))
 				Xmw_win_unlink(tls, bp+2800)
 			}
 			goto _15
@@ -52337,7 +52052,7 @@ _3:
 		}
 	}
 	if nids > 0 {
-		seg_path(tls, unsafe.Pointer(sl), cur_seg, bp+3424, uint64(620))
+		seg_path(tls, sl, cur_seg, bp+3424, uint64(620))
 		fd5 = Xmw_win_open(tls, bp+3424, int32(_O_RDWR5), 0)
 		clr = SQLITE_OK
 		if fd5 >= 0 && mw_win_fstat(tls, fd5, bp+4048) == 0 {
@@ -52431,25 +52146,20 @@ _3:
 		*(*int32_t)(__ccgo_ptr(bp + 4144)) = libc.Int32FromInt32(0)
 		libc.X__atomic_storeInt32(tls, __atomic_store_ptr7, bp+4144, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	}
-	if base_out != nil {
-		*(*uint64_t)(base_out) = base
+	if base_out != 0 {
+		*(*uint64_t)(__ccgo_ptr(base_out)) = base
 	}
-	if last_epoch_out != nil {
-		*(*uint64_t)(last_epoch_out) = last
+	if last_epoch_out != 0 {
+		*(*uint64_t)(__ccgo_ptr(last_epoch_out)) = last
 	}
 	return SQLITE_OK
 }
 
-func Xmw_seglog_open(tls *libc.TLS, db uintptr, __ccgo_fp_fn mw_seglog_replay_fn, ctx uintptr, base_out uintptr, last_epoch_out uintptr) int32 {
-	return mw_seglog_open__ccgo_gp(tls, unsafe.Pointer(db), __ccgo_fp_fn, ctx, unsafe.Pointer(base_out), unsafe.Pointer(last_epoch_out))
-}
-
-func mw_seglog_close__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
+func Xmw_seglog_close(tls *libc.TLS, db uintptr) {
 	var i int32
-	var m unsafe.Pointer
-	var sl uintptr
+	var m, sl uintptr
 	_, _, _ = i, m, sl
-	sl = *(*uintptr)(unsafe.Add(db, 2880))
+	sl = (*mw_db)(unsafe.Pointer(db)).Fsl
 	if !(sl != 0) {
 		return
 	}
@@ -52458,12 +52168,12 @@ func mw_seglog_close__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 		if !(i < int32(MW_SEG_MAPS)) {
 			break
 		}
-		m = unsafe.Pointer(sl + 56 + uintptr(i)*40)
-		if *(*uintptr)(unsafe.Add(m, 16)) != 0 {
-			Xmw_win_munmap(tls, *(*uintptr)(unsafe.Add(m, 16)), *(*size_t)(unsafe.Add(m, 24)))
+		m = sl + 56 + uintptr(i)*40
+		if (*segmap)(unsafe.Pointer(m)).Fbase != 0 {
+			Xmw_win_munmap(tls, (*segmap)(unsafe.Pointer(m)).Fbase, (*segmap)(unsafe.Pointer(m)).Flen1)
 		}
-		if *(*int32)(unsafe.Add(m, 32)) >= 0 {
-			mw_win_close(tls, *(*int32)(unsafe.Add(m, 32)))
+		if (*segmap)(unsafe.Pointer(m)).Ffd >= 0 {
+			mw_win_close(tls, (*segmap)(unsafe.Pointer(m)).Ffd)
 		}
 		goto _1
 	_1:
@@ -52474,11 +52184,7 @@ func mw_seglog_close__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 	libc.Xfree(tls, (*mw_seglog)(unsafe.Pointer(sl)).Fzeros)
 	libc.Xfree(tls, (*mw_seglog)(unsafe.Pointer(sl)).Fprefix)
 	libc.Xfree(tls, sl)
-	*(*uintptr)(unsafe.Add(db, 2880)) = libc.UintptrFromInt32(0)
-}
-
-func Xmw_seglog_close(tls *libc.TLS, db uintptr) {
-	mw_seglog_close__ccgo_gp(tls, unsafe.Pointer(db))
+	(*mw_db)(unsafe.Pointer(db)).Fsl = libc.UintptrFromInt32(0)
 }
 
 // MARK: - writer -
@@ -52601,8 +52307,8 @@ func seg_roll(tls *libc.TLS, db uintptr, sl uintptr, cur uint32_t, need uint64_t
 		v17 = *(*uint64_t)(__ccgo_ptr(bp + 16))
 	}
 	base = v17
-	seg_path(tls, unsafe.Pointer(sl), next, bp+24, uint64(620))
-	size = seg_size_for(tls, unsafe.Pointer(sl), need)
+	seg_path(tls, sl, next, bp+24, uint64(620))
+	size = seg_size_for(tls, sl, need)
 	if v16 = size == (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes; v16 {
 		{
 			__atomic_load_ptr3 = sh + 20380
@@ -52649,7 +52355,7 @@ func seg_roll(tls *libc.TLS, db uintptr, sl uintptr, cur uint32_t, need uint64_t
 		}
 		if !(v18 == next && size == (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes) {
 			Xmw_win_unlink(tls, bp+24)
-			rc = seg_create(tls, unsafe.Pointer(sl), next, size, base, libc.BoolUint8(false1 != 0), libc.BoolUint8(true1 != 0))
+			rc = seg_create(tls, sl, next, size, base, libc.BoolUint8(false1 != 0), libc.BoolUint8(true1 != 0))
 			if rc != SQLITE_OK {
 				{
 					__atomic_store_ptr1 = sh + 20380
@@ -52666,7 +52372,7 @@ func seg_roll(tls *libc.TLS, db uintptr, sl uintptr, cur uint32_t, need uint64_t
 		}
 	}
 	// the header of the new segment carries the current base (recovery takes the largest over the segments)
-	seg_path(tls, unsafe.Pointer(sl), next, bp+696, uint64(620))
+	seg_path(tls, sl, next, bp+696, uint64(620))
 	fd2 = Xmw_win_open(tls, bp+696, int32(_O_RDWR5), 0)
 	if fd2 >= 0 {
 		{
@@ -52674,7 +52380,7 @@ func seg_roll(tls *libc.TLS, db uintptr, sl uintptr, cur uint32_t, need uint64_t
 			libc.X__atomic_loadUint64(tls, __atomic_load_ptr6, bp+1320, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			v17 = *(*uint64_t)(__ccgo_ptr(bp + 1320))
 		}
-		write_hdr(tls, unsafe.Pointer(sl), fd2, v17)
+		write_hdr(tls, sl, fd2, v17)
 		mw_win_close(tls, fd2)
 	}
 	first_epoch_set(tls, sh, next, first_epoch)
@@ -52733,7 +52439,7 @@ _29:
 
 var d4 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 
-func mw_seglog_append__ccgo_gp(tls *libc.TLS, db uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images unsafe.Pointer, ext uintptr, ext_len uint32_t, ch unsafe.Pointer, locs unsafe.Pointer, ext_loc unsafe.Pointer, seg_out unsafe.Pointer, end_out unsafe.Pointer) (r int32) {
+func Xmw_seglog_append(tls *libc.TLS, db uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images uintptr, ext uintptr, ext_len uint32_t, ch uintptr, locs uintptr, ext_loc uintptr, seg_out uintptr, end_out uintptr) (r int32) {
 	bp := tls.Alloc(96)
 	defer tls.Free(96)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, m, p, sh, sl uintptr
@@ -52768,7 +52474,7 @@ func mw_seglog_append__ccgo_gp(tls *libc.TLS, db uintptr, epoch uint64_t, dbsize
 		v2 = *(*uint64_t)(__ccgo_ptr(bp + 8))
 	}
 	off = v2
-	size = rec_size(tls, unsafe.Pointer(sl), n, ext_len)
+	size = rec_size(tls, sl, n, ext_len)
 	m = map_acquire(tls, sl, seg)
 	if !(m != 0) {
 		return int32(SQLITE_CANTOPEN)
@@ -52819,14 +52525,14 @@ func mw_seglog_append__ccgo_gp(tls *libc.TLS, db uintptr, epoch uint64_t, dbsize
 			break
 		} // body first, header (with the magic) last: an unfinished record does not validate
 		libc.Xmemcpy(tls, p, pgnos+uintptr(i)*4, uint64(4))
-		libc.Xmemcpy(tls, p+uintptr(4), *(*uintptr)(unsafe.Add(images, uintptr(i)*8)), pgsz)
-		if ch != nil && *(*uint64_t)(unsafe.Add(ch, uintptr(i)*8)) != 0 {
-			v5 = *(*uint64_t)(unsafe.Add(ch, uintptr(i)*8))
+		libc.Xmemcpy(tls, p+uintptr(4), *(*uintptr)(__ccgo_ptr(images + uintptr(i)*8)), pgsz)
+		if ch != 0 && *(*uint64_t)(__ccgo_ptr(ch + uintptr(i)*8)) != 0 {
+			v5 = *(*uint64_t)(__ccgo_ptr(ch + uintptr(i)*8))
 		} else {
-			v5 = Xmw_seglog_content_hash(tls, *(*uintptr)(unsafe.Add(images, uintptr(i)*8)), pgsz)
+			v5 = Xmw_seglog_content_hash(tls, *(*uintptr)(__ccgo_ptr(images + uintptr(i)*8)), pgsz)
 		}
 		bh = bh_fold(tls, bh, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4)), v5)
-		*(*uint64_t)(unsafe.Add(locs, uintptr(i)*8)) = uint64(seg)<<libc.Int32FromInt32(32) | (uint64(int64(p)-int64((*segmap)(unsafe.Pointer(m)).Fbase)) + libc.Uint64FromInt32(4))
+		*(*uint64_t)(__ccgo_ptr(locs + uintptr(i)*8)) = uint64(seg)<<libc.Int32FromInt32(32) | (uint64(int64(p)-int64((*segmap)(unsafe.Pointer(m)).Fbase)) + libc.Uint64FromInt32(4))
 		p = p + uintptr(uint64(4)+pgsz)
 		goto _4
 	_4:
@@ -52837,8 +52543,8 @@ func mw_seglog_append__ccgo_gp(tls *libc.TLS, db uintptr, epoch uint64_t, dbsize
 		libc.Xmemcpy(tls, p, ext, uint64(ext_len))
 		bh = bh_fold(tls, bh, uint32(0xFFFFFFFF), fnv641(tls, uint64(0x9FB21C651E98DF25), ext, uint64(ext_len)))
 	}
-	if ext_loc != nil {
-		*(*uint64_t)(ext_loc) = uint64(seg)<<libc.Int32FromInt32(32) | uint64(int64(p)-int64((*segmap)(unsafe.Pointer(m)).Fbase))
+	if ext_loc != 0 {
+		*(*uint64_t)(__ccgo_ptr(ext_loc)) = uint64(seg)<<libc.Int32FromInt32(32) | uint64(int64(p)-int64((*segmap)(unsafe.Pointer(m)).Fbase))
 	}
 	if Xmw_fault_hit(tls, int32(MW_CRASH_MID_LOG)) != 0 {
 		libc.X_exit(tls, int32(9))
@@ -52859,16 +52565,12 @@ func mw_seglog_append__ccgo_gp(tls *libc.TLS, db uintptr, epoch uint64_t, dbsize
 		*(*uint64_t)(__ccgo_ptr(bp + 80)) = off + size
 		libc.X__atomic_storeUint64(tls, __atomic_store_ptr3, bp+80, int32(memory_order_release))
 	} // the cursor moves when the record is complete
-	*(*uint32_t)(seg_out) = seg
-	*(*uint64_t)(end_out) = off + size
+	*(*uint32_t)(__ccgo_ptr(seg_out)) = seg
+	*(*uint64_t)(__ccgo_ptr(end_out)) = off + size
 	return SQLITE_OK
 }
 
-func Xmw_seglog_append(tls *libc.TLS, db uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, images uintptr, ext uintptr, ext_len uint32_t, ch uintptr, locs uintptr, ext_loc uintptr, seg_out uintptr, end_out uintptr) int32 {
-	return mw_seglog_append__ccgo_gp(tls, db, epoch, dbsize, n, pgnos, unsafe.Pointer(images), ext, ext_len, unsafe.Pointer(ch), unsafe.Pointer(locs), unsafe.Pointer(ext_loc), unsafe.Pointer(seg_out), unsafe.Pointer(end_out))
-}
-
-func mw_seglog_bytes__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint64_t) {
+func Xmw_seglog_bytes(tls *libc.TLS, db uintptr) (r uint64_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, sh uintptr
@@ -52878,7 +52580,7 @@ func mw_seglog_bytes__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint64_t) {
 	var _ /* __atomic_load_tmp at bp+4 */ uint32_t
 	var _ /* __atomic_load_tmp at bp+8 */ uint64_t
 	_, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, mn, seg, sh, v1, v2, v3
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	{
 		__atomic_load_ptr = sh + 20384
 		libc.X__atomic_loadUint32(tls, __atomic_load_ptr, bp, int32(memory_order_acquire))
@@ -52896,11 +52598,7 @@ func mw_seglog_bytes__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint64_t) {
 		libc.X__atomic_loadUint64(tls, __atomic_load_ptr2, bp+8, int32(memory_order_relaxed))
 		v3 = *(*uint64_t)(__ccgo_ptr(bp + 8))
 	}
-	return uint64(seg-mn)*(*mw_seglog)(unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 2880)))).Fseg_bytes + v3
-}
-
-func Xmw_seglog_bytes(tls *libc.TLS, db uintptr) uint64_t {
-	return mw_seglog_bytes__ccgo_gp(tls, unsafe.Pointer(db))
+	return uint64(seg-mn)*(*mw_seglog)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fsl)).Fseg_bytes + v3
 }
 
 // MARK: - durability -
@@ -53260,15 +52958,14 @@ var osp1 int32
 
 // MARK: - preparing the next segment -
 
-func mw_seglog_prefill_bg__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
+func Xmw_seglog_prefill_bg(tls *libc.TLS, db uintptr) {
 	bp := tls.Alloc(1376)
 	defer tls.Free(1376)
-	var __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, sh, z uintptr
+	var __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, sh, sl, z uintptr
 	var done, end, k, v2, v9 uint64_t
 	var e, fd, rc, v10, v13, v15, v5 int32
 	var me int32_t
 	var next, seg, v1, v3 uint32_t
-	var sl unsafe.Pointer
 	var v12 uint64
 	var v4 bool
 	var _ /* __atomic_compare_exchange_tmp at bp+24 */ int32_t
@@ -53287,8 +52984,8 @@ func mw_seglog_prefill_bg__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 	var _ /* fin at bp+704 */ [640]int8
 	var _ /* tmp at bp+28 */ [640]int8
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_compare_exchange_ptr, __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, done, e, end, fd, k, me, next, rc, seg, sh, sl, z, v1, v10, v12, v13, v15, v2, v3, v4, v5, v9
-	sl = unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 2880)))
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sl = (*mw_db)(unsafe.Pointer(db)).Fsl
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	{
 		__atomic_load_ptr1 = sh + 20384
 		libc.X__atomic_loadUint32(tls, __atomic_load_ptr1, bp+4, int32(memory_order_relaxed))
@@ -53301,7 +52998,7 @@ func mw_seglog_prefill_bg__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 		v2 = *(*uint64_t)(__ccgo_ptr(bp + 8))
 	}
 	end = v2
-	if v4 = end < *(*uint64_t)(unsafe.Add(sl, 24))/uint64(2); !v4 {
+	if v4 = end < (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes/uint64(2); !v4 {
 		{
 			__atomic_load_ptr3 = sh + 20380
 			libc.X__atomic_loadUint32(tls, __atomic_load_ptr3, bp+16, int32(memory_order_relaxed))
@@ -53348,7 +53045,7 @@ func mw_seglog_prefill_bg__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 		} else {
 			v5 = 0
 		}
-		fd = Xmw_win_open(tls, bp+28, libc.Int32FromInt32(_O_RDWR5)|libc.Int32FromInt32(O_NOFOLLOW)|v5, libc.VaList(bp+1360, int32(*(*mode_t)(unsafe.Add(sl, 32)))))
+		fd = Xmw_win_open(tls, bp+28, libc.Int32FromInt32(_O_RDWR5)|libc.Int32FromInt32(O_NOFOLLOW)|v5, libc.VaList(bp+1360, int32((*mw_seglog)(unsafe.Pointer(sl)).Fmode)))
 		if fd >= 0 {
 			rc = SQLITE_OK
 			if done == uint64(0) {
@@ -53360,10 +53057,10 @@ func mw_seglog_prefill_bg__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 				rc = write_hdr(tls, sl, fd, v9)
 				done = uint64(MW_SEG_HDR)
 			}
-			z = *(*uintptr)(unsafe.Add(sl, 5176))
-			if rc == SQLITE_OK && done < *(*uint64_t)(unsafe.Add(sl, 24)) {
-				if *(*uint64_t)(unsafe.Add(sl, 24))-done < uint64(libc.Uint32FromUint32(1)<<libc.Int32FromInt32(20)) {
-					v12 = *(*uint64_t)(unsafe.Add(sl, 24)) - done
+			z = (*mw_seglog)(unsafe.Pointer(sl)).Fzeros
+			if rc == SQLITE_OK && done < (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes {
+				if (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes-done < uint64(libc.Uint32FromUint32(1)<<libc.Int32FromInt32(20)) {
+					v12 = (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes - done
 				} else {
 					v12 = uint64(libc.Uint32FromUint32(1) << libc.Int32FromInt32(20))
 				}
@@ -53380,7 +53077,7 @@ func mw_seglog_prefill_bg__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 					*(*uint64_t)(__ccgo_ptr(bp + 696)) = done
 					libc.X__atomic_storeUint64(tls, __atomic_store_ptr, bp+696, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 				}
-				if done >= *(*uint64_t)(unsafe.Add(sl, 24)) {
+				if done >= (*mw_seglog)(unsafe.Pointer(sl)).Fseg_bytes {
 					seg_path(tls, sl, next, bp+704, uint64(640))
 					{
 						__atomic_load_ptr = uintptr(unsafe.Pointer(&Xmw_io_armed))
@@ -53423,22 +53120,18 @@ func mw_seglog_prefill_bg__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) {
 	}
 }
 
-func Xmw_seglog_prefill_bg(tls *libc.TLS, db uintptr) {
-	mw_seglog_prefill_bg__ccgo_gp(tls, unsafe.Pointer(db))
-}
-
 // MARK: - readers -
 
 // C documentation
 //
 //	// 1: read. 0: the segment is gone (it was compacted and trimmed: what it held is in the real file). -1: it could not be mapped or read (descriptors, memory, an I/O error): the page is
 //	// not known to be anywhere else, and the caller must not take it for the one in the real file.
-func mw_seglog_read__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, loc uint64_t, off uint32_t, n uint32_t, dst uintptr) (r int32) {
+func Xmw_seglog_read(tls *libc.TLS, db uintptr, loc uint64_t, off uint32_t, n uint32_t, dst uintptr) (r int32) {
 	var at uint64_t
 	var m, sl uintptr
 	var tries, why, v2 int32
 	_, _, _, _, _, _ = at, m, sl, tries, why, v2
-	sl = *(*uintptr)(unsafe.Add(db, 2880))
+	sl = (*mw_db)(unsafe.Pointer(db)).Fsl
 	m = libc.UintptrFromInt32(0)
 	why = 0
 	tries = 0
@@ -53474,14 +53167,10 @@ func mw_seglog_read__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, loc uint64_t, off
 	return int32(1)
 }
 
-func Xmw_seglog_read(tls *libc.TLS, db uintptr, loc uint64_t, off uint32_t, n uint32_t, dst uintptr) int32 {
-	return mw_seglog_read__ccgo_gp(tls, unsafe.Pointer(db), loc, off, n, dst)
-}
-
 // C documentation
 //
 //	// A record at (seg, off), if it is complete and valid. Used to finish or discard what a publisher that died inside the publication lock left behind.
-func mw_seglog_peek__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, seg uint32_t, off uint64_t, epoch unsafe.Pointer, dbsize unsafe.Pointer, n unsafe.Pointer, pgnos unsafe.Pointer, locs unsafe.Pointer, ext_len unsafe.Pointer, ext_loc unsafe.Pointer, size unsafe.Pointer) (r int32) {
+func Xmw_seglog_peek(tls *libc.TLS, db uintptr, seg uint32_t, off uint64_t, epoch uintptr, dbsize uintptr, n uintptr, pgnos uintptr, locs uintptr, ext_len uintptr, ext_loc uintptr, size uintptr) (r int32) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var body size_t
@@ -53490,7 +53179,7 @@ func mw_seglog_peek__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, seg uint32_t, off
 	var rc, why, v1, v2 int32
 	var _ /* r at bp+0 */ rec_hdr
 	_, _, _, _, _, _, _, _, _, _, _ = body, e, k, lc, m, pg, rc, sl, why, v1, v2
-	sl = *(*uintptr)(unsafe.Add(db, 2880))
+	sl = (*mw_db)(unsafe.Pointer(db)).Fsl
 	rc = int32(SQLITE_NOTFOUND)
 	why = 0
 	m = map_acquire_why(tls, sl, seg, unsafe.Pointer(&why))
@@ -53542,14 +53231,14 @@ func mw_seglog_peek__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, seg uint32_t, off
 		;
 		k = k + 1
 	}
-	*(*uint64_t)(epoch) = (*(*rec_hdr)(__ccgo_ptr(bp))).Fepoch
-	*(*uint32_t)(dbsize) = (*(*rec_hdr)(__ccgo_ptr(bp))).Fdbsize
-	*(*int32)(n) = int32((*(*rec_hdr)(__ccgo_ptr(bp))).Fnpages)
-	*(*uintptr)(pgnos) = pg
-	*(*uintptr)(locs) = lc
-	*(*uint32_t)(ext_len) = (*(*rec_hdr)(__ccgo_ptr(bp))).Fext_len
-	*(*uint64_t)(ext_loc) = uint64(seg)<<libc.Int32FromInt32(32) | (off + libc.Uint64FromInt32(REC_HDR_SIZE) + uint64((*(*rec_hdr)(__ccgo_ptr(bp))).Fnpages)*uint64(libc.Uint32FromInt32(4)+(*mw_seglog)(unsafe.Pointer(sl)).Fpgsz))
-	*(*uint64_t)(size) = uint64(REC_HDR_SIZE) + body
+	*(*uint64_t)(__ccgo_ptr(epoch)) = (*(*rec_hdr)(__ccgo_ptr(bp))).Fepoch
+	*(*uint32_t)(__ccgo_ptr(dbsize)) = (*(*rec_hdr)(__ccgo_ptr(bp))).Fdbsize
+	*(*int32)(__ccgo_ptr(n)) = int32((*(*rec_hdr)(__ccgo_ptr(bp))).Fnpages)
+	*(*uintptr)(__ccgo_ptr(pgnos)) = pg
+	*(*uintptr)(__ccgo_ptr(locs)) = lc
+	*(*uint32_t)(__ccgo_ptr(ext_len)) = (*(*rec_hdr)(__ccgo_ptr(bp))).Fext_len
+	*(*uint64_t)(__ccgo_ptr(ext_loc)) = uint64(seg)<<libc.Int32FromInt32(32) | (off + libc.Uint64FromInt32(REC_HDR_SIZE) + uint64((*(*rec_hdr)(__ccgo_ptr(bp))).Fnpages)*uint64(libc.Uint32FromInt32(4)+(*mw_seglog)(unsafe.Pointer(sl)).Fpgsz))
+	*(*uint64_t)(__ccgo_ptr(size)) = uint64(REC_HDR_SIZE) + body
 	rc = SQLITE_OK
 	goto out
 out:
@@ -53558,17 +53247,13 @@ out:
 	return rc
 }
 
-func Xmw_seglog_peek(tls *libc.TLS, db uintptr, seg uint32_t, off uint64_t, epoch uintptr, dbsize uintptr, n uintptr, pgnos uintptr, locs uintptr, ext_len uintptr, ext_loc uintptr, size uintptr) int32 {
-	return mw_seglog_peek__ccgo_gp(tls, unsafe.Pointer(db), seg, off, unsafe.Pointer(epoch), unsafe.Pointer(dbsize), unsafe.Pointer(n), unsafe.Pointer(pgnos), unsafe.Pointer(locs), unsafe.Pointer(ext_len), unsafe.Pointer(ext_loc), unsafe.Pointer(size))
-}
-
 // C documentation
 //
 //	// Forgets a record that was started and not finished (the header is cleared so that a recovery cannot take it for a commit).
-func mw_seglog_discard__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, seg uint32_t, off uint64_t) {
+func Xmw_seglog_discard(tls *libc.TLS, db uintptr, seg uint32_t, off uint64_t) {
 	var m uintptr
 	_ = m
-	m = map_acquire(tls, *(*uintptr)(unsafe.Add(db, 2880)), seg)
+	m = map_acquire(tls, (*mw_db)(unsafe.Pointer(db)).Fsl, seg)
 	if !(m != 0) {
 		return
 	}
@@ -53578,27 +53263,22 @@ func mw_seglog_discard__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, seg uint32_t, 
 	map_release(tls, m)
 }
 
-func Xmw_seglog_discard(tls *libc.TLS, db uintptr, seg uint32_t, off uint64_t) {
-	mw_seglog_discard__ccgo_gp(tls, unsafe.Pointer(db), seg, off)
-}
-
 // MARK: - maintenance -
 
-func mw_seglog_set_base__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, base uint64_t) (r int32) {
+func Xmw_seglog_set_base(tls *libc.TLS, db uintptr, base uint64_t) (r int32) {
 	bp := tls.Alloc(640)
 	defer tls.Free(640)
-	var __atomic_load_ptr, __atomic_load_ptr1 uintptr
+	var __atomic_load_ptr, __atomic_load_ptr1, sl uintptr
 	var e, fd2, rc, v2, v4, v5, v6, v8 int32
 	var s, v1 uint32_t
-	var sl unsafe.Pointer
 	var v10 bool
 	var _ /* __atomic_load_tmp at bp+0 */ int32
 	var _ /* __atomic_load_tmp at bp+4 */ uint32_t
 	var _ /* path at bp+8 */ [620]int8
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, e, fd2, rc, s, sl, v1, v10, v2, v4, v5, v6, v8
-	sl = unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 2880)))
+	sl = (*mw_db)(unsafe.Pointer(db)).Fsl
 	{
-		__atomic_load_ptr1 = *(*uintptr)(unsafe.Add(db, 2936)) + 20376
+		__atomic_load_ptr1 = (*mw_db)(unsafe.Pointer(db)).Fshm + 20376
 		libc.X__atomic_loadUint32(tls, __atomic_load_ptr1, bp+4, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 		v1 = *(*uint32_t)(__ccgo_ptr(bp + 4))
 	}
@@ -53643,14 +53323,10 @@ func mw_seglog_set_base__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, base uint64_t
 	return rc
 }
 
-func Xmw_seglog_set_base(tls *libc.TLS, db uintptr, base uint64_t) int32 {
-	return mw_seglog_set_base__ccgo_gp(tls, unsafe.Pointer(db), base)
-}
-
 // C documentation
 //
 //	// The epoch that segment `seg` starts at: from the table when its slot is still its own, from the first record of its file when a later segment took the slot (more than 256 segments live). 0: unknown.
-func first_epoch_get(tls *libc.TLS, db unsafe.Pointer, seg uint32_t) (r uint64_t) {
+func first_epoch_get(tls *libc.TLS, db uintptr, seg uint32_t) (r uint64_t) {
 	bp := tls.Alloc(688)
 	defer tls.Free(688)
 	var __atomic_load_ptr, __atomic_load_ptr1, sh uintptr
@@ -53662,7 +53338,7 @@ func first_epoch_get(tls *libc.TLS, db unsafe.Pointer, seg uint32_t) (r uint64_t
 	var _ /* path at bp+16 */ [620]int8
 	var _ /* r at bp+640 */ rec_hdr
 	_, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, e, fd, sh, v, v1, v2
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	{
 		__atomic_load_ptr = sh + 22448 + uintptr(seg%uint32(256))*4
 		libc.X__atomic_loadUint32(tls, __atomic_load_ptr, bp, int32(memory_order_acquire))
@@ -53679,20 +53355,20 @@ func first_epoch_get(tls *libc.TLS, db unsafe.Pointer, seg uint32_t) (r uint64_t
 			return v
 		}
 	}
-	seg_path(tls, unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 2880))), seg, bp+16, uint64(620))
+	seg_path(tls, (*mw_db)(unsafe.Pointer(db)).Fsl, seg, bp+16, uint64(620))
 	fd = Xmw_win_open(tls, bp+16, _O_RDONLY5, 0)
 	if fd < 0 {
 		return uint64(0)
 	}
 	e = uint64(0)
-	if pread_all1(tls, fd, bp+640, uint64(40), libc.Int64FromInt32(MW_SEG_HDR)) == SQLITE_OK && (*(*rec_hdr)(__ccgo_ptr(bp + 640))).Fmagic == uint32(0x3243574d) && (*(*rec_hdr)(__ccgo_ptr(bp + 640))).Fpgsz == (*mw_seglog)(unsafe.Pointer(*(*uintptr)(unsafe.Add(db, 2880)))).Fpgsz {
+	if pread_all1(tls, fd, bp+640, uint64(40), libc.Int64FromInt32(MW_SEG_HDR)) == SQLITE_OK && (*(*rec_hdr)(__ccgo_ptr(bp + 640))).Fmagic == uint32(0x3243574d) && (*(*rec_hdr)(__ccgo_ptr(bp + 640))).Fpgsz == (*mw_seglog)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fsl)).Fpgsz {
 		e = (*(*rec_hdr)(__ccgo_ptr(bp + 640))).Fepoch
 	}
 	mw_win_close(tls, fd)
 	return e
 }
 
-func mw_seglog_trim__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, base uint64_t) {
+func Xmw_seglog_trim(tls *libc.TLS, db uintptr, base uint64_t) {
 	bp := tls.Alloc(656)
 	defer tls.Free(656)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_store_ptr, __atomic_store_ptr1, m, sh, sl uintptr
@@ -53708,8 +53384,8 @@ func mw_seglog_trim__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, base uint64_t) {
 	var _ /* __atomic_store_tmp at bp+640 */ int32
 	var _ /* path at bp+12 */ [620]int8
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_store_ptr, __atomic_store_ptr1, cur, e, fd2, hrc, i, m, mn, next_first, s, sh, sl, v1, v2, v3, v5, v6, v7, v9
-	sl = *(*uintptr)(unsafe.Add(db, 2880))
-	sh = *(*uintptr)(unsafe.Add(db, 2936))
+	sl = (*mw_db)(unsafe.Pointer(db)).Fsl
+	sh = (*mw_db)(unsafe.Pointer(db)).Fshm
 	{
 		__atomic_load_ptr1 = sh + 20376
 		libc.X__atomic_loadUint32(tls, __atomic_load_ptr1, bp+4, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -53728,12 +53404,12 @@ func mw_seglog_trim__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, base uint64_t) {
 		if next_first == uint64(0) || next_first > base+uint64(1) {
 			break
 		}
-		seg_path(tls, unsafe.Pointer(sl), mn+uint32(1), bp+12, uint64(620))
+		seg_path(tls, sl, mn+uint32(1), bp+12, uint64(620))
 		fd2 = Xmw_win_open(tls, bp+12, int32(_O_RDWR5), 0)
 		if fd2 < 0 {
 			break
 		} // (the older segment stays: it is not an error to keep a segment, it is one to lose what is in it)
-		hrc = write_hdr(tls, unsafe.Pointer(sl), fd2, base)
+		hrc = write_hdr(tls, sl, fd2, base)
 		if hrc == 0 {
 			{
 				__atomic_load_ptr = uintptr(unsafe.Pointer(&Xmw_io_armed))
@@ -53766,7 +53442,7 @@ func mw_seglog_trim__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, base uint64_t) {
 		if hrc != 0 {
 			break
 		} // (the header of the next segment does not carry the base: the log must go on from the older one)
-		seg_path(tls, unsafe.Pointer(sl), mn, bp+12, uint64(620))
+		seg_path(tls, sl, mn, bp+12, uint64(620))
 		Xmw_win_unlink(tls, bp+12)
 		mn = mn + 1
 		{
@@ -53811,10 +53487,6 @@ func mw_seglog_trim__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, base uint64_t) {
 	libc.Xpthread_mutex_unlock(tls, sl+48)
 }
 
-func Xmw_seglog_trim(tls *libc.TLS, db uintptr, base uint64_t) {
-	mw_seglog_trim__ccgo_gp(tls, unsafe.Pointer(db), base)
-}
-
 const MW_CONFLICT5 = 19799
 const MW_CONFLICT_READ5 = 19801
 const MW_CONFLICT_SCHEMA5 = 19800
@@ -53836,7 +53508,7 @@ _1:
 	return uint64((*(*timespec)(__ccgo_ptr(bp))).Ftv_sec)*uint64(1000000000) + uint64((*(*timespec)(__ccgo_ptr(bp))).Ftv_nsec)
 }
 
-func mw_shared_visible_epoch__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint64_t) {
+func Xmw_shared_visible_epoch(tls *libc.TLS, db uintptr) (r uint64_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr uintptr
@@ -53844,15 +53516,11 @@ func mw_shared_visible_epoch__ccgo_gp(tls *libc.TLS, db unsafe.Pointer) (r uint6
 	var _ /* __atomic_load_tmp at bp+0 */ uint64_t
 	_, _ = __atomic_load_ptr, v1
 	{
-		__atomic_load_ptr = *(*uintptr)(unsafe.Add(db, 2936)) + 16
+		__atomic_load_ptr = (*mw_db)(unsafe.Pointer(db)).Fshm + 16
 		libc.X__atomic_loadUint64(tls, __atomic_load_ptr, bp, int32(memory_order_acquire))
 		v1 = *(*uint64_t)(__ccgo_ptr(bp))
 	}
 	return v1
-}
-
-func Xmw_shared_visible_epoch(tls *libc.TLS, db uintptr) uint64_t {
-	return mw_shared_visible_epoch__ccgo_gp(tls, unsafe.Pointer(db))
 }
 
 // MARK: - reads -
@@ -53860,15 +53528,15 @@ func Xmw_shared_visible_epoch(tls *libc.TLS, db uintptr) uint64_t {
 // C documentation
 //
 //	// The real database file, opened on first use (a descriptor of our own: the VFS of a lane never writes it, and we only read what no version in the index covers).
-func real_fd(tls *libc.TLS, db unsafe.Pointer) (r int32) {
-	if *(*int32)(unsafe.Add(db, 11216)) < 0 {
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_enter})))(tls, *(*uintptr)(unsafe.Add(db, 24)))
-		if *(*int32)(unsafe.Add(db, 11216)) < 0 {
-			*(*int32)(unsafe.Add(db, 11216)) = Xmw_win_open(tls, *(*uintptr)(db), int32(_O_RDWR5), 0)
+func real_fd(tls *libc.TLS, db uintptr) (r int32) {
+	if (*mw_db)(unsafe.Pointer(db)).Ffd_real < 0 {
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_enter})))(tls, (*mw_db)(unsafe.Pointer(db)).Fmu)
+		if (*mw_db)(unsafe.Pointer(db)).Ffd_real < 0 {
+			(*mw_db)(unsafe.Pointer(db)).Ffd_real = Xmw_win_open(tls, (*mw_db)(unsafe.Pointer(db)).Fpath, int32(_O_RDWR5), 0)
 		}
-		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_leave})))(tls, *(*uintptr)(unsafe.Add(db, 24)))
+		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_leave})))(tls, (*mw_db)(unsafe.Pointer(db)).Fmu)
 	}
-	return *(*int32)(unsafe.Add(db, 11216))
+	return (*mw_db)(unsafe.Pointer(db)).Ffd_real
 }
 
 func Xmw_shared_read(tls *libc.TLS, db uintptr, pgno uint32_t, snap uint64_t, poff uint32_t, n uint32_t, dst uintptr) (r int32) {
@@ -53882,7 +53550,7 @@ func Xmw_shared_read(tls *libc.TLS, db uintptr, pgno uint32_t, snap uint64_t, po
 	return Xmw_seglog_read(tls, db, *(*uint64_t)(__ccgo_ptr(bp + 8)), poff, n, dst) // 1 read; 0 the segment is gone (the version is in the real file, which holds the same page); -1 it could not be read: an error, not the real file's page
 }
 
-func mw_shared_dbsize__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, snap uint64_t) (r uint32_t) {
+func Xmw_shared_dbsize(tls *libc.TLS, db uintptr, snap uint64_t) (r uint32_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr uintptr
@@ -53890,27 +53558,19 @@ func mw_shared_dbsize__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, snap uint64_t) 
 	var _ /* __atomic_load_tmp at bp+4 */ uint32_t
 	var _ /* pages at bp+0 */ uint32_t
 	_, _ = __atomic_load_ptr, v1
-	if Xshidx_dbsize(tls, *(*uintptr)(unsafe.Add(db, 2888)), snap, bp) != 0 {
+	if Xshidx_dbsize(tls, (*mw_db)(unsafe.Pointer(db)).Fix, snap, bp) != 0 {
 		return *(*uint32_t)(__ccgo_ptr(bp))
 	}
 	{
-		__atomic_load_ptr = *(*uintptr)(unsafe.Add(db, 2936)) + 23520
+		__atomic_load_ptr = (*mw_db)(unsafe.Pointer(db)).Fshm + 23520
 		libc.X__atomic_loadUint32(tls, __atomic_load_ptr, bp+4, int32(memory_order_acquire))
 		v1 = *(*uint32_t)(__ccgo_ptr(bp + 4))
 	}
 	return v1
 }
 
-func Xmw_shared_dbsize(tls *libc.TLS, db uintptr, snap uint64_t) uint32_t {
-	return mw_shared_dbsize__ccgo_gp(tls, unsafe.Pointer(db), snap)
-}
-
-func mw_shared_head_epoch__ccgo_gp(tls *libc.TLS, db unsafe.Pointer, pgno uint32_t) (r uint64_t) {
-	return Xshidx_head_epoch(tls, *(*uintptr)(unsafe.Add(db, 2888)), pgno)
-}
-
-func Xmw_shared_head_epoch(tls *libc.TLS, db uintptr, pgno uint32_t) uint64_t {
-	return mw_shared_head_epoch__ccgo_gp(tls, unsafe.Pointer(db), pgno)
+func Xmw_shared_head_epoch(tls *libc.TLS, db uintptr, pgno uint32_t) (r uint64_t) {
+	return Xshidx_head_epoch(tls, (*mw_db)(unsafe.Pointer(db)).Fix, pgno)
 }
 
 func mw_shared_head_image__ccgo_gp(tls *libc.TLS, db uintptr, pgno uint32_t, dst uintptr, epoch unsafe.Pointer) (r uint8) {
@@ -53929,7 +53589,7 @@ func mw_shared_head_image__ccgo_gp(tls *libc.TLS, db uintptr, pgno uint32_t, dst
 		return libc.BoolUint8(false1 != 0)
 	} // (not known to be anywhere else: the caller refuses what it wanted it for)
 	if rr == 0 { // its segment was deleted: the real file has it
-		fd = real_fd(tls, unsafe.Pointer(db))
+		fd = real_fd(tls, db)
 		pgsz = uint64((*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Fstore)).Fpgsz)
 		if fd < 0 || Xmw_win_pread(tls, fd, dst, pgsz, int64(pgno-libc.Uint32FromInt32(1))*int64(pgsz)) != int64(pgsz) {
 			return libc.BoolUint8(false1 != 0)
@@ -53949,24 +53609,20 @@ type replay_ctx = struct {
 	Fdb uintptr
 }
 
-func replay_cb__ccgo_gp(tls *libc.TLS, ctx unsafe.Pointer, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, locs uintptr, ext unsafe.Pointer, ext_len uint32_t, ext_loc uint64_t) (r int32) {
-	var db unsafe.Pointer
+func replay_cb(tls *libc.TLS, ctx uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, locs uintptr, ext uintptr, ext_len uint32_t, ext_loc uint64_t) (r int32) {
+	var db uintptr
 	var rc int32
 	_, _ = db, rc
-	db = unsafe.Pointer(*(*uintptr)(ctx))
-	if Xshidx_room(tls, *(*uintptr)(unsafe.Add(db, 2888))) < uint32(n)+uint32(2) {
-		Xshidx_gc_floor(tls, *(*uintptr)(unsafe.Add(db, 2888)), epoch-uint64(1), *(*uint64_t)(unsafe.Add(db, 392)))
+	db = (*replay_ctx)(unsafe.Pointer(ctx)).Fdb
+	if Xshidx_room(tls, (*mw_db)(unsafe.Pointer(db)).Fix) < uint32(n)+uint32(2) {
+		Xshidx_gc_floor(tls, (*mw_db)(unsafe.Pointer(db)).Fix, epoch-uint64(1), (*mw_db)(unsafe.Pointer(db)).Fbase_epoch)
 	} // (nobody else exists yet)
-	rc = Xshidx_install(tls, *(*uintptr)(unsafe.Add(db, 2888)), epoch, dbsize, n, pgnos, locs)
+	rc = Xshidx_install(tls, (*mw_db)(unsafe.Pointer(db)).Fix, epoch, dbsize, n, pgnos, locs)
 	if rc != 0 {
 		return int32(SQLITE_FULL)
 	}
-	Xshidx_publish(tls, *(*uintptr)(unsafe.Add(db, 2888)), epoch)
+	Xshidx_publish(tls, (*mw_db)(unsafe.Pointer(db)).Fix, epoch)
 	return SQLITE_OK
-}
-
-func replay_cb(tls *libc.TLS, ctx uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, locs uintptr, ext uintptr, ext_len uint32_t, ext_loc uint64_t) int32 {
-	return replay_cb__ccgo_gp(tls, unsafe.Pointer(ctx), epoch, dbsize, n, pgnos, locs, unsafe.Pointer(ext), ext_len, ext_loc)
 }
 
 func gc_crash_point(tls *libc.TLS) {
@@ -54498,22 +54154,18 @@ func Xmw_shared_repair(tls *libc.TLS, db uintptr) {
 
 // MARK: - publishing -
 
-func cmp_pg__ccgo_gp1(tls *libc.TLS, a unsafe.Pointer, b unsafe.Pointer) (r int32) {
+func cmp_pg1(tls *libc.TLS, a uintptr, b uintptr) (r int32) {
 	var x, y uint32_t
 	var v1 int32
 	_, _, _ = x, y, v1
-	x = *(*uint32_t)(a)
-	y = *(*uint32_t)(b)
+	x = *(*uint32_t)(__ccgo_ptr(a))
+	y = *(*uint32_t)(__ccgo_ptr(b))
 	if x < y {
 		v1 = -int32(1)
 	} else {
 		v1 = libc.BoolInt32(x > y)
 	}
 	return v1
-}
-
-func cmp_pg1(tls *libc.TLS, a uintptr, b uintptr) int32 {
-	return cmp_pg__ccgo_gp1(tls, unsafe.Pointer(a), unsafe.Pointer(b))
 }
 
 // C documentation
@@ -54550,14 +54202,13 @@ func shared_gc(tls *libc.TLS, db uintptr) {
 // C documentation
 //
 //	// One commit, under the publication lock: validate against the index, append to the log, install in the index, publish.
-func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer, v1 uintptr, pgnos uintptr, images uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch unsafe.Pointer) (r int32) {
+func Xmw_shared_publish(tls *libc.TLS, db1 uintptr, lane uintptr, v1 uintptr, pgnos uintptr, images uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch uintptr) (r int32) {
 	bp := tls.Alloc(304)
 	defer tls.Free(304)
-	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr10, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, __atomic_store_ptr6, __atomic_store_ptr7, __atomic_store_ptr8, __atomic_store_ptr9, bufs, ch, e, ix, locs, newp, oldp, sh, tmp, used, v16 uintptr
+	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr10, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, __atomic_store_ptr5, __atomic_store_ptr6, __atomic_store_ptr7, __atomic_store_ptr8, __atomic_store_ptr9, bufs, ch, e, f, ix, locs, newp, oldp, sh, tmp, used, v16 uintptr
 	var _i, _i1, _i2, _i3, _i4, _i5, _i6, i, i1, k, k1, mb, nused, rc, src, v, v11, v10, v8 int32
 	var adopt, have_old, used_built uint8
 	var epoch, he, he1, he2, m, over, sn, ta0, ti0, tv0, v14 uint64_t
-	var f unsafe.Pointer
 	var last_size, latest, new_dbsize, pg, v2 uint32_t
 	var pgsz size_t
 	var v15 uint32
@@ -54645,7 +54296,7 @@ func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer,
 			if he <= sn {
 				goto _6
 			}
-			if lane != nil && *(*uintptr)(unsafe.Add(lane, 8)) != 0 && !(*(*uint8)(unsafe.Add(lane, 193)) != 0) {
+			if lane != 0 && (*mw_lane)(unsafe.Pointer(lane)).Ffile != 0 && !((*mw_lane)(unsafe.Pointer(lane)).Fnoroute != 0) {
 				// an interior page changed: is what this transaction took from it (which child to follow) unchanged?
 				if !(used_built != 0) {
 					used_built = libc.BoolUint8(true1 != 0)
@@ -54686,8 +54337,8 @@ func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer,
 					newp = bufs + uintptr(pgsz)
 					have_old = libc.BoolUint8(Xmw_shared_read(tls, db1, pg, sn, uint32(0), uint32(pgsz), oldp) > 0)
 					if !(have_old != 0) {
-						f = unsafe.Pointer(*(*uintptr)(unsafe.Add(lane, 8)))
-						have_old = libc.BoolUint8((*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods)).FxRead})))(tls, *(*uintptr)(unsafe.Add(f, 8)), oldp, int32(pgsz), int64(pg-libc.Uint32FromInt32(1))*int64(pgsz)) == SQLITE_OK)
+						f = (*mw_lane)(unsafe.Pointer(lane)).Ffile
+						have_old = libc.BoolUint8((*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods)).FxRead})))(tls, (*mw_file)(unsafe.Pointer(f)).Freal1, oldp, int32(pgsz), int64(pg-libc.Uint32FromInt32(1))*int64(pgsz)) == SQLITE_OK)
 					}
 					if have_old != 0 && mw_shared_head_image__ccgo_gp(tls, db1, pg, newp, unsafe.Pointer(&he2)) != 0 && Xmw_interior_routes_same(tls, oldp, newp, int32(pgsz), (*mw_store)(unsafe.Pointer((*mw_db)(unsafe.Pointer(db1)).Fstore)).Freserved, used, nused) != 0 {
 						libc.X__atomic_fetch_addUint64(tls, db1+240, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
@@ -54779,7 +54430,7 @@ func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer,
 	}
 	// ---- assign the epoch, append to the log, install, publish ------------------------------------------
 	epoch = v14 + uint64(1)
-	last_size = mw_shared_dbsize__ccgo_gp(tls, unsafe.Pointer(db1), epoch-uint64(1))
+	last_size = Xmw_shared_dbsize(tls, db1, epoch-uint64(1))
 	if ws_dbsize == snap_dbsize {
 		v15 = last_size
 	} else {
@@ -54818,14 +54469,14 @@ func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer,
 	*(*uint32_t)(__ccgo_ptr(bp + 160)) = uint32(0)
 	*(*uint64_t)(__ccgo_ptr(bp + 168)) = uint64(0)
 	*(*uint64_t)(__ccgo_ptr(bp + 176)) = uint64(0)
-	if lane != nil {
-		v16 = *(*uintptr)(unsafe.Add(lane, 8736))
+	if lane != 0 {
+		v16 = (*mw_lane)(unsafe.Pointer(lane)).Fpre_use
 	} else {
 		v16 = libc.UintptrFromInt32(0)
 	}
 	ch = v16
-	if lane != nil {
-		*(*uintptr)(unsafe.Add(lane, 8736)) = libc.UintptrFromInt32(0)
+	if lane != 0 {
+		(*mw_lane)(unsafe.Pointer(lane)).Fpre_use = libc.UintptrFromInt32(0)
 	} // (the hashes of the pages made before the lock: for this publication only, the images of the next one may be others)
 	rc = Xmw_seglog_append(tls, db1, epoch, new_dbsize, n, pgnos, images, libc.UintptrFromInt32(0), uint32(0), ch, locs, bp+176, bp+160, bp+168)
 	Xmw_fault_hit(tls, int32(MW_CRASH_SHARED_APPENDED)) // (the record is complete, nothing is installed)
@@ -54931,9 +54582,9 @@ func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer,
 			_i6 = _i6 + 1
 		}
 	}
-	if lane != nil {
-		*(*uint32_t)(unsafe.Add(lane, 328)) = *(*uint32_t)(__ccgo_ptr(bp + 160))
-		*(*uint64_t)(unsafe.Add(lane, 336)) = *(*uint64_t)(__ccgo_ptr(bp + 168))
+	if lane != 0 {
+		(*mw_lane)(unsafe.Pointer(lane)).Fsl_seg = *(*uint32_t)(__ccgo_ptr(bp + 160))
+		(*mw_lane)(unsafe.Pointer(lane)).Fsl_end = *(*uint64_t)(__ccgo_ptr(bp + 168))
 	}
 	Xmw_fault_hit(tls, int32(MW_CRASH_SHARED_INSTALLED)) // (installed, not visible)
 	{
@@ -54964,7 +54615,7 @@ func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer,
 	} // (visible: nothing is pending any more)
 	Xmw_fault_hit(tls, int32(MW_CRASH_AFTER_LOG))
 	Xmw_fault_hit(tls, int32(MW_CRASH_AFTER_VISIBLE))
-	if !(lane != nil) && sync != 0 {
+	if !(lane != 0) && sync != 0 {
 		src = Xmw_seglog_sync(tls, db1, *(*uint32_t)(__ccgo_ptr(bp + 160)), *(*uint64_t)(__ccgo_ptr(bp + 168)))
 		if src != SQLITE_OK {
 			{
@@ -55023,13 +54674,13 @@ func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer,
 		if Xmw_seglog_bytes(tls, db1) > (*mw_db)(unsafe.Pointer(db1)).Flog_max_bytes*uint64(8) { // the log is far ahead of its compaction: commits slow down in proportion to the overshoot (after the lock is released: mw_db_publish_finish)
 			libc.X__atomic_fetch_addUint64(tls, db1+2760, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 			over = Xmw_seglog_bytes(tls, db1) / ((*mw_db)(unsafe.Pointer(db1)).Flog_max_bytes * uint64(8))
-			if lane != nil {
+			if lane != 0 {
 				if over > uint64(20) {
 					v5 = uint64(20000)
 				} else {
 					v5 = over * uint64(1000)
 				}
-				*(*uint32_t)(unsafe.Add(lane, 244)) = uint32(v5)
+				(*mw_lane)(unsafe.Pointer(lane)).Fbp_wait_us = uint32(v5)
 			} else {
 				*(*timespec)(__ccgo_ptr(bp + 288)) = timespec{
 					Ftv_nsec: int32(500000),
@@ -55041,22 +54692,18 @@ func mw_shared_publish__ccgo_gp(tls *libc.TLS, db1 uintptr, lane unsafe.Pointer,
 	libc.X__atomic_fetch_addUint64(tls, db1+128, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	libc.X__atomic_fetch_addUint64(tls, db1+11288, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	libc.X__atomic_fetch_addUint64(tls, db1+11168, uint64(n), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
-	if out_epoch != nil {
-		*(*uint64_t)(out_epoch) = epoch
+	if out_epoch != 0 {
+		*(*uint64_t)(__ccgo_ptr(out_epoch)) = epoch
 	}
 	return SQLITE_OK
 }
 
 var ovr2 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 
-func Xmw_shared_publish(tls *libc.TLS, db1 uintptr, lane uintptr, v1 uintptr, pgnos uintptr, images uintptr, n int32, ws_dbsize uint32_t, snap_dbsize uint32_t, sync int32, out_epoch uintptr) int32 {
-	return mw_shared_publish__ccgo_gp(tls, db1, unsafe.Pointer(lane), v1, pgnos, images, n, ws_dbsize, snap_dbsize, sync, unsafe.Pointer(out_epoch))
-}
-
 // C documentation
 //
 //	// After the publication lock was released: the durability the commit asked for (group commit: one fsync per process for everybody waiting).
-func mw_shared_sync__ccgo_gp(tls *libc.TLS, db uintptr, lane unsafe.Pointer) (r int32) {
+func Xmw_shared_sync(tls *libc.TLS, db uintptr, lane uintptr) (r int32) {
 	var rc int32
 	var s0, tsf uint64_t
 	var v1 uint64
@@ -55068,16 +54715,12 @@ func mw_shared_sync__ccgo_gp(tls *libc.TLS, db uintptr, lane unsafe.Pointer) (r 
 		v1 = uint64(0)
 	}
 	tsf = v1
-	rc = Xmw_seglog_sync(tls, db, *(*uint32_t)(unsafe.Add(lane, 328)), *(*uint64_t)(unsafe.Add(lane, 336)))
+	rc = Xmw_seglog_sync(tls, db, (*mw_lane)(unsafe.Pointer(lane)).Fsl_seg, (*mw_lane)(unsafe.Pointer(lane)).Fsl_end)
 	if Xmw_timing_on != 0 {
 		Xmw_stage_add(tls, int32(MW_ST_SYNC_FOLLOW), Xmw_stage_now(tls)-tsf)
 	}
 	libc.X__atomic_fetch_addUint64(tls, db+11176, now_ns3(tls)-s0, libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 	return rc
-}
-
-func Xmw_shared_sync(tls *libc.TLS, db uintptr, lane uintptr) int32 {
-	return mw_shared_sync__ccgo_gp(tls, db, unsafe.Pointer(lane))
 }
 
 // MARK: - compaction -
@@ -55095,47 +54738,42 @@ type cmp_ctx = struct {
 	Fcap1  uint32_t
 }
 
-func cmp_collect__ccgo_gp(tls *libc.TLS, p unsafe.Pointer, pgno uint32_t, epoch uint64_t, loc uint64_t) {
-	var c unsafe.Pointer
+func cmp_collect(tls *libc.TLS, p uintptr, pgno uint32_t, epoch uint64_t, loc uint64_t) {
+	var c, l, o uintptr
 	var cap1 uint32_t
-	var l, o uintptr
 	var v1 uint32
 	_, _, _, _, _ = c, cap1, l, o, v1
 	c = p
 	_ = epoch
-	if *(*int32)(unsafe.Add(c, 32)) != SQLITE_OK {
+	if (*cmp_ctx)(unsafe.Pointer(c)).Frc != SQLITE_OK {
 		return
 	}
-	if *(*uint32_t)(unsafe.Add(c, 64)) == *(*uint32_t)(unsafe.Add(c, 68)) {
-		if *(*uint32_t)(unsafe.Add(c, 68)) != 0 {
-			v1 = *(*uint32_t)(unsafe.Add(c, 68)) * uint32(2)
+	if (*cmp_ctx)(unsafe.Pointer(c)).Fn == (*cmp_ctx)(unsafe.Pointer(c)).Fcap1 {
+		if (*cmp_ctx)(unsafe.Pointer(c)).Fcap1 != 0 {
+			v1 = (*cmp_ctx)(unsafe.Pointer(c)).Fcap1 * uint32(2)
 		} else {
 			v1 = uint32(1024)
 		}
 		cap1 = v1
-		l = libc.Xrealloc(tls, *(*uintptr)(unsafe.Add(c, 48)), uint64(cap1)*uint64(4))
-		o = libc.Xrealloc(tls, *(*uintptr)(unsafe.Add(c, 56)), uint64(cap1)*uint64(8))
+		l = libc.Xrealloc(tls, (*cmp_ctx)(unsafe.Pointer(c)).Flist, uint64(cap1)*uint64(4))
+		o = libc.Xrealloc(tls, (*cmp_ctx)(unsafe.Pointer(c)).Flocs, uint64(cap1)*uint64(8))
 		if !(l != 0) || !(o != 0) {
-			*(*int32)(unsafe.Add(c, 32)) = int32(SQLITE_NOMEM)
+			(*cmp_ctx)(unsafe.Pointer(c)).Frc = int32(SQLITE_NOMEM)
 			if l != 0 {
-				*(*uintptr)(unsafe.Add(c, 48)) = l
+				(*cmp_ctx)(unsafe.Pointer(c)).Flist = l
 			}
 			if o != 0 {
-				*(*uintptr)(unsafe.Add(c, 56)) = o
+				(*cmp_ctx)(unsafe.Pointer(c)).Flocs = o
 			}
 			return
 		}
-		*(*uintptr)(unsafe.Add(c, 48)) = l
-		*(*uintptr)(unsafe.Add(c, 56)) = o
-		*(*uint32_t)(unsafe.Add(c, 68)) = cap1
+		(*cmp_ctx)(unsafe.Pointer(c)).Flist = l
+		(*cmp_ctx)(unsafe.Pointer(c)).Flocs = o
+		(*cmp_ctx)(unsafe.Pointer(c)).Fcap1 = cap1
 	}
-	*(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 48)) + uintptr(*(*uint32_t)(unsafe.Add(c, 64)))*4)) = pgno
-	*(*uint64_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(c, 56)) + uintptr(*(*uint32_t)(unsafe.Add(c, 64)))*8)) = loc
-	*(*uint32_t)(unsafe.Add(c, 64)) = *(*uint32_t)(unsafe.Add(c, 64)) + 1
-}
-
-func cmp_collect(tls *libc.TLS, p uintptr, pgno uint32_t, epoch uint64_t, loc uint64_t) {
-	cmp_collect__ccgo_gp(tls, unsafe.Pointer(p), pgno, epoch, loc)
+	*(*uint32_t)(__ccgo_ptr((*cmp_ctx)(unsafe.Pointer(c)).Flist + uintptr((*cmp_ctx)(unsafe.Pointer(c)).Fn)*4)) = pgno
+	*(*uint64_t)(__ccgo_ptr((*cmp_ctx)(unsafe.Pointer(c)).Flocs + uintptr((*cmp_ctx)(unsafe.Pointer(c)).Fn)*8)) = loc
+	(*cmp_ctx)(unsafe.Pointer(c)).Fn = (*cmp_ctx)(unsafe.Pointer(c)).Fn + 1
 }
 
 // C documentation
@@ -55303,7 +54941,7 @@ func Xmw_shared_compact(tls *libc.TLS, db uintptr, out uintptr) (r int32) {
 	if T <= base {
 		goto done
 	}
-	fd4 = real_fd(tls, unsafe.Pointer(db))
+	fd4 = real_fd(tls, db)
 	if fd4 < 0 {
 		rc = int32(SQLITE_CANTOPEN)
 		goto done_busy
@@ -55650,7 +55288,7 @@ func align_up(tls *libc.TLS, v size_t, a size_t) (r size_t) {
 	return (v + a - uint64(1)) & ^(a - libc.Uint64FromInt32(1))
 }
 
-func shidx_open__ccgo_gp(tls *libc.TLS, path uintptr, params unsafe.Pointer) (r uintptr) {
+func Xshidx_open(tls *libc.TLS, path uintptr, params uintptr) (r uintptr) {
 	bp := tls.Alloc(304)
 	defer tls.Free(304)
 	var __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, h1, hp, ix, m, m1, sl, v12 uintptr
@@ -55664,8 +55302,8 @@ func shidx_open__ccgo_gp(tls *libc.TLS, path uintptr, params unsafe.Pointer) (r 
 	var _ /* h at bp+64 */ hdr
 	var _ /* sb at bp+8 */ stat
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, e, e1, e2, e3, e4, fd2, h1, hp, i, ix, m, m1, p, sl, v1, v12, v2, v4, v5
-	if params != nil && *(*uint32_t)(unsafe.Add(params, 16)) != 0 {
-		v1 = int32(uint16(*(*uint32_t)(unsafe.Add(params, 16))))
+	if params != 0 && (*shidx_params)(unsafe.Pointer(params)).Fmode != 0 {
+		v1 = int32(uint16((*shidx_params)(unsafe.Pointer(params)).Fmode))
 	} else {
 		v1 = int32(libc.Uint16FromInt32(0600))
 	}
@@ -55688,18 +55326,18 @@ func shidx_open__ccgo_gp(tls *libc.TLS, path uintptr, params unsafe.Pointer) (r 
 			Fmax_entries:    libc.Uint32FromUint32(4) << libc.Int32FromInt32(20),
 			Fnslots:         uint32(4096),
 		}
-		if params != nil {
-			if *(*uint32_t)(params) != 0 {
-				p.Fmax_pages_log2 = *(*uint32_t)(params)
+		if params != 0 {
+			if (*shidx_params)(unsafe.Pointer(params)).Fmax_pages_log2 != 0 {
+				p.Fmax_pages_log2 = (*shidx_params)(unsafe.Pointer(params)).Fmax_pages_log2
 			}
-			if *(*uint32_t)(unsafe.Add(params, 4)) != 0 {
-				p.Fmax_entries = *(*uint32_t)(unsafe.Add(params, 4))
+			if (*shidx_params)(unsafe.Pointer(params)).Fmax_entries != 0 {
+				p.Fmax_entries = (*shidx_params)(unsafe.Pointer(params)).Fmax_entries
 			}
-			if *(*uint32_t)(unsafe.Add(params, 8)) != 0 {
-				p.Fnslots = *(*uint32_t)(unsafe.Add(params, 8))
+			if (*shidx_params)(unsafe.Pointer(params)).Fnslots != 0 {
+				p.Fnslots = (*shidx_params)(unsafe.Pointer(params)).Fnslots
 			}
-			if *(*uint32_t)(unsafe.Add(params, 12)) != 0 {
-				p.Fmax_cands = *(*uint32_t)(unsafe.Add(params, 12))
+			if (*shidx_params)(unsafe.Pointer(params)).Fmax_cands != 0 {
+				p.Fmax_cands = (*shidx_params)(unsafe.Pointer(params)).Fmax_cands
 			}
 		}
 		if !(p.Fmax_cands != 0) {
@@ -55894,10 +55532,6 @@ _25:
 	(*shidx)(unsafe.Pointer(ix)).Fslots = m1 + uintptr((*hdr)(unsafe.Pointer(h1)).Foff_slots)
 	(*shidx)(unsafe.Pointer(ix)).Fcand = m1 + uintptr((*hdr)(unsafe.Pointer(h1)).Foff_cand)
 	return ix
-}
-
-func Xshidx_open(tls *libc.TLS, path uintptr, params uintptr) uintptr {
-	return shidx_open__ccgo_gp(tls, path, unsafe.Pointer(params))
 }
 
 func Xshidx_close(tls *libc.TLS, ix uintptr) {
@@ -56151,21 +55785,17 @@ func Xshidx_lookup(tls *libc.TLS, ix uintptr, pgno uint32_t, snap uint64_t, epoc
 	return shidx_lookup__ccgo_gp(tls, ix, pgno, snap, unsafe.Pointer(epoch), unsafe.Pointer(loc))
 }
 
-func shidx_dbsize__ccgo_gp(tls *libc.TLS, ix uintptr, snap uint64_t, pages unsafe.Pointer) (r uint8) {
+func Xshidx_dbsize(tls *libc.TLS, ix uintptr, snap uint64_t, pages uintptr) (r uint8) {
 	var ep, loc uint64_t
 	_, _ = ep, loc
 	if !(shidx_lookup__ccgo_gp(tls, ix, uint32(0), snap, unsafe.Pointer(&ep), unsafe.Pointer(&loc)) != 0) {
 		return libc.BoolUint8(false1 != 0)
 	}
-	*(*uint32_t)(pages) = uint32(loc)
+	*(*uint32_t)(__ccgo_ptr(pages)) = uint32(loc)
 	return libc.BoolUint8(true1 != 0)
 }
 
-func Xshidx_dbsize(tls *libc.TLS, ix uintptr, snap uint64_t, pages uintptr) uint8 {
-	return shidx_dbsize__ccgo_gp(tls, ix, snap, unsafe.Pointer(pages))
-}
-
-func shidx_committed__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer) (r uint64_t) {
+func Xshidx_committed(tls *libc.TLS, ix uintptr) (r uint64_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr uintptr
@@ -56173,18 +55803,14 @@ func shidx_committed__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer) (r uint64_t) {
 	var _ /* __atomic_load_tmp at bp+0 */ uint64_t
 	_, _ = __atomic_load_ptr, v1
 	{
-		__atomic_load_ptr = *(*uintptr)(unsafe.Add(ix, 24)) + 88
+		__atomic_load_ptr = (*shidx)(unsafe.Pointer(ix)).Fh + 88
 		libc.X__atomic_loadUint64(tls, __atomic_load_ptr, bp, int32(memory_order_acquire))
 		v1 = *(*uint64_t)(__ccgo_ptr(bp))
 	}
 	return v1
 }
 
-func Xshidx_committed(tls *libc.TLS, ix uintptr) uint64_t {
-	return shidx_committed__ccgo_gp(tls, unsafe.Pointer(ix))
-}
-
-func shidx_oldest__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer) (r uint64_t) {
+func Xshidx_oldest(tls *libc.TLS, ix uintptr) (r uint64_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr uintptr
@@ -56192,15 +55818,11 @@ func shidx_oldest__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer) (r uint64_t) {
 	var _ /* __atomic_load_tmp at bp+0 */ uint64_t
 	_, _ = __atomic_load_ptr, v1
 	{
-		__atomic_load_ptr = *(*uintptr)(unsafe.Add(ix, 24)) + 96
+		__atomic_load_ptr = (*shidx)(unsafe.Pointer(ix)).Fh + 96
 		libc.X__atomic_loadUint64(tls, __atomic_load_ptr, bp, int32(memory_order_acquire))
 		v1 = *(*uint64_t)(__ccgo_ptr(bp))
 	}
 	return v1
-}
-
-func Xshidx_oldest(tls *libc.TLS, ix uintptr) uint64_t {
-	return shidx_oldest__ccgo_gp(tls, unsafe.Pointer(ix))
 }
 
 // MARK: - writer -
@@ -56208,49 +55830,47 @@ func Xshidx_oldest(tls *libc.TLS, ix uintptr) uint64_t {
 func arena_alloc(tls *libc.TLS, ix uintptr) (r uint32_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
-	var __atomic_load_ptr uintptr
+	var __atomic_load_ptr, h, v3 uintptr
 	var e, next, v1 uint32_t
-	var h, v3 unsafe.Pointer
 	var _ /* __atomic_load_tmp at bp+0 */ uint32_t
 	_, _, _, _, _, _ = __atomic_load_ptr, e, h, next, v1, v3
-	h = unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)
+	h = (*shidx)(unsafe.Pointer(ix)).Fh
 	// (the count first: a holder that dies between the two stores leaves a free entry that is not counted, which only costs room; the other order left the count above what the list holds, and
 	// an install of exactly that many versions took entry 0)
-	if *(*uint32_t)(unsafe.Add(h, 124)) != 0 {
-		e = *(*uint32_t)(unsafe.Add(h, 124))
+	if (*hdr)(unsafe.Pointer(h)).Ffree_head != 0 {
+		e = (*hdr)(unsafe.Pointer(h)).Ffree_head
 		{
 			__atomic_load_ptr = (*shidx)(unsafe.Pointer(ix)).Farena + uintptr(e)*32 + 16
 			libc.X__atomic_loadUint32(tls, __atomic_load_ptr, bp, int32(memory_order_relaxed))
 			v1 = *(*uint32_t)(__ccgo_ptr(bp))
 		}
 		next = v1
-		*(*uint32_t)(unsafe.Add(h, 128)) = *(*uint32_t)(unsafe.Add(h, 128)) - 1
-		*(*uint32_t)(unsafe.Add(h, 124)) = next
+		(*hdr)(unsafe.Pointer(h)).Fn_free = (*hdr)(unsafe.Pointer(h)).Fn_free - 1
+		(*hdr)(unsafe.Pointer(h)).Ffree_head = next
 	} else {
-		if *(*uint32_t)(unsafe.Add(h, 120)) < *(*uint32_t)(unsafe.Add(h, 20)) {
-			v3 = unsafe.Add(h, 120)
-			*(*uint32_t)(v3) = *(*uint32_t)(v3) + 1
-			v1 = *(*uint32_t)(v3)
+		if (*hdr)(unsafe.Pointer(h)).Farena_top < (*hdr)(unsafe.Pointer(h)).Fmax_entries {
+			v3 = h + 120
+			*(*uint32_t)(unsafe.Pointer(v3)) = *(*uint32_t)(unsafe.Pointer(v3)) + 1
+			v1 = *(*uint32_t)(unsafe.Pointer(v3))
 			e = v1
 		} else {
 			return uint32(0)
 		}
 	}
-	*(*uint64_t)(unsafe.Add(h, 168)) = *(*uint64_t)(unsafe.Add(h, 168)) + 1
+	(*hdr)(unsafe.Pointer(h)).Fst_live = (*hdr)(unsafe.Pointer(h)).Fst_live + 1
 	return e
 }
 
 func arena_free(tls *libc.TLS, ix uintptr, e uint32_t) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
-	var __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, v uintptr
-	var h unsafe.Pointer
+	var __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, h, v uintptr
 	var _ /* __atomic_store_tmp at bp+0 */ uint32_t
 	var _ /* __atomic_store_tmp at bp+16 */ uint64_t
 	var _ /* __atomic_store_tmp at bp+24 */ uint32_t
 	var _ /* __atomic_store_tmp at bp+8 */ uint64_t
 	_, _, _, _, _, _ = __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, h, v
-	h = unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)
+	h = (*shidx)(unsafe.Pointer(ix)).Fh
 	v = (*shidx)(unsafe.Pointer(ix)).Farena + uintptr(e)*32
 	{
 		__atomic_store_ptr = v + 20
@@ -56270,36 +55890,35 @@ func arena_free(tls *libc.TLS, ix uintptr, e uint32_t) {
 	}
 	{
 		__atomic_store_ptr3 = v + 16
-		*(*uint32_t)(__ccgo_ptr(bp + 24)) = *(*uint32_t)(unsafe.Add(h, 124))
+		*(*uint32_t)(__ccgo_ptr(bp + 24)) = (*hdr)(unsafe.Pointer(h)).Ffree_head
 		libc.X__atomic_storeUint32(tls, __atomic_store_ptr3, bp+24, int32(memory_order_relaxed))
 	}
-	*(*uint32_t)(unsafe.Add(h, 124)) = e
-	*(*uint32_t)(unsafe.Add(h, 128)) = *(*uint32_t)(unsafe.Add(h, 128)) + 1
-	*(*uint64_t)(unsafe.Add(h, 168)) = *(*uint64_t)(unsafe.Add(h, 168)) - 1
-	*(*uint64_t)(unsafe.Add(h, 160)) = *(*uint64_t)(unsafe.Add(h, 160)) + 1
+	(*hdr)(unsafe.Pointer(h)).Ffree_head = e
+	(*hdr)(unsafe.Pointer(h)).Fn_free = (*hdr)(unsafe.Pointer(h)).Fn_free + 1
+	(*hdr)(unsafe.Pointer(h)).Fst_live = (*hdr)(unsafe.Pointer(h)).Fst_live - 1
+	(*hdr)(unsafe.Pointer(h)).Fst_freed = (*hdr)(unsafe.Pointer(h)).Fst_freed + 1
 }
 
-func cand_push(tls *libc.TLS, ix unsafe.Pointer, pgno uint32_t) {
-	var h, v2 unsafe.Pointer
+func cand_push(tls *libc.TLS, ix uintptr, pgno uint32_t) {
+	var h, v2 uintptr
 	var v1 uint32_t
 	_, _, _ = h, v1, v2
-	h = unsafe.Pointer(*(*uintptr)(unsafe.Add(ix, 24)))
-	if *(*uint32_t)(unsafe.Add(h, 136)) < *(*uint32_t)(unsafe.Add(h, 28)) {
-		v2 = unsafe.Add(h, 136)
-		v1 = *(*uint32_t)(v2)
-		*(*uint32_t)(v2) = *(*uint32_t)(v2) + 1
-		*(*uint32_t)(__ccgo_ptr(*(*uintptr)(unsafe.Add(ix, 64)) + uintptr(v1)*4)) = pgno + uint32(1)
+	h = (*shidx)(unsafe.Pointer(ix)).Fh
+	if (*hdr)(unsafe.Pointer(h)).Fcand_n < (*hdr)(unsafe.Pointer(h)).Fmax_cands {
+		v2 = h + 136
+		v1 = *(*uint32_t)(unsafe.Pointer(v2))
+		*(*uint32_t)(unsafe.Pointer(v2)) = *(*uint32_t)(unsafe.Pointer(v2)) + 1
+		*(*uint32_t)(__ccgo_ptr((*shidx)(unsafe.Pointer(ix)).Fcand + uintptr(v1)*4)) = pgno + uint32(1)
 	} else {
-		*(*uint32_t)(unsafe.Add(h, 140)) = uint32(1)
+		(*hdr)(unsafe.Pointer(h)).Fcand_overflow = uint32(1)
 	}
 }
 
-func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, with_size uint8, n int32, pgnos unsafe.Pointer, locs unsafe.Pointer) (r int32) {
+func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, with_size uint8, n int32, pgnos uintptr, locs uintptr) (r int32) {
 	bp := tls.Alloc(1616)
 	defer tls.Free(1616)
-	var __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, es, hr, hr1, hrs, v, v4 uintptr
+	var __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, es, h, hr, hr1, hrs, v, v4 uintptr
 	var e, need, old, oldw, pgno, q, room, v13 uint32_t
-	var h unsafe.Pointer
 	var i, i0, i1, i2, i3, k, v1 int32
 	var loc uint64_t
 	var v2 uint32
@@ -56313,7 +55932,7 @@ func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, wi
 	var _ /* es_small at bp+1040 */ [130]uint32_t
 	var _ /* hrs_small at bp+0 */ [130]uintptr
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_store_ptr, __atomic_store_ptr1, __atomic_store_ptr2, __atomic_store_ptr3, __atomic_store_ptr4, e, es, h, hr, hr1, hrs, i, i0, i1, i2, i3, k, loc, need, old, oldw, pgno, q, room, v, v1, v12, v13, v2, v4
-	h = unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)
+	h = (*shidx)(unsafe.Pointer(ix)).Fh
 	if n < 0 {
 		return -int32(2)
 	}
@@ -56329,7 +55948,7 @@ func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, wi
 		v2 = 0
 	} // (the size record is item -1)
 	need = uint32(n) + v2
-	room = *(*uint32_t)(unsafe.Add(h, 128)) + (*(*uint32_t)(unsafe.Add(h, 20)) - *(*uint32_t)(unsafe.Add(h, 120)))
+	room = (*hdr)(unsafe.Pointer(h)).Fn_free + ((*hdr)(unsafe.Pointer(h)).Fmax_entries - (*hdr)(unsafe.Pointer(h)).Farena_top)
 	if room < need {
 		return -int32(1)
 	}
@@ -56338,7 +55957,7 @@ func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, wi
 		if !(i < n) {
 			break
 		}
-		if *(*uint32_t)(unsafe.Add(pgnos, uintptr(i)*4))>>libc.Int32FromInt32(BLOCK_BITS) >= *(*uint32_t)(unsafe.Add(h, 32)) || *(*uint32_t)(unsafe.Add(pgnos, uintptr(i)*4)) == uint32(0) {
+		if *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4))>>libc.Int32FromInt32(BLOCK_BITS) >= (*hdr)(unsafe.Pointer(h)).Fdir_n || *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4)) == uint32(0) {
 			return -int32(2)
 		}
 		goto _3
@@ -56363,7 +55982,7 @@ func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, wi
 		if i1 < 0 {
 			v2 = uint32(0)
 		} else {
-			v2 = *(*uint32_t)(unsafe.Add(pgnos, uintptr(i1)*4))
+			v2 = *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i1)*4))
 		}
 		hr = head_ref(tls, ix, v2, libc.BoolUint8(true1 != 0))
 		if !(hr != 0) {
@@ -56431,13 +56050,13 @@ func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, wi
 		if i3 < 0 {
 			v2 = uint32(0)
 		} else {
-			v2 = *(*uint32_t)(unsafe.Add(pgnos, uintptr(i3)*4))
+			v2 = *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i3)*4))
 		}
 		pgno = v2
 		if i3 < 0 {
 			v12 = uint64(dbsize)
 		} else {
-			v12 = *(*uint64_t)(unsafe.Add(locs, uintptr(i3)*8))
+			v12 = *(*uint64_t)(__ccgo_ptr(locs + uintptr(i3)*8))
 		}
 		loc = v12
 		hr1 = *(*uintptr)(__ccgo_ptr(hrs + uintptr(i3+int32(1))*8))
@@ -56473,7 +56092,7 @@ func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, wi
 		}
 		q = oldw & uint32(0x80000000)
 		if !(q != 0) {
-			cand_push(tls, unsafe.Pointer(ix), pgno)
+			cand_push(tls, ix, pgno)
 			q = uint32(0x80000000)
 		} // every page with a version waits for GC: a second version, or the base passing the first
 		{
@@ -56495,24 +56114,20 @@ func install_impl(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, wi
 	if hrs != bp {
 		libc.Xfree(tls, hrs)
 	}
-	*(*uint64_t)(unsafe.Add(h, 112)) = epoch
-	*(*uint64_t)(unsafe.Add(h, 152)) = *(*uint64_t)(unsafe.Add(h, 152)) + 1
+	(*hdr)(unsafe.Pointer(h)).Finstalled = epoch
+	(*hdr)(unsafe.Pointer(h)).Fst_installs = (*hdr)(unsafe.Pointer(h)).Fst_installs + 1
 	return 0
 }
 
-func shidx_install__ccgo_gp(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos unsafe.Pointer, locs unsafe.Pointer) (r int32) {
+func Xshidx_install(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, locs uintptr) (r int32) {
 	return install_impl(tls, ix, epoch, dbsize, libc.BoolUint8(true1 != 0), n, pgnos, locs)
-}
-
-func Xshidx_install(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, locs uintptr) int32 {
-	return shidx_install__ccgo_gp(tls, ix, epoch, dbsize, n, unsafe.Pointer(pgnos), unsafe.Pointer(locs))
 }
 
 // C documentation
 //
 //	// The commit that a publisher that died inside shidx_install had begun: what is in the index at this epoch already (the size record, the first pages) is left as it is, and the rest is
 //	// installed. The same call finishes a commit of which nothing was installed.
-func shidx_install_missing__ccgo_gp(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos unsafe.Pointer, locs unsafe.Pointer) (r int32) {
+func Xshidx_install_missing(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, locs uintptr) (r int32) {
 	bp := tls.Alloc(1568)
 	defer tls.Free(1568)
 	var i, m, rc int32
@@ -56551,9 +56166,9 @@ func shidx_install_missing__ccgo_gp(tls *libc.TLS, ix uintptr, epoch uint64_t, d
 		if !(i < n) {
 			break
 		}
-		if Xshidx_head_epoch(tls, ix, *(*uint32_t)(unsafe.Add(pgnos, uintptr(i)*4))) != epoch {
-			*(*uint32_t)(__ccgo_ptr(pg + uintptr(m)*4)) = *(*uint32_t)(unsafe.Add(pgnos, uintptr(i)*4))
-			*(*uint64_t)(__ccgo_ptr(lc + uintptr(m)*8)) = *(*uint64_t)(unsafe.Add(locs, uintptr(i)*8))
+		if Xshidx_head_epoch(tls, ix, *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4))) != epoch {
+			*(*uint32_t)(__ccgo_ptr(pg + uintptr(m)*4)) = *(*uint32_t)(__ccgo_ptr(pgnos + uintptr(i)*4))
+			*(*uint64_t)(__ccgo_ptr(lc + uintptr(m)*8)) = *(*uint64_t)(__ccgo_ptr(locs + uintptr(i)*8))
 			m = m + 1
 		}
 		goto _3
@@ -56561,7 +56176,7 @@ func shidx_install_missing__ccgo_gp(tls *libc.TLS, ix uintptr, epoch uint64_t, d
 		;
 		i = i + 1
 	}
-	rc = install_impl(tls, ix, epoch, dbsize, with_size, m, unsafe.Pointer(pg), unsafe.Pointer(lc))
+	rc = install_impl(tls, ix, epoch, dbsize, with_size, m, pg, lc)
 	if pg != bp {
 		libc.Xfree(tls, pg)
 	}
@@ -56571,25 +56186,17 @@ func shidx_install_missing__ccgo_gp(tls *libc.TLS, ix uintptr, epoch uint64_t, d
 	return rc
 }
 
-func Xshidx_install_missing(tls *libc.TLS, ix uintptr, epoch uint64_t, dbsize uint32_t, n int32, pgnos uintptr, locs uintptr) int32 {
-	return shidx_install_missing__ccgo_gp(tls, ix, epoch, dbsize, n, unsafe.Pointer(pgnos), unsafe.Pointer(locs))
-}
-
-func shidx_publish__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer, epoch uint64_t) {
+func Xshidx_publish(tls *libc.TLS, ix uintptr, epoch uint64_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_store_ptr uintptr
 	var _ /* __atomic_store_tmp at bp+0 */ uint64_t
 	_ = __atomic_store_ptr
 	{
-		__atomic_store_ptr = *(*uintptr)(unsafe.Add(ix, 24)) + 88
+		__atomic_store_ptr = (*shidx)(unsafe.Pointer(ix)).Fh + 88
 		*(*uint64_t)(__ccgo_ptr(bp)) = epoch
 		libc.X__atomic_storeUint64(tls, __atomic_store_ptr, bp, int32(memory_order_release))
 	}
-}
-
-func Xshidx_publish(tls *libc.TLS, ix uintptr, epoch uint64_t) {
-	shidx_publish__ccgo_gp(tls, unsafe.Pointer(ix), epoch)
 }
 
 func Xshidx_head_epoch(tls *libc.TLS, ix uintptr, pgno uint32_t) (r uint64_t) {
@@ -56816,20 +56423,12 @@ func Xshidx_gc_floor(tls *libc.TLS, ix uintptr, floor uint64_t, base uint64_t) (
 // C documentation
 //
 //	// Tests: the count of free entries above what the list holds (what a holder that was killed inside an allocation used to leave).
-func shidx_test_overcount_free__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer) {
-	(*hdr)(unsafe.Pointer(*(*uintptr)(unsafe.Add(ix, 24)))).Fn_free = (*hdr)(unsafe.Pointer(*(*uintptr)(unsafe.Add(ix, 24)))).Fn_free + 1
-}
-
 func Xshidx_test_overcount_free(tls *libc.TLS, ix uintptr) {
-	shidx_test_overcount_free__ccgo_gp(tls, unsafe.Pointer(ix))
+	(*hdr)(unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)).Fn_free = (*hdr)(unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)).Fn_free + 1
 }
 
-func shidx_room__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer) (r uint32_t) {
-	return (*hdr)(unsafe.Pointer(*(*uintptr)(unsafe.Add(ix, 24)))).Fn_free + ((*hdr)(unsafe.Pointer(*(*uintptr)(unsafe.Add(ix, 24)))).Fmax_entries - (*hdr)(unsafe.Pointer(*(*uintptr)(unsafe.Add(ix, 24)))).Farena_top)
-}
-
-func Xshidx_room(tls *libc.TLS, ix uintptr) uint32_t {
-	return shidx_room__ccgo_gp(tls, unsafe.Pointer(ix))
+func Xshidx_room(tls *libc.TLS, ix uintptr) (r uint32_t) {
+	return (*hdr)(unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)).Fn_free + ((*hdr)(unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)).Fmax_entries - (*hdr)(unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)).Farena_top)
 }
 
 type __ccgo_fp__Xshidx_scan_3 = func(*libc.TLS, uintptr, uint32, uint64, uint64)
@@ -56837,10 +56436,9 @@ type __ccgo_fp__Xshidx_scan_3 = func(*libc.TLS, uintptr, uint32, uint64, uint64)
 func Xshidx_scan(tls *libc.TLS, ix uintptr, base uint64_t, upto uint64_t, __ccgo_fp_cb shidx_scan_fn, ctx uintptr) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
-	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, heads, v uintptr
+	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, h, heads, v uintptr
 	var b, bi, e, k, pgno, v2 uint32_t
 	var ep, v5 uint64_t
-	var h unsafe.Pointer
 	var _ /* __atomic_load_tmp at bp+0 */ uint32_t
 	var _ /* __atomic_load_tmp at bp+16 */ uint32_t
 	var _ /* __atomic_load_tmp at bp+24 */ uint64_t
@@ -56848,10 +56446,10 @@ func Xshidx_scan(tls *libc.TLS, ix uintptr, base uint64_t, upto uint64_t, __ccgo
 	var _ /* __atomic_load_tmp at bp+4 */ uint32_t
 	var _ /* __atomic_load_tmp at bp+8 */ uint64_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_load_ptr3, __atomic_load_ptr4, __atomic_load_ptr5, b, bi, e, ep, h, heads, k, pgno, v, v2, v5
-	h = unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)
+	h = (*shidx)(unsafe.Pointer(ix)).Fh
 	b = uint32(0)
 	for {
-		if !(b < *(*uint32_t)(unsafe.Add(h, 32))) {
+		if !(b < (*hdr)(unsafe.Pointer(h)).Fdir_n) {
 			break
 		}
 		{
@@ -56928,10 +56526,9 @@ func Xshidx_scan(tls *libc.TLS, ix uintptr, base uint64_t, upto uint64_t, __ccgo
 func gc_run(tls *libc.TLS, ix uintptr, f uint64_t, base uint64_t) (r uint64_t) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
-	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_store_ptr, __atomic_store_ptr1, hr uintptr
+	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_store_ptr, __atomic_store_ptr1, h, hr uintptr
 	var b, bi, i, k, keep, n, pgno, pgno1, w, w2, v2 uint32_t
 	var freed uint64_t
-	var h unsafe.Pointer
 	var more, more1 uint8
 	var _ /* __atomic_load_tmp at bp+0 */ uint32_t
 	var _ /* __atomic_load_tmp at bp+12 */ uint32_t
@@ -56939,20 +56536,20 @@ func gc_run(tls *libc.TLS, ix uintptr, f uint64_t, base uint64_t) (r uint64_t) {
 	var _ /* __atomic_store_tmp at bp+16 */ uint32_t
 	var _ /* __atomic_store_tmp at bp+8 */ uint32_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, __atomic_store_ptr, __atomic_store_ptr1, b, bi, freed, h, hr, i, k, keep, more, more1, n, pgno, pgno1, w, w2, v2
-	h = unsafe.Pointer((*shidx)(unsafe.Pointer(ix)).Fh)
+	h = (*shidx)(unsafe.Pointer(ix)).Fh
 	freed = uint64(0)
-	*(*uint64_t)(unsafe.Add(h, 176)) = *(*uint64_t)(unsafe.Add(h, 176)) + 1
-	*(*uint32_t)(unsafe.Add(h, 144)) = uint32(1)
-	if *(*uint32_t)(unsafe.Add(h, 140)) != 0 { // the candidate list lost entries: look at every page
-		*(*uint64_t)(unsafe.Add(h, 184)) = *(*uint64_t)(unsafe.Add(h, 184)) + 1
-		*(*uint32_t)(unsafe.Add(h, 140)) = uint32(0)
-		*(*uint32_t)(unsafe.Add(h, 136)) = uint32(0)
+	(*hdr)(unsafe.Pointer(h)).Fst_gc_runs = (*hdr)(unsafe.Pointer(h)).Fst_gc_runs + 1
+	(*hdr)(unsafe.Pointer(h)).Fgc_active = uint32(1)
+	if (*hdr)(unsafe.Pointer(h)).Fcand_overflow != 0 { // the candidate list lost entries: look at every page
+		(*hdr)(unsafe.Pointer(h)).Fst_gc_full = (*hdr)(unsafe.Pointer(h)).Fst_gc_full + 1
+		(*hdr)(unsafe.Pointer(h)).Fcand_overflow = uint32(0)
+		(*hdr)(unsafe.Pointer(h)).Fcand_n = uint32(0)
 		b = uint32(0)
 		for {
-			if !(b < *(*uint32_t)(unsafe.Add(h, 32))) {
+			if !(b < (*hdr)(unsafe.Pointer(h)).Fdir_n) {
 				break
 			}
-			if Xshidx_gc_hook != 0 && b == *(*uint32_t)(unsafe.Add(h, 32))/uint32(2) {
+			if Xshidx_gc_hook != 0 && b == (*hdr)(unsafe.Pointer(h)).Fdir_n/uint32(2) {
 				(*(*func(*libc.TLS))(unsafe.Pointer(&struct{ uintptr }{Xshidx_gc_hook})))(tls)
 			}
 			{
@@ -56994,7 +56591,7 @@ func gc_run(tls *libc.TLS, ix uintptr, f uint64_t, base uint64_t) (r uint64_t) {
 					}
 					w2 = v2
 					if w2 != 0 && !(w2&libc.Uint32FromUint32(0x80000000) != 0) {
-						cand_push(tls, unsafe.Pointer(ix), pgno)
+						cand_push(tls, ix, pgno)
 						{
 							__atomic_store_ptr1 = hr
 							*(*uint32_t)(__ccgo_ptr(bp + 16)) = w2 | libc.Uint32FromUint32(0x80000000)
@@ -57012,11 +56609,11 @@ func gc_run(tls *libc.TLS, ix uintptr, f uint64_t, base uint64_t) (r uint64_t) {
 			;
 			b = b + 1
 		}
-		*(*uint32_t)(unsafe.Add(h, 144)) = uint32(0)
+		(*hdr)(unsafe.Pointer(h)).Fgc_active = uint32(0)
 		return freed
 	}
-	n = *(*uint32_t)(unsafe.Add(h, 136))
-	*(*uint32_t)(unsafe.Add(h, 136)) = uint32(0)
+	n = (*hdr)(unsafe.Pointer(h)).Fcand_n
+	(*hdr)(unsafe.Pointer(h)).Fcand_n = uint32(0)
 	keep = uint32(0)
 	i = uint32(0)
 	for {
@@ -57038,26 +56635,22 @@ func gc_run(tls *libc.TLS, ix uintptr, f uint64_t, base uint64_t) (r uint64_t) {
 		;
 		i = i + 1
 	}
-	*(*uint32_t)(unsafe.Add(h, 136)) = keep
-	*(*uint32_t)(unsafe.Add(h, 144)) = uint32(0)
+	(*hdr)(unsafe.Pointer(h)).Fcand_n = keep
+	(*hdr)(unsafe.Pointer(h)).Fgc_active = uint32(0)
 	return freed
 }
 
 // C documentation
 //
 //	// A publisher died inside the lock: if it was in a collection, the candidate list may be short of pages that are marked as in it; the next collection looks at every page and rebuilds it.
-func shidx_gc_repair__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer) {
-	var h unsafe.Pointer
-	_ = h
-	h = unsafe.Pointer(*(*uintptr)(unsafe.Add(ix, 24)))
-	if *(*uint32_t)(unsafe.Add(h, 144)) != 0 {
-		*(*uint32_t)(unsafe.Add(h, 140)) = uint32(1)
-		*(*uint32_t)(unsafe.Add(h, 144)) = uint32(0)
-	}
-}
-
 func Xshidx_gc_repair(tls *libc.TLS, ix uintptr) {
-	shidx_gc_repair__ccgo_gp(tls, unsafe.Pointer(ix))
+	var h uintptr
+	_ = h
+	h = (*shidx)(unsafe.Pointer(ix)).Fh
+	if (*hdr)(unsafe.Pointer(h)).Fgc_active != 0 {
+		(*hdr)(unsafe.Pointer(h)).Fcand_overflow = uint32(1)
+		(*hdr)(unsafe.Pointer(h)).Fgc_active = uint32(0)
+	}
 }
 
 type __ccgo_fp__Xshidx_reap_1 = func(*libc.TLS, int32, uintptr) uint8
@@ -57125,32 +56718,28 @@ func Xshidx_reap(tls *libc.TLS, ix uintptr, __ccgo_fp_alive uintptr, ctx uintptr
 	return n
 }
 
-func shidx_stats_get__ccgo_gp(tls *libc.TLS, ix unsafe.Pointer, out unsafe.Pointer) {
+func Xshidx_stats_get(tls *libc.TLS, ix uintptr, out uintptr) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
 	var __atomic_load_ptr, h uintptr
 	var v1 uint64_t
 	var _ /* __atomic_load_tmp at bp+0 */ uint64_t
 	_, _, _ = __atomic_load_ptr, h, v1
-	h = *(*uintptr)(unsafe.Add(ix, 24))
-	*(*uint64_t)(out) = (*hdr)(unsafe.Pointer(h)).Fst_installs
-	*(*uint64_t)(unsafe.Add(out, 8)) = (*hdr)(unsafe.Pointer(h)).Fst_live
-	*(*uint64_t)(unsafe.Add(out, 16)) = (*hdr)(unsafe.Pointer(h)).Fst_freed
-	*(*uint64_t)(unsafe.Add(out, 24)) = uint64((*hdr)(unsafe.Pointer(h)).Fblocks_top)
-	*(*uint64_t)(unsafe.Add(out, 32)) = (*hdr)(unsafe.Pointer(h)).Fst_gc_runs
-	*(*uint64_t)(unsafe.Add(out, 40)) = (*hdr)(unsafe.Pointer(h)).Fst_gc_full
-	*(*uint64_t)(unsafe.Add(out, 48)) = uint64((*hdr)(unsafe.Pointer(h)).Fmax_entries)
-	*(*uint64_t)(unsafe.Add(out, 56)) = uint64((*hdr)(unsafe.Pointer(h)).Farena_top)
+	h = (*shidx)(unsafe.Pointer(ix)).Fh
+	(*shidx_stats)(unsafe.Pointer(out)).Finstalls = (*hdr)(unsafe.Pointer(h)).Fst_installs
+	(*shidx_stats)(unsafe.Pointer(out)).Fversions_live = (*hdr)(unsafe.Pointer(h)).Fst_live
+	(*shidx_stats)(unsafe.Pointer(out)).Fversions_freed = (*hdr)(unsafe.Pointer(h)).Fst_freed
+	(*shidx_stats)(unsafe.Pointer(out)).Fblocks = uint64((*hdr)(unsafe.Pointer(h)).Fblocks_top)
+	(*shidx_stats)(unsafe.Pointer(out)).Fgc_runs = (*hdr)(unsafe.Pointer(h)).Fst_gc_runs
+	(*shidx_stats)(unsafe.Pointer(out)).Fgc_full_scans = (*hdr)(unsafe.Pointer(h)).Fst_gc_full
+	(*shidx_stats)(unsafe.Pointer(out)).Fentries_cap = uint64((*hdr)(unsafe.Pointer(h)).Fmax_entries)
+	(*shidx_stats)(unsafe.Pointer(out)).Fentries_used = uint64((*hdr)(unsafe.Pointer(h)).Farena_top)
 	{
 		__atomic_load_ptr = h + 192
 		libc.X__atomic_loadUint64(tls, __atomic_load_ptr, bp, int32(memory_order_relaxed))
 		v1 = *(*uint64_t)(__ccgo_ptr(bp))
 	}
-	*(*uint64_t)(unsafe.Add(out, 64)) = v1
-}
-
-func Xshidx_stats_get(tls *libc.TLS, ix uintptr, out uintptr) {
-	shidx_stats_get__ccgo_gp(tls, unsafe.Pointer(ix), unsafe.Pointer(out))
+	(*shidx_stats)(unsafe.Pointer(out)).Fhazards = v1
 }
 
 const MW_CONFLICT6 = 0x4d57
@@ -57209,8 +56798,8 @@ _5:
 
 var c12 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 
-func db_mp_flag(tls *libc.TLS, lane unsafe.Pointer) (r uint8) {
-	return (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fmp
+func db_mp_flag(tls *libc.TLS, lane uintptr) (r uint8) {
+	return (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fmp
 }
 
 // C documentation
@@ -57326,16 +56915,12 @@ var c13 = -libc.Int32FromInt32(__INT_MAX__1) - libc.Int32FromInt32(1)
 // C documentation
 //
 //	// The turn of a hot spot is given back as soon as the commit that holds it is installed (speculative snapshots): the next holder reads it at once, it does not wait for the fsync.
-func mw_lane_turn_release__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
-	if !(*(*uint8)(unsafe.Add(lane, 360)) != 0) || (*mw_db)(unsafe.Pointer(*(*uintptr)(lane))).Fmp != 0 || *(*uint8)(unsafe.Add(lane, 168)) != 0 {
+func Xmw_lane_turn_release(tls *libc.TLS, lane uintptr) {
+	if !((*mw_lane)(unsafe.Pointer(lane)).Fholds_hot != 0) || (*mw_db)(unsafe.Pointer((*mw_lane)(unsafe.Pointer(lane)).Fdb)).Fmp != 0 || (*mw_lane)(unsafe.Pointer(lane)).Fhot_shared != 0 {
 		return
 	}
-	*(*uint8)(unsafe.Add(lane, 360)) = libc.BoolUint8(false1 != 0)
-	libc.X__atomic_fetch_subInt32(tls, *(*uintptr)(lane)+2672, libc.Int32FromInt32(1), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
-}
-
-func Xmw_lane_turn_release(tls *libc.TLS, lane uintptr) {
-	mw_lane_turn_release__ccgo_gp(tls, unsafe.Pointer(lane))
+	(*mw_lane)(unsafe.Pointer(lane)).Fholds_hot = libc.BoolUint8(false1 != 0)
+	libc.X__atomic_fetch_subInt32(tls, (*mw_lane)(unsafe.Pointer(lane)).Fdb+2672, libc.Int32FromInt32(1), libc.Int32FromInt32(__ATOMIC_SEQ_CST))
 }
 
 // C documentation
@@ -57343,7 +56928,7 @@ func Xmw_lane_turn_release(tls *libc.TLS, lane uintptr) {
 //	// A speculative snapshot that ends without a commit of its own (the write statement changed nothing, or the transaction was rolled back) may have shown the application rows of commits
 //	// that are not durable yet: the transaction ends only once they are (or the database failed, or they were taken back). A commit needs none of this: it is acknowledged when its own record
 //	// is durable, and the log is durable as a prefix.
-func mw_lane_spec_settle__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
+func Xmw_lane_spec_settle(tls *libc.TLS, lane uintptr) {
 	bp := tls.Alloc(48)
 	defer tls.Free(48)
 	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, db uintptr
@@ -57356,12 +56941,12 @@ func mw_lane_spec_settle__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
 	var _ /* __atomic_load_tmp at bp+8 */ int32
 	var _ /* ts at bp+24 */ timespec
 	_, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr2, db, i, s, v2, v3, v4, v5, v6
-	if !(*(*uint8)(unsafe.Add(lane, 362)) != 0) {
+	if !((*mw_lane)(unsafe.Pointer(lane)).Fspec != 0) {
 		return
 	}
-	*(*uint8)(unsafe.Add(lane, 362)) = libc.BoolUint8(false1 != 0)
-	db = *(*uintptr)(lane)
-	s = *(*uint64_t)(unsafe.Add(lane, 272))
+	(*mw_lane)(unsafe.Pointer(lane)).Fspec = libc.BoolUint8(false1 != 0)
+	db = (*mw_lane)(unsafe.Pointer(lane)).Fdb
+	s = (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fsnapshot_epoch
 	i = uint32(0)
 	for {
 		{
@@ -57383,7 +56968,7 @@ func mw_lane_spec_settle__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
 				v5 = *(*uint64_t)(__ccgo_ptr(bp + 16))
 			}
 		}
-		if !(v6 && v5 == *(*uint64_t)(unsafe.Add(lane, 368))) {
+		if !(v6 && v5 == (*mw_lane)(unsafe.Pointer(lane)).Fspec_gen) {
 			break
 		}
 		if i < uint32(64) {
@@ -57399,10 +56984,6 @@ func mw_lane_spec_settle__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
 		;
 		i = i + 1
 	}
-}
-
-func Xmw_lane_spec_settle(tls *libc.TLS, lane uintptr) {
-	mw_lane_spec_settle__ccgo_gp(tls, unsafe.Pointer(lane))
 }
 
 func Xmw_lane_init(tls *libc.TLS, lane uintptr, db uintptr) {
@@ -57838,7 +57419,7 @@ func Xmw_lane_snapshot_end(tls *libc.TLS, lane uintptr) {
 	}
 	// (not after a commit: it waited for its own record; not after a refusal: the application was told that the transaction failed; not for the helper of the rebase: the transaction it replays is told the outcome of its own commit)
 	if (*mw_lane)(unsafe.Pointer(lane)).Fspec != 0 && (*mw_lane)(unsafe.Pointer(lane)).Ftx.Fstate == int32(MW_TX_ACTIVE) && !((*mw_lane)(unsafe.Pointer(lane)).Frb_helper != 0) {
-		mw_lane_spec_settle__ccgo_gp(tls, unsafe.Pointer(lane))
+		Xmw_lane_spec_settle(tls, lane)
 	}
 	(*mw_lane)(unsafe.Pointer(lane)).Fspec = libc.BoolUint8(false1 != 0)
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_enter})))(tls, (*mw_db)(unsafe.Pointer(db)).Fmu)
@@ -57869,7 +57450,7 @@ func Xmw_lane_snapshot_end(tls *libc.TLS, lane uintptr) {
 		(*mw_lane)(unsafe.Pointer(lane)).Fhot_shared = libc.BoolUint8(false1 != 0)
 	}
 	if (*mw_lane)(unsafe.Pointer(lane)).Fddl_active != 0 {
-		mw_lane_ddl_end__ccgo_gp(tls, unsafe.Pointer(lane))
+		Xmw_lane_ddl_end(tls, lane)
 	}
 	if (*mw_db)(unsafe.Pointer(db)).Fmp != 0 {
 		(*mw_lane)(unsafe.Pointer(lane)).Frecent_writer = libc.BoolUint8((*mw_lane)(unsafe.Pointer(lane)).Ftx.Fis_writer != 0)
@@ -57909,8 +57490,7 @@ func Xmw_lane_snapshot_end(tls *libc.TLS, lane uintptr) {
 func Xmw_db_oldest_active_snapshot(tls *libc.TLS, db1 uintptr) (r uint64_t) {
 	bp := tls.Alloc(16)
 	defer tls.Free(16)
-	var __atomic_load_ptr, v1 uintptr
-	var l unsafe.Pointer
+	var __atomic_load_ptr, l, v1 uintptr
 	var oldest, v2, v5 uint64_t
 	var v4 uint64
 	var _ /* __atomic_load_tmp at bp+0 */ uint64_t
@@ -57931,18 +57511,18 @@ func Xmw_db_oldest_active_snapshot(tls *libc.TLS, db1 uintptr) (r uint64_t) {
 	goto _3
 _3:
 	oldest = v2
-	l = unsafe.Pointer((*mw_db)(unsafe.Pointer(db1)).Factive)
+	l = (*mw_db)(unsafe.Pointer(db1)).Factive
 	for {
-		if !(l != nil) {
+		if !(l != 0) {
 			break
 		}
-		if *(*uint64_t)(unsafe.Add(l, 272)) < oldest {
-			oldest = *(*uint64_t)(unsafe.Add(l, 272))
+		if (*mw_lane)(unsafe.Pointer(l)).Ftx.Fsnapshot_epoch < oldest {
+			oldest = (*mw_lane)(unsafe.Pointer(l)).Ftx.Fsnapshot_epoch
 		}
 		goto _6
 	_6:
 		;
-		l = unsafe.Pointer(*(*uintptr)(unsafe.Add(l, 384)))
+		l = (*mw_lane)(unsafe.Pointer(l)).Fnext_active
 	}
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_leave})))(tls, (*mw_db)(unsafe.Pointer(db1)).Fmu)
 	return oldest
@@ -57951,17 +57531,17 @@ _3:
 // C documentation
 //
 //	// WAL-index header fields (native byte order): iChange at 8, mxFrame at 16.
-func hdr_read(tls *libc.TLS, lane unsafe.Pointer, change uintptr, frames uintptr) {
+func hdr_read(tls *libc.TLS, lane uintptr, change uintptr, frames uintptr) {
 	var v1 uint32_t
 	_ = v1
 	v1 = libc.Uint32FromInt32(0)
 	*(*uint32_t)(__ccgo_ptr(frames)) = v1
 	*(*uint32_t)(__ccgo_ptr(change)) = v1
-	if !(*(*uintptr)(unsafe.Add(lane, 8760)) != 0) {
+	if !((*mw_lane)(unsafe.Pointer(lane)).Fshm0 != 0) {
 		return
 	}
-	libc.Xmemcpy(tls, change, *(*uintptr)(unsafe.Add(lane, 8760))+libc.UintptrFromInt32(8), uint64(4))
-	libc.Xmemcpy(tls, frames, *(*uintptr)(unsafe.Add(lane, 8760))+libc.UintptrFromInt32(16), uint64(4))
+	libc.Xmemcpy(tls, change, (*mw_lane)(unsafe.Pointer(lane)).Fshm0+libc.UintptrFromInt32(8), uint64(4))
+	libc.Xmemcpy(tls, frames, (*mw_lane)(unsafe.Pointer(lane)).Fshm0+libc.UintptrFromInt32(16), uint64(4))
 }
 
 // C documentation
@@ -58029,21 +57609,21 @@ func Xmw_lane_on_shm_lock(tls *libc.TLS, lane uintptr, ofst int32, flags int32) 
 					} // another process runs a schema change
 				}
 				(*mw_lane)(unsafe.Pointer(lane)).Fwrite_locked = libc.BoolUint8(true1 != 0)
-				if db_mp_flag(tls, unsafe.Pointer(lane)) != 0 {
+				if db_mp_flag(tls, lane) != 0 {
 					Xmw_mp_writing(tls, lane, libc.BoolUint8(true1 != 0))
 				}
 				(*mw_lane)(unsafe.Pointer(lane)).Ftx.Fis_writer = int32(1)
-				hdr_read(tls, unsafe.Pointer(lane), lane+8768, lane+8772)
+				hdr_read(tls, lane, lane+8768, lane+8772)
 			} else {
 				if (*mw_lane)(unsafe.Pointer(lane)).Fwrite_locked != 0 {
 					(*mw_lane)(unsafe.Pointer(lane)).Fwrite_locked = libc.BoolUint8(false1 != 0)
-					if db_mp_flag(tls, unsafe.Pointer(lane)) != 0 {
+					if db_mp_flag(tls, lane) != 0 {
 						Xmw_mp_writing(tls, lane, libc.BoolUint8(false1 != 0))
 					}
 					if (*mw_lane)(unsafe.Pointer(lane)).Fprivate_mode != 0 {
 						return SQLITE_OK
 					}
-					hdr_read(tls, unsafe.Pointer(lane), bp+8, bp+12)
+					hdr_read(tls, lane, bp+8, bp+12)
 					if *(*uint32_t)(__ccgo_ptr(bp + 8)) != (*mw_lane)(unsafe.Pointer(lane)).Fhdr_change_at_lock || *(*uint32_t)(__ccgo_ptr(bp + 12)) != (*mw_lane)(unsafe.Pointer(lane)).Fhdr_frames_at_lock { // WAL grew: a commit happened
 						(*mw_lane)(unsafe.Pointer(lane)).Ftx.Fcommit_epoch = uint64(int32(libc.X__atomic_fetch_addUint64(tls, (*mw_lane)(unsafe.Pointer(lane)).Fdb+48, uint64(libc.Int32FromInt32(1)), libc.Int32FromInt32(__ATOMIC_SEQ_CST))) + int32(1))
 						(*mw_lane)(unsafe.Pointer(lane)).Ftx.Fstate = int32(MW_TX_COMMITTED)
@@ -58059,13 +57639,12 @@ func Xmw_lane_on_shm_lock(tls *libc.TLS, lane uintptr, ofst int32, flags int32) 
 	return SQLITE_OK
 }
 
-func mw_lane_fill_stats__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, st uintptr) {
+func Xmw_lane_fill_stats(tls *libc.TLS, lane uintptr, st uintptr) {
 	bp := tls.Alloc(320)
 	defer tls.Free(320)
-	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr10, __atomic_load_ptr11, __atomic_load_ptr12, __atomic_load_ptr13, __atomic_load_ptr14, __atomic_load_ptr15, __atomic_load_ptr16, __atomic_load_ptr17, __atomic_load_ptr18, __atomic_load_ptr19, __atomic_load_ptr2, __atomic_load_ptr20, __atomic_load_ptr21, __atomic_load_ptr22, __atomic_load_ptr23, __atomic_load_ptr24, __atomic_load_ptr25, __atomic_load_ptr26, __atomic_load_ptr27, __atomic_load_ptr28, __atomic_load_ptr29, __atomic_load_ptr3, __atomic_load_ptr30, __atomic_load_ptr31, __atomic_load_ptr32, __atomic_load_ptr33, __atomic_load_ptr34, __atomic_load_ptr35, __atomic_load_ptr36, __atomic_load_ptr37, __atomic_load_ptr38, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, db2, store, v1, v27 uintptr
+	var __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr10, __atomic_load_ptr11, __atomic_load_ptr12, __atomic_load_ptr13, __atomic_load_ptr14, __atomic_load_ptr15, __atomic_load_ptr16, __atomic_load_ptr17, __atomic_load_ptr18, __atomic_load_ptr19, __atomic_load_ptr2, __atomic_load_ptr20, __atomic_load_ptr21, __atomic_load_ptr22, __atomic_load_ptr23, __atomic_load_ptr24, __atomic_load_ptr25, __atomic_load_ptr26, __atomic_load_ptr27, __atomic_load_ptr28, __atomic_load_ptr29, __atomic_load_ptr3, __atomic_load_ptr30, __atomic_load_ptr31, __atomic_load_ptr32, __atomic_load_ptr33, __atomic_load_ptr34, __atomic_load_ptr35, __atomic_load_ptr36, __atomic_load_ptr37, __atomic_load_ptr38, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, db2, l, store, v1, v27 uintptr
 	var base_epoch, t, t0, v, v2, v5 uint64_t
 	var i uint32
-	var l unsafe.Pointer
 	var v4 uint64
 	var v9 uint32_t
 	var _ /* __atomic_load_tmp at bp+0 */ uint64_t
@@ -58108,7 +57687,7 @@ func mw_lane_fill_stats__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer, st uintptr)
 	var _ /* __atomic_load_tmp at bp+88 */ uint64_t
 	var _ /* __atomic_load_tmp at bp+96 */ uint64_t
 	_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _ = __atomic_load_ptr, __atomic_load_ptr1, __atomic_load_ptr10, __atomic_load_ptr11, __atomic_load_ptr12, __atomic_load_ptr13, __atomic_load_ptr14, __atomic_load_ptr15, __atomic_load_ptr16, __atomic_load_ptr17, __atomic_load_ptr18, __atomic_load_ptr19, __atomic_load_ptr2, __atomic_load_ptr20, __atomic_load_ptr21, __atomic_load_ptr22, __atomic_load_ptr23, __atomic_load_ptr24, __atomic_load_ptr25, __atomic_load_ptr26, __atomic_load_ptr27, __atomic_load_ptr28, __atomic_load_ptr29, __atomic_load_ptr3, __atomic_load_ptr30, __atomic_load_ptr31, __atomic_load_ptr32, __atomic_load_ptr33, __atomic_load_ptr34, __atomic_load_ptr35, __atomic_load_ptr36, __atomic_load_ptr37, __atomic_load_ptr38, __atomic_load_ptr4, __atomic_load_ptr5, __atomic_load_ptr6, __atomic_load_ptr7, __atomic_load_ptr8, __atomic_load_ptr9, base_epoch, db2, i, l, store, t, t0, v, v1, v2, v27, v4, v5, v9
-	db2 = *(*uintptr)(lane)
+	db2 = (*mw_lane)(unsafe.Pointer(lane)).Fdb
 	libc.Xmemset(tls, st, 0, uint64(336))
 	v1 = db2
 	if (*mw_db)(unsafe.Pointer(v1)).Fmp_req != 0 {
@@ -58127,16 +57706,16 @@ _3:
 	(*mw_db_stats)(unsafe.Pointer(st)).Fepoch = v2
 	(*mw_db_stats)(unsafe.Pointer(st)).Foldest_active_snapshot = Xmw_db_oldest_active_snapshot(tls, db2)
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_enter})))(tls, (*mw_db)(unsafe.Pointer(db2)).Fmu)
-	l = unsafe.Pointer((*mw_db)(unsafe.Pointer(db2)).Factive)
+	l = (*mw_db)(unsafe.Pointer(db2)).Factive
 	for {
-		if !(l != nil) {
+		if !(l != 0) {
 			break
 		}
 		(*mw_db_stats)(unsafe.Pointer(st)).Fsnapshot_count = (*mw_db_stats)(unsafe.Pointer(st)).Fsnapshot_count + 1
 		goto _6
 	_6:
 		;
-		l = unsafe.Pointer(*(*uintptr)(unsafe.Add(l, 384)))
+		l = (*mw_lane)(unsafe.Pointer(l)).Fnext_active
 	}
 	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_leave})))(tls, (*mw_db)(unsafe.Pointer(db2)).Fmu)
 	{
@@ -58425,10 +58004,6 @@ _29:
 	}
 }
 
-func Xmw_lane_fill_stats(tls *libc.TLS, lane uintptr, st uintptr) {
-	mw_lane_fill_stats__ccgo_gp(tls, unsafe.Pointer(lane), st)
-}
-
 // MARK: - db_version reservation and the sync frontier -
 //
 // MARK: - exclusive schema barrier -
@@ -58456,8 +58031,7 @@ _1:
 func Xmw_lane_ddl_begin(tls *libc.TLS, lane uintptr) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
-	var db uintptr
-	var l unsafe.Pointer
+	var db, l uintptr
 	var waited, writers, v1 int32
 	var _ /* ts at bp+16 */ timespec
 	var _ /* until at bp+0 */ timespec
@@ -58496,18 +58070,18 @@ func Xmw_lane_ddl_begin(tls *libc.TLS, lane uintptr) {
 		}
 		writers = 0
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_enter})))(tls, (*mw_db)(unsafe.Pointer(db)).Fmu)
-		l = unsafe.Pointer((*mw_db)(unsafe.Pointer(db)).Factive)
+		l = (*mw_db)(unsafe.Pointer(db)).Factive
 		for {
-			if !(l != nil) {
+			if !(l != 0) {
 				break
 			}
-			if uintptr(l) != lane && *(*uint8)(unsafe.Add(l, 377)) != 0 {
+			if l != lane && (*mw_lane)(unsafe.Pointer(l)).Fwrite_locked != 0 {
 				writers = writers + 1
 			}
 			goto _4
 		_4:
 			;
-			l = unsafe.Pointer(*(*uintptr)(unsafe.Add(l, 384)))
+			l = (*mw_lane)(unsafe.Pointer(l)).Fnext_active
 		}
 		(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines1)(unsafe.Pointer(Xsqlite3_api)).Fmutex_leave})))(tls, (*mw_db)(unsafe.Pointer(db)).Fmu)
 		if writers == 0 {
@@ -58524,24 +58098,20 @@ func Xmw_lane_ddl_begin(tls *libc.TLS, lane uintptr) {
 	}
 }
 
-func mw_lane_ddl_end__ccgo_gp(tls *libc.TLS, lane unsafe.Pointer) {
+func Xmw_lane_ddl_end(tls *libc.TLS, lane uintptr) {
 	var db uintptr
 	_ = db
-	db = *(*uintptr)(lane)
+	db = (*mw_lane)(unsafe.Pointer(lane)).Fdb
 	if (*mw_db)(unsafe.Pointer(db)).Fmp != 0 {
 		Xmw_mp_ddl_end(tls, db)
 	}
 	libc.Xpthread_mutex_lock(tls, db+104)
-	if (*mw_db)(unsafe.Pointer(db)).Fddl_owner == uintptr(lane) {
+	if (*mw_db)(unsafe.Pointer(db)).Fddl_owner == lane {
 		(*mw_db)(unsafe.Pointer(db)).Fddl_owner = libc.UintptrFromInt32(0)
 	}
-	*(*uint8)(unsafe.Add(lane, 376)) = libc.BoolUint8(false1 != 0)
+	(*mw_lane)(unsafe.Pointer(lane)).Fddl_active = libc.BoolUint8(false1 != 0)
 	libc.Xpthread_cond_broadcast(tls, db+112)
 	libc.Xpthread_mutex_unlock(tls, db+104)
-}
-
-func Xmw_lane_ddl_end(tls *libc.TLS, lane uintptr) {
-	mw_lane_ddl_end__ccgo_gp(tls, unsafe.Pointer(lane))
 }
 
 const MW_FCNTL_DBSTATS3 = 1297547266
@@ -58886,7 +58456,7 @@ func mw_writes_stmt(tls *libc.TLS, st uintptr) (r uint8) {
 	return libc.BoolUint8(libc.Xstrcmp(tls, bp, __ccgo_ts+6801) == 0 || libc.Xstrcmp(tls, bp, __ccgo_ts+1806) == 0)
 }
 
-func mw_trace_cb__ccgo_gp(tls *libc.TLS, type1 uint32, ctx unsafe.Pointer, p uintptr, x unsafe.Pointer) (r int32) {
+func mw_trace_cb(tls *libc.TLS, type1 uint32, ctx uintptr, p uintptr, x uintptr) (r int32) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var sql, st uintptr
@@ -58903,7 +58473,7 @@ func mw_trace_cb__ccgo_gp(tls *libc.TLS, type1 uint32, ctx unsafe.Pointer, p uin
 		*(*int32)(__ccgo_ptr(bp)) = libc.BoolInt32(type1 == uint32(SQLITE_TRACE_STMT1))
 		(*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Ffile_control})))(tls, (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st), __ccgo_ts+4294, int32(MW_FCNTL_WRITE_INTENT3), bp)
 	}
-	if ctx != nil { // a mw_rebase=1 connection: what the transaction reads (mw_lane_reads_unchanged)
+	if uint64(ctx) != uint64(0) { // a mw_rebase=1 connection: what the transaction reads (mw_lane_reads_unchanged)
 		*(*mw_stmt_note)(__ccgo_ptr(bp + 8)) = mw_stmt_note{
 			Fending:     libc.BoolInt32(type1 == uint32(SQLITE_TRACE_PROFILE1)),
 			Fautocommit: (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fget_autocommit})))(tls, (*(*func(*libc.TLS, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fdb_handle})))(tls, st)),
@@ -58926,27 +58496,19 @@ func mw_trace_cb__ccgo_gp(tls *libc.TLS, type1 uint32, ctx unsafe.Pointer, p uin
 	return 0
 }
 
-func mw_trace_cb(tls *libc.TLS, type1 uint32, ctx uintptr, p uintptr, x uintptr) int32 {
-	return mw_trace_cb__ccgo_gp(tls, type1, unsafe.Pointer(ctx), p, unsafe.Pointer(x))
-}
-
-func mw_connection_init__ccgo_gp(tls *libc.TLS, db uintptr, err unsafe.Pointer, api unsafe.Pointer) (r int32) {
+func mw_connection_init(tls *libc.TLS, db uintptr, err uintptr, api uintptr) (r int32) {
 	var fn, v1 uintptr
 	_, _ = fn, v1
 	_ = err
 	_ = api
 	fn = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fdb_filename})))(tls, db, __ccgo_ts+4294)
 	if fn != 0 && *(*int8)(__ccgo_ptr(fn)) != 0 && (*(*func(*libc.TLS, uintptr, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Furi_boolean})))(tls, fn, __ccgo_ts+6811, 0) != 0 {
-		v1 = libc.UintptrFromInt32(1)
+		v1 = db
 	} else {
 		v1 = libc.UintptrFromInt32(0)
 	}
 	(*(*func(*libc.TLS, uintptr, uint32, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Ftrace_v2})))(tls, db, uint32(libc.Int32FromInt32(SQLITE_TRACE_STMT1)|libc.Int32FromInt32(SQLITE_TRACE_PROFILE1)), __ccgo_fp(mw_trace_cb), v1)
 	return SQLITE_OK
-}
-
-func mw_connection_init(tls *libc.TLS, db uintptr, err uintptr, api uintptr) int32 {
-	return mw_connection_init__ccgo_gp(tls, db, unsafe.Pointer(err), unsafe.Pointer(api))
 }
 
 func Xmw_vfs_set_enabled_default(tls *libc.TLS, enabled int32) {
@@ -58960,15 +58522,15 @@ func Xmw_vfs_set_trace(tls *libc.TLS, __ccgo_fp_fn mw_trace_fn, arg uintptr) {
 	mw_sink = __ccgo_fp_fn
 }
 
-func mw_ev__ccgo_gp(tls *libc.TLS, e mw_event_t, f unsafe.Pointer, a int64_t, b int64_t, flags int32) {
+func Xmw_ev(tls *libc.TLS, e mw_event_t, f uintptr, a int64_t, b int64_t, flags int32) {
 	var fn mw_trace_fn
 	var v1 uintptr
 	_, _ = fn, v1
 	libc.X__atomic_fetch_addUint64(tls, uintptr(unsafe.Pointer(&mw_counts))+uintptr(e)*8, uint64(libc.Int32FromInt32(1)), int32(memory_order_relaxed))
 	fn = mw_sink
 	if fn != 0 {
-		if f != nil {
-			v1 = *(*uintptr)(unsafe.Add(f, 16))
+		if f != 0 {
+			v1 = (*mw_file)(unsafe.Pointer(f)).Fname
 		} else {
 			v1 = libc.UintptrFromInt32(0)
 		}
@@ -58976,119 +58538,77 @@ func mw_ev__ccgo_gp(tls *libc.TLS, e mw_event_t, f unsafe.Pointer, a int64_t, b 
 	}
 }
 
-func Xmw_ev(tls *libc.TLS, e mw_event_t, f uintptr, a int64_t, b int64_t, flags int32) {
-	mw_ev__ccgo_gp(tls, e, unsafe.Pointer(f), a, b, flags)
-}
-
 // MARK: - sqlite3_io_methods -
 
-func mw_close__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer) (r int32) {
-	var db uintptr
-	var f unsafe.Pointer
+func mw_close(tls *libc.TLS, pf uintptr) (r int32) {
+	var db, f uintptr
 	var rc, v1 int32
 	_, _, _, _ = db, f, rc, v1
 	f = pf
-	mw_ev__ccgo_gp(tls, int32(MW_EV_CLOSE), f, 0, 0, 0)
-	if *(*uintptr)(unsafe.Add(f, 24)) != 0 {
-		Xmw_lane_snapshot_end(tls, *(*uintptr)(unsafe.Add(f, 24)))
-		db = (*mw_lane)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 24)))).Fdb
-		Xmw_lane_free(tls, *(*uintptr)(unsafe.Add(f, 24)))
-		*(*uintptr)(unsafe.Add(f, 24)) = libc.UintptrFromInt32(0)
+	Xmw_ev(tls, int32(MW_EV_CLOSE), f, 0, 0, 0)
+	if (*mw_file)(unsafe.Pointer(f)).Flane != 0 {
+		Xmw_lane_snapshot_end(tls, (*mw_file)(unsafe.Pointer(f)).Flane)
+		db = (*mw_lane)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Flane)).Fdb
+		Xmw_lane_free(tls, (*mw_file)(unsafe.Pointer(f)).Flane)
+		(*mw_file)(unsafe.Pointer(f)).Flane = libc.UintptrFromInt32(0)
 		Xmw_db_release(tls, db)
 	}
-	if (*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods != 0 {
-		v1 = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(f, 8)))).FpMethods)).FxClose})))(tls, *(*uintptr)(unsafe.Add(f, 8)))
+	if (*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods != 0 {
+		v1 = (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1)).FpMethods)).FxClose})))(tls, (*mw_file)(unsafe.Pointer(f)).Freal1)
 	} else {
 		v1 = SQLITE_OK
 	}
 	rc = v1
-	*(*uintptr)(f) = libc.UintptrFromInt32(0)
+	(*mw_file)(unsafe.Pointer(f)).Fbase.FpMethods = libc.UintptrFromInt32(0)
 	return rc
 }
 
-func mw_close(tls *libc.TLS, pf uintptr) int32 {
-	return mw_close__ccgo_gp(tls, unsafe.Pointer(pf))
+func mw_read(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_READ), pf, off, int64(n), 0)
+	return (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxRead})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, buf, n, off)
 }
 
-func mw_read__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, buf uintptr, n int32, off sqlite3_int64) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_READ), pf, off, int64(n), 0)
-	return (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxRead})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), buf, n, off)
+func mw_write(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_WRITE), pf, off, int64(n), 0)
+	return (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxWrite})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, buf, n, off)
 }
 
-func mw_read(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64) int32 {
-	return mw_read__ccgo_gp(tls, unsafe.Pointer(pf), buf, n, off)
+func mw_truncate(tls *libc.TLS, pf uintptr, size sqlite3_int64) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_TRUNCATE), pf, size, 0, 0)
+	return (*(*func(*libc.TLS, uintptr, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxTruncate})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, size)
 }
 
-func mw_write__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, buf uintptr, n int32, off sqlite3_int64) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_WRITE), pf, off, int64(n), 0)
-	return (*(*func(*libc.TLS, uintptr, uintptr, int32, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxWrite})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), buf, n, off)
+func mw_sync(tls *libc.TLS, pf uintptr, flags int32) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_SYNC), pf, 0, 0, flags)
+	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxSync})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, flags)
 }
 
-func mw_write(tls *libc.TLS, pf uintptr, buf uintptr, n int32, off sqlite3_int64) int32 {
-	return mw_write__ccgo_gp(tls, unsafe.Pointer(pf), buf, n, off)
+func mw_filesize(tls *libc.TLS, pf uintptr, size uintptr) (r int32) {
+	return (*(*func(*libc.TLS, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxFileSize})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, size)
 }
 
-func mw_truncate__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, size sqlite3_int64) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_TRUNCATE), pf, size, 0, 0)
-	return (*(*func(*libc.TLS, uintptr, sqlite3_int64) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxTruncate})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), size)
+func mw_lock(tls *libc.TLS, pf uintptr, l int32) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_LOCK), pf, int64(l), 0, 0)
+	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxLock})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, l)
 }
 
-func mw_truncate(tls *libc.TLS, pf uintptr, size sqlite3_int64) int32 {
-	return mw_truncate__ccgo_gp(tls, unsafe.Pointer(pf), size)
+func mw_unlock(tls *libc.TLS, pf uintptr, l int32) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_UNLOCK), pf, int64(l), 0, 0)
+	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxUnlock})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, l)
 }
 
-func mw_sync__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, flags int32) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_SYNC), pf, 0, 0, flags)
-	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxSync})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), flags)
+func mw_check_reserved(tls *libc.TLS, pf uintptr, out uintptr) (r int32) {
+	return (*(*func(*libc.TLS, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxCheckReservedLock})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, out)
 }
 
-func mw_sync(tls *libc.TLS, pf uintptr, flags int32) int32 {
-	return mw_sync__ccgo_gp(tls, unsafe.Pointer(pf), flags)
-}
-
-func mw_filesize__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, size uintptr) (r int32) {
-	return (*(*func(*libc.TLS, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxFileSize})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), size)
-}
-
-func mw_filesize(tls *libc.TLS, pf uintptr, size uintptr) int32 {
-	return mw_filesize__ccgo_gp(tls, unsafe.Pointer(pf), size)
-}
-
-func mw_lock__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, l int32) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_LOCK), pf, int64(l), 0, 0)
-	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxLock})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), l)
-}
-
-func mw_lock(tls *libc.TLS, pf uintptr, l int32) int32 {
-	return mw_lock__ccgo_gp(tls, unsafe.Pointer(pf), l)
-}
-
-func mw_unlock__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, l int32) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_UNLOCK), pf, int64(l), 0, 0)
-	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxUnlock})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), l)
-}
-
-func mw_unlock(tls *libc.TLS, pf uintptr, l int32) int32 {
-	return mw_unlock__ccgo_gp(tls, unsafe.Pointer(pf), l)
-}
-
-func mw_check_reserved__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, out uintptr) (r int32) {
-	return (*(*func(*libc.TLS, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxCheckReservedLock})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), out)
-}
-
-func mw_check_reserved(tls *libc.TLS, pf uintptr, out uintptr) int32 {
-	return mw_check_reserved__ccgo_gp(tls, unsafe.Pointer(pf), out)
-}
-
-func mw_file_control__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, op int32, arg uintptr) (r int32) {
+func mw_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) (r int32) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
-	var lane uintptr
-	var pz unsafe.Pointer
+	var lane, pz uintptr
 	var rc int32
 	_, _, _ = lane, pz, rc
-	mw_ev__ccgo_gp(tls, int32(MW_EV_FILECONTROL), pf, int64(op), 0, 0)
-	lane = *(*uintptr)(unsafe.Add(pf, 24))
+	Xmw_ev(tls, int32(MW_EV_FILECONTROL), pf, int64(op), 0, 0)
+	lane = (*mw_file)(unsafe.Pointer(pf)).Flane
 	if lane != 0 && op == int32(MW_FCNTL_TXINFO5) {
 		*(*mw_tx_info)(__ccgo_ptr(arg)) = (*mw_lane)(unsafe.Pointer(lane)).Ftx
 		return SQLITE_OK
@@ -59097,103 +58617,67 @@ func mw_file_control__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, op int32, arg ui
 		Xmw_lane_fill_stats(tls, lane, arg)
 		return SQLITE_OK
 	}
-	rc = (*(*func(*libc.TLS, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxFileControl})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), op, arg)
+	rc = (*(*func(*libc.TLS, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxFileControl})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, op, arg)
 	// SQLITE_FCNTL_VFSNAME returns a string owned by the caller: prefix it with ours.
 	if op == int32(SQLITE_FCNTL_VFSNAME) && rc == SQLITE_OK {
-		pz = unsafe.Pointer(arg)
-		*(*uintptr)(pz) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+6821, libc.VaList(bp+8, mw_vfs.FzName, *(*uintptr)(pz)))
+		pz = arg
+		*(*uintptr)(__ccgo_ptr(pz)) = (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_api_routines)(unsafe.Pointer(Xsqlite3_api)).Fmprintf})))(tls, __ccgo_ts+6821, libc.VaList(bp+8, mw_vfs.FzName, *(*uintptr)(__ccgo_ptr(pz))))
 	}
 	return rc
 }
 
-func mw_file_control(tls *libc.TLS, pf uintptr, op int32, arg uintptr) int32 {
-	return mw_file_control__ccgo_gp(tls, unsafe.Pointer(pf), op, arg)
+func mw_sector_size(tls *libc.TLS, pf uintptr) (r int32) {
+	return (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxSectorSize})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1)
 }
 
-func mw_sector_size__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer) (r int32) {
-	return (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxSectorSize})))(tls, *(*uintptr)(unsafe.Add(pf, 8)))
+func mw_device_char(tls *libc.TLS, pf uintptr) (r int32) {
+	return (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxDeviceCharacteristics})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1)
 }
 
-func mw_sector_size(tls *libc.TLS, pf uintptr) int32 {
-	return mw_sector_size__ccgo_gp(tls, unsafe.Pointer(pf))
-}
-
-func mw_device_char__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer) (r int32) {
-	return (*(*func(*libc.TLS, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxDeviceCharacteristics})))(tls, *(*uintptr)(unsafe.Add(pf, 8)))
-}
-
-func mw_device_char(tls *libc.TLS, pf uintptr) int32 {
-	return mw_device_char__ccgo_gp(tls, unsafe.Pointer(pf))
-}
-
-func mw_shm_map__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, page int32, size int32, extend int32, pp uintptr) (r int32) {
-	var lane unsafe.Pointer
-	var rc int32
-	_, _ = lane, rc
-	mw_ev__ccgo_gp(tls, int32(MW_EV_SHMMAP), pf, int64(page), int64(size), extend)
-	rc = (*(*func(*libc.TLS, uintptr, int32, int32, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxShmMap})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), page, size, extend, pp)
-	lane = unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 24)))
-	if lane != nil && page == 0 && rc == SQLITE_OK {
-		*(*uintptr)(unsafe.Add(lane, 8760)) = *(*uintptr)(__ccgo_ptr(pp))
-	}
-	return rc
-}
-
-func mw_shm_map(tls *libc.TLS, pf uintptr, page int32, size int32, extend int32, pp uintptr) int32 {
-	return mw_shm_map__ccgo_gp(tls, unsafe.Pointer(pf), page, size, extend, pp)
-}
-
-func mw_shm_lock__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, ofst int32, n int32, flags int32) (r int32) {
+func mw_shm_map(tls *libc.TLS, pf uintptr, page int32, size int32, extend int32, pp uintptr) (r int32) {
 	var lane uintptr
 	var rc int32
 	_, _ = lane, rc
-	mw_ev__ccgo_gp(tls, int32(MW_EV_SHMLOCK), pf, int64(ofst), int64(n), flags)
-	rc = (*(*func(*libc.TLS, uintptr, int32, int32, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxShmLock})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), ofst, n, flags)
-	lane = *(*uintptr)(unsafe.Add(pf, 24))
+	Xmw_ev(tls, int32(MW_EV_SHMMAP), pf, int64(page), int64(size), extend)
+	rc = (*(*func(*libc.TLS, uintptr, int32, int32, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxShmMap})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, page, size, extend, pp)
+	lane = (*mw_file)(unsafe.Pointer(pf)).Flane
+	if lane != 0 && page == 0 && rc == SQLITE_OK {
+		(*mw_lane)(unsafe.Pointer(lane)).Fshm0 = *(*uintptr)(__ccgo_ptr(pp))
+	}
+	return rc
+}
+
+func mw_shm_lock(tls *libc.TLS, pf uintptr, ofst int32, n int32, flags int32) (r int32) {
+	var lane uintptr
+	var rc int32
+	_, _ = lane, rc
+	Xmw_ev(tls, int32(MW_EV_SHMLOCK), pf, int64(ofst), int64(n), flags)
+	rc = (*(*func(*libc.TLS, uintptr, int32, int32, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxShmLock})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, ofst, n, flags)
+	lane = (*mw_file)(unsafe.Pointer(pf)).Flane
 	if lane != 0 && rc == SQLITE_OK && n == int32(1) {
 		rc = Xmw_lane_on_shm_lock(tls, lane, ofst, flags)
 	}
 	return rc
 }
 
-func mw_shm_lock(tls *libc.TLS, pf uintptr, ofst int32, n int32, flags int32) int32 {
-	return mw_shm_lock__ccgo_gp(tls, unsafe.Pointer(pf), ofst, n, flags)
-}
-
-func mw_shm_barrier__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_SHMBARRIER), pf, 0, 0, 0)
-	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxShmBarrier})))(tls, *(*uintptr)(unsafe.Add(pf, 8)))
-}
-
 func mw_shm_barrier(tls *libc.TLS, pf uintptr) {
-	mw_shm_barrier__ccgo_gp(tls, unsafe.Pointer(pf))
+	Xmw_ev(tls, int32(MW_EV_SHMBARRIER), pf, 0, 0, 0)
+	(*(*func(*libc.TLS, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxShmBarrier})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1)
 }
 
-func mw_shm_unmap__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, del int32) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_SHMUNMAP), pf, int64(del), 0, 0)
-	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxShmUnmap})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), del)
+func mw_shm_unmap(tls *libc.TLS, pf uintptr, del int32) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_SHMUNMAP), pf, int64(del), 0, 0)
+	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxShmUnmap})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, del)
 }
 
-func mw_shm_unmap(tls *libc.TLS, pf uintptr, del int32) int32 {
-	return mw_shm_unmap__ccgo_gp(tls, unsafe.Pointer(pf), del)
+func mw_fetch(tls *libc.TLS, pf uintptr, off sqlite3_int64, n int32, pp uintptr) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_FETCH), pf, off, int64(n), 0)
+	return (*(*func(*libc.TLS, uintptr, sqlite3_int64, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxFetch})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, off, n, pp)
 }
 
-func mw_fetch__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, off sqlite3_int64, n int32, pp uintptr) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_FETCH), pf, off, int64(n), 0)
-	return (*(*func(*libc.TLS, uintptr, sqlite3_int64, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxFetch})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), off, n, pp)
-}
-
-func mw_fetch(tls *libc.TLS, pf uintptr, off sqlite3_int64, n int32, pp uintptr) int32 {
-	return mw_fetch__ccgo_gp(tls, unsafe.Pointer(pf), off, n, pp)
-}
-
-func mw_unfetch__ccgo_gp(tls *libc.TLS, pf unsafe.Pointer, off sqlite3_int64, p uintptr) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_UNFETCH), pf, off, 0, 0)
-	return (*(*func(*libc.TLS, uintptr, sqlite3_int64, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(*(*uintptr)(unsafe.Add(pf, 8)))).FpMethods)).FxUnfetch})))(tls, *(*uintptr)(unsafe.Add(pf, 8)), off, p)
-}
-
-func mw_unfetch(tls *libc.TLS, pf uintptr, off sqlite3_int64, p uintptr) int32 {
-	return mw_unfetch__ccgo_gp(tls, unsafe.Pointer(pf), off, p)
+func mw_unfetch(tls *libc.TLS, pf uintptr, off sqlite3_int64, p uintptr) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_UNFETCH), pf, off, 0, 0)
+	return (*(*func(*libc.TLS, uintptr, sqlite3_int64, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer((*mw_file)(unsafe.Pointer(pf)).Freal1)).FpMethods)).FxUnfetch})))(tls, (*mw_file)(unsafe.Pointer(pf)).Freal1, off, p)
 }
 
 var mw_io = sqlite3_io_methods{
@@ -59238,17 +58722,17 @@ func mw_init_pass_versions(tls *libc.TLS) {
 	mw_pass_v2.FiVersion = int32(2)
 }
 
-func mw_pass_methods(tls *libc.TLS, real1 unsafe.Pointer) (r uintptr) {
+func mw_pass_methods(tls *libc.TLS, real1 uintptr) (r uintptr) {
 	var v1, v2 uintptr
 	_, _ = v1, v2
 	pthread_once(tls, uintptr(unsafe.Pointer(&once)), __ccgo_fp(mw_init_pass_versions))
-	if *(*uintptr)(real1) == libc.UintptrFromInt32(0) {
+	if (*sqlite3_file)(unsafe.Pointer(real1)).FpMethods == libc.UintptrFromInt32(0) {
 		return uintptr(unsafe.Pointer(&mw_io))
 	}
-	if (*sqlite3_io_methods)(unsafe.Pointer(*(*uintptr)(real1))).FiVersion >= int32(3) {
+	if (*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(real1)).FpMethods)).FiVersion >= int32(3) {
 		v1 = uintptr(unsafe.Pointer(&mw_io))
 	} else {
-		if (*sqlite3_io_methods)(unsafe.Pointer(*(*uintptr)(real1))).FiVersion == int32(2) {
+		if (*sqlite3_io_methods)(unsafe.Pointer((*sqlite3_file)(unsafe.Pointer(real1)).FpMethods)).FiVersion == int32(2) {
 			v2 = uintptr(unsafe.Pointer(&mw_pass_v2))
 		} else {
 			v2 = uintptr(unsafe.Pointer(&mw_pass_v1))
@@ -59311,7 +58795,7 @@ func mw_mode_for(tls *libc.TLS, name uintptr, flags int32) (r int32) {
 	return v1
 }
 
-func mw_open__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, name uintptr, pf uintptr, flags int32, pout uintptr) (r int32) {
+func mw_open(tls *libc.TLS, vfs uintptr, name uintptr, pf uintptr, flags int32, pout uintptr) (r int32) {
 	bp := tls.Alloc(32)
 	defer tls.Free(32)
 	var __atomic_load_ptr, __atomic_store_ptr, cache, db, f, lane, mv, prof, v1 uintptr
@@ -59327,7 +58811,7 @@ func mw_open__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, name uintptr, pf uintpt
 	(*mw_file)(unsafe.Pointer(f)).Fname = name
 	// the WAL of a private-lane database lives in memory only
 	if flags&int32(SQLITE_OPEN_WAL1) != 0 && name != 0 && Xmw_db_find_by_wal(tls, name) != 0 {
-		mw_ev__ccgo_gp(tls, int32(MW_EV_OPEN), unsafe.Pointer(f), 0, 0, flags)
+		Xmw_ev(tls, int32(MW_EV_OPEN), f, 0, 0, flags)
 		if pout != 0 {
 			*(*int32)(__ccgo_ptr(pout)) = flags
 		}
@@ -59360,8 +58844,8 @@ func mw_open__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, name uintptr, pf uintpt
 	if rc1 != SQLITE_OK {
 		return rc1
 	}
-	mw_ev__ccgo_gp(tls, int32(MW_EV_OPEN), unsafe.Pointer(f), 0, 0, flags)
-	(*mw_file)(unsafe.Pointer(f)).Fbase.FpMethods = mw_pass_methods(tls, unsafe.Pointer((*mw_file)(unsafe.Pointer(f)).Freal1))
+	Xmw_ev(tls, int32(MW_EV_OPEN), f, 0, 0, flags)
+	(*mw_file)(unsafe.Pointer(f)).Fbase.FpMethods = mw_pass_methods(tls, (*mw_file)(unsafe.Pointer(f)).Freal1)
 	if mode >= int32(1) {
 		// mw_mp: 0/1 and true/on/yes, false/off/no, as mw= (a value that is none of them fails the open: "true" read as 0 made the process run its own engine on a file that others share)
 		mpmode = libc.BoolUint8(false1 != 0)
@@ -59502,103 +58986,55 @@ func mw_open__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, name uintptr, pf uintpt
 // A failed registration fails the open (a connection without the hook would be unsafe) and is retried by the next one.
 var hook_registered int32 // (two first opens may both register: SQLite keeps one entry for the same function)
 
-func mw_open(tls *libc.TLS, vfs uintptr, name uintptr, pf uintptr, flags int32, pout uintptr) int32 {
-	return mw_open__ccgo_gp(tls, unsafe.Pointer(vfs), name, pf, flags, pout)
-}
-
-func mw_delete__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, name uintptr, sync int32) (r int32) {
-	mw_ev__ccgo_gp(tls, int32(MW_EV_DELETE), nil, int64(sync), 0, 0)
+func mw_delete(tls *libc.TLS, vfs uintptr, name uintptr, sync int32) (r int32) {
+	Xmw_ev(tls, int32(MW_EV_DELETE), libc.UintptrFromInt32(0), int64(sync), 0, 0)
 	if name != 0 && Xmw_db_find_by_wal(tls, name) != 0 {
 		return SQLITE_OK
 	}
 	return (*(*func(*libc.TLS, uintptr, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxDelete})))(tls, mw_root, name, sync)
 }
 
-func mw_delete(tls *libc.TLS, vfs uintptr, name uintptr, sync int32) int32 {
-	return mw_delete__ccgo_gp(tls, unsafe.Pointer(vfs), name, sync)
-}
-
-func mw_access__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, name uintptr, flags int32, out uintptr) (r int32) {
+func mw_access(tls *libc.TLS, vfs uintptr, name uintptr, flags int32, out uintptr) (r int32) {
 	return (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxAccess})))(tls, mw_root, name, flags, out)
 }
 
-func mw_access(tls *libc.TLS, vfs uintptr, name uintptr, flags int32, out uintptr) int32 {
-	return mw_access__ccgo_gp(tls, unsafe.Pointer(vfs), name, flags, out)
-}
-
-func mw_fullpath__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, name uintptr, n int32, out uintptr) (r int32) {
+func mw_fullpath(tls *libc.TLS, vfs uintptr, name uintptr, n int32, out uintptr) (r int32) {
 	return (*(*func(*libc.TLS, uintptr, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxFullPathname})))(tls, mw_root, name, n, out)
 }
 
-func mw_fullpath(tls *libc.TLS, vfs uintptr, name uintptr, n int32, out uintptr) int32 {
-	return mw_fullpath__ccgo_gp(tls, unsafe.Pointer(vfs), name, n, out)
-}
-
-func mw_dlopen__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, name uintptr) (r uintptr) {
+func mw_dlopen(tls *libc.TLS, vfs uintptr, name uintptr) (r uintptr) {
 	return (*(*func(*libc.TLS, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxDlOpen})))(tls, mw_root, name)
 }
 
-func mw_dlopen(tls *libc.TLS, vfs uintptr, name uintptr) uintptr {
-	return mw_dlopen__ccgo_gp(tls, unsafe.Pointer(vfs), name)
-}
-
-func mw_dlerror__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, n int32, msg uintptr) {
+func mw_dlerror(tls *libc.TLS, vfs uintptr, n int32, msg uintptr) {
 	(*(*func(*libc.TLS, uintptr, int32, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxDlError})))(tls, mw_root, n, msg)
 }
 
-func mw_dlerror(tls *libc.TLS, vfs uintptr, n int32, msg uintptr) {
-	mw_dlerror__ccgo_gp(tls, unsafe.Pointer(vfs), n, msg)
-}
-
-func mw_dlsym__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, h uintptr, s uintptr) (r uintptr) {
+func mw_dlsym(tls *libc.TLS, vfs uintptr, h uintptr, s uintptr) (r uintptr) {
 	return (*(*func(*libc.TLS, uintptr, uintptr, uintptr) uintptr)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxDlSym})))(tls, mw_root, h, s)
 }
 
-func mw_dlsym(tls *libc.TLS, vfs uintptr, h uintptr, s uintptr) uintptr {
-	return mw_dlsym__ccgo_gp(tls, unsafe.Pointer(vfs), h, s)
-}
-
-func mw_dlclose__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, h uintptr) {
+func mw_dlclose(tls *libc.TLS, vfs uintptr, h uintptr) {
 	(*(*func(*libc.TLS, uintptr, uintptr))(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxDlClose})))(tls, mw_root, h)
 }
 
-func mw_dlclose(tls *libc.TLS, vfs uintptr, h uintptr) {
-	mw_dlclose__ccgo_gp(tls, unsafe.Pointer(vfs), h)
-}
-
-func mw_randomness__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, n int32, out uintptr) (r int32) {
+func mw_randomness(tls *libc.TLS, vfs uintptr, n int32, out uintptr) (r int32) {
 	return (*(*func(*libc.TLS, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxRandomness})))(tls, mw_root, n, out)
 }
 
-func mw_randomness(tls *libc.TLS, vfs uintptr, n int32, out uintptr) int32 {
-	return mw_randomness__ccgo_gp(tls, unsafe.Pointer(vfs), n, out)
-}
-
-func mw_sleep__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, us int32) (r int32) {
+func mw_sleep(tls *libc.TLS, vfs uintptr, us int32) (r int32) {
 	return (*(*func(*libc.TLS, uintptr, int32) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxSleep})))(tls, mw_root, us)
 }
 
-func mw_sleep(tls *libc.TLS, vfs uintptr, us int32) int32 {
-	return mw_sleep__ccgo_gp(tls, unsafe.Pointer(vfs), us)
-}
-
-func mw_currenttime__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, t uintptr) (r int32) {
+func mw_currenttime(tls *libc.TLS, vfs uintptr, t uintptr) (r int32) {
 	return (*(*func(*libc.TLS, uintptr, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxCurrentTime})))(tls, mw_root, t)
 }
 
-func mw_currenttime(tls *libc.TLS, vfs uintptr, t uintptr) int32 {
-	return mw_currenttime__ccgo_gp(tls, unsafe.Pointer(vfs), t)
-}
-
-func mw_lasterror__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, n int32, msg uintptr) (r int32) {
+func mw_lasterror(tls *libc.TLS, vfs uintptr, n int32, msg uintptr) (r int32) {
 	return (*(*func(*libc.TLS, uintptr, int32, uintptr) int32)(unsafe.Pointer(&struct{ uintptr }{(*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxGetLastError})))(tls, mw_root, n, msg)
 }
 
-func mw_lasterror(tls *libc.TLS, vfs uintptr, n int32, msg uintptr) int32 {
-	return mw_lasterror__ccgo_gp(tls, unsafe.Pointer(vfs), n, msg)
-}
-
-func mw_currenttime64__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, t uintptr) (r int32) {
+func mw_currenttime64(tls *libc.TLS, vfs uintptr, t uintptr) (r int32) {
 	var v1 int32
 	_ = v1
 	if (*sqlite3_vfs)(unsafe.Pointer(mw_root)).FiVersion >= int32(2) && (*sqlite3_vfs)(unsafe.Pointer(mw_root)).FxCurrentTimeInt64 != 0 {
@@ -59607,10 +59043,6 @@ func mw_currenttime64__ccgo_gp(tls *libc.TLS, vfs unsafe.Pointer, t uintptr) (r 
 		v1 = int32(SQLITE_ERROR)
 	}
 	return v1
-}
-
-func mw_currenttime64(tls *libc.TLS, vfs uintptr, t uintptr) int32 {
-	return mw_currenttime64__ccgo_gp(tls, unsafe.Pointer(vfs), t)
 }
 
 func Xmw_vfs_register(tls *libc.TLS, make_default int32) (r int32) {

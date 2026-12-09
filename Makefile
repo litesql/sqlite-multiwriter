@@ -140,17 +140,17 @@ test-io: $(IO_TESTS)
 MINGW_CC := $(shell command -v x86_64-w64-mingw32-gcc 2>/dev/null)
 
 ccgo:
-	cd ccgo && ccgo -ignore-link-errors --goptr=all --prefix-external X -I ../src -I ../third_party/sqlite \
+	cd ccgo && ccgo -ignore-link-errors --prefix-external X -I ../src -I ../third_party/sqlite \
 		-D_GNU_SOURCE -DMW_CCGO -DMW_LOADABLE -DSQLITE_DISABLE_INTRINSIC -DSQLITE_DISABLE_PAGECACHE_OVERFLOW_STATS \
 		--package-name multiwriter -o multiwriter_linux_amd64.go ../src/*.c
 	@if [ -n "$(MINGW_CC)" ]; then \
 		cd ccgo && ccgo --goos windows --goarch amd64 --cpp $(MINGW_CC) -map gcc=$(MINGW_CC) \
-			-ignore-link-errors --goptr=all --prefix-external X -I ../src -I ../third_party/sqlite \
+			-ignore-link-errors --prefix-external X -I ../src -I ../third_party/sqlite \
 			-DMW_CCGO -DMW_LOADABLE -D_FILE_OFFSET_BITS=64 -D__USE_MINGW_ANSI_STDIO=1 \
 			-DSQLITE_DISABLE_INTRINSIC -DSQLITE_DISABLE_PAGECACHE_OVERFLOW_STATS \
 			--package-name multiwriter -o multiwriter_windows_amd64.go ../src/*.c; \
 	fi
-	cd ccgo && go test ./...
+	cd ccgo && go test -race ./...
 	cd ccgo && GOOS=windows GOARCH=amd64 go test -c -o /dev/null .
 
 bench: $(DIST)/mw_bench$(EXE)
