@@ -3,9 +3,9 @@ module github.com/litesql/sqlite-multiwriter
 go 1.26.0
 
 require (
-	github.com/litesql/sqlite v0.0.1
 	golang.org/x/sys v0.49.0
 	modernc.org/libc v1.80.1
+	modernc.org/sqlite v1.64.0
 )
 
 require (
