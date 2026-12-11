@@ -15,8 +15,8 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"modernc.org/sqlite"
-	sqlite3 "modernc.org/sqlite/lib"
+	"github.com/litesql/sqlite"
+	sqlite3 "github.com/litesql/sqlite/lib"
 
 	_ "github.com/litesql/sqlite-multiwriter/ccgo"
 )
@@ -72,7 +72,7 @@ func TestConcurrentWritersModerncSQLite(t *testing.T) {
 	dbPath := filepath.Join(dir, "concurrent.db")
 	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1", filepath.ToSlash(dbPath))
 
-	db, err := sql.Open("sqlite", dsn)
+	db, err := sql.Open("sqlite-hctree", dsn)
 	if err != nil {
 		t.Fatalf("sql.Open: %v", err)
 	}
@@ -198,7 +198,7 @@ func TestConcurrentWritersModerncSQLite(t *testing.T) {
 	}
 
 	// Reopen with stock modernc.org/sqlite (plain path, no multiwriter VFS) and verify integrity.
-	stockDB, err := sql.Open("sqlite", dbPath)
+	stockDB, err := sql.Open("sqlite-hctree", dbPath)
 	if err != nil {
 		t.Fatalf("stock sql.Open: %v", err)
 	}
@@ -225,7 +225,7 @@ func TestCompactionAndMultiProcess(t *testing.T) {
 		var procID int
 		fmt.Sscanf(os.Getenv("MW_CHILD_ID"), "%d", &procID)
 		dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_mp=1&mw_rebase=1", filepath.ToSlash(dbPath))
-		db, err := sql.Open("sqlite", dsn)
+		db, err := sql.Open("sqlite-hctree", dsn)
 		if err != nil {
 			t.Fatalf("child open: %v", err)
 		}
@@ -246,7 +246,7 @@ func TestCompactionAndMultiProcess(t *testing.T) {
 	dir := t.TempDir()
 	dbPath := filepath.Join(dir, "mp.db")
 	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_mp=1&mw_rebase=1&mw_compact_ms=20&mw_log_max_mb=1", filepath.ToSlash(dbPath))
-	db, err := sql.Open("sqlite", dsn)
+	db, err := sql.Open("sqlite-hctree", dsn)
 	if err != nil {
 		t.Fatalf("open: %v", err)
 	}
@@ -280,7 +280,7 @@ func TestCompactionAndMultiProcess(t *testing.T) {
 		}
 	}
 
-	stockDB, err := sql.Open("sqlite", dbPath)
+	stockDB, err := sql.Open("sqlite-hctree", dbPath)
 	if err != nil {
 		t.Fatalf("stock open: %v", err)
 	}
@@ -304,7 +304,7 @@ func TestSharedPageRebaseZeroRetries(t *testing.T) {
 	dbPath := filepath.Join(dir, "rebase.db")
 	dsn := fmt.Sprintf("file:%s?vfs=multiwriter&mw_rebase=1&_txlock=immediate&_busy_timeout=0", filepath.ToSlash(dbPath))
 
-	db, err := sql.Open("sqlite", dsn)
+	db, err := sql.Open("sqlite-hctree", dsn)
 	if err != nil {
 		t.Fatalf("sql.Open: %v", err)
 	}

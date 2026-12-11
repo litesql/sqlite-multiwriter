@@ -18,8 +18,8 @@ import (
 	"testing"
 	"time"
 
-	"modernc.org/sqlite"
-	sqlite3 "modernc.org/sqlite/lib"
+	"github.com/litesql/sqlite"
+	sqlite3 "github.com/litesql/sqlite/lib"
 
 	_ "github.com/litesql/sqlite-multiwriter/ccgo"
 )
@@ -181,7 +181,7 @@ func setupBenchEnv(
 
 	// Initialize schema and enable WAL on a plain stock SQLite connection first,
 	// matching bench/mw_bench.c setup.
-	setupDB, err := sql.Open("sqlite", dbPath)
+	setupDB, err := sql.Open("sqlite-hctree", dbPath)
 	if err != nil {
 		b.Fatalf("setup open: %v", err)
 	}
@@ -199,7 +199,7 @@ func setupBenchEnv(
 
 	syncMode := benchSyncMode()
 	dsn := variant.dsn(dbPath, syncMode)
-	db, err := sql.Open("sqlite", dsn)
+	db, err := sql.Open("sqlite-hctree", dsn)
 	if err != nil {
 		b.Fatalf("open benchmark db (%s): %v", variant.name, err)
 	}
@@ -256,7 +256,7 @@ func (e *benchEnv) closeAndVerify(b *testing.B, verify func(stockDB *sql.DB) err
 	if verify == nil {
 		return
 	}
-	stockDB, err := sql.Open("sqlite", e.dbPath)
+	stockDB, err := sql.Open("sqlite-hctree", e.dbPath)
 	if err != nil {
 		b.Fatalf("verify open: %v", err)
 	}
