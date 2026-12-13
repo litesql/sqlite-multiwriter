@@ -267,6 +267,10 @@ SQLite 3.53.4 is vendored in `third_party/sqlite`; nothing else is needed. Desig
 
 `make ccgo` transpiles `src/` as a loadable extension (`MW_LOADABLE`) to `darwin/amd64`, `darwin/arm64`, `linux/amd64`, `linux/arm64`, `windows/amd64` and `windows/arm64` Go source in `ccgo/multiwriter_<os>_<arch>.go`, registers the `multiwriter` VFS and auto-extension in `modernc.org/sqlite/lib`, and runs the Go test suite. Import `_ "github.com/litesql/sqlite-multiwriter/ccgo"` alongside `_ "modernc.org/sqlite"`, open with a `file:` URI (`file:app.db?vfs=multiwriter&mw_rebase=1`), allow multiple open connections on `*sql.DB`, and retry transactions on `SQLITE_BUSY_SNAPSHOT`. Generating the Go sources requires `ccgo` v4, `clang` (for cross-target preprocessing), `x86_64-w64-mingw32-gcc` / `mingw-w64` headers (for the Windows targets), and Go 1.26 or later; consuming the package requires Go alone.
 
+### Go (`github.com/mattn/go-sqlite3`, CGo)
+
+Import `_ "github.com/litesql/sqlite-multiwriter/cgo"` alongside `_ "github.com/mattn/go-sqlite3"` (`CGO_ENABLED=1`) to compile `src/` via CGo, register the `multiwriter` VFS, and auto-load `mw_version()` / `mw_version_number()` on every `"sqlite3"` connection. Open with a `file:` URI (`file:app.db?vfs=multiwriter&mw_rebase=1`), configure `db.SetMaxOpenConns(...)` for concurrent writers, and retry transactions when `multiwriter.IsBusy(err)` reports `SQLITE_BUSY` or `SQLITE_BUSY_SNAPSHOT`. Call `multiwriter.Register(true)` before opening connections to promote `multiwriter` to the default VFS, or run `make cgo` to execute the CGo race test suite.
+
 ## Limits
 
 What to know before relying on it (details and measurements in `docs/design.md`).

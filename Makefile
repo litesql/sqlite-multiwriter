@@ -48,7 +48,7 @@ TEST_BIN := $(patsubst test/%.c,$(DIST)/%$(EXE),$(TEST_SRC))
 IO_TESTS := $(DIST)/mw_ioerr$(EXE) $(DIST)/mw_diskfull$(EXE)                       # (minutes: make test-io)
 FAST_BIN := $(filter-out $(IO_TESTS),$(TEST_BIN))
 
-.PHONY: all test bench clean test-mp test-io ccgo
+.PHONY: all test bench clean test-mp test-io ccgo cgo
 all: $(TEST_BIN)
 
 $(BUILD)/sqlite3.o: $(SQLITE_DIR)/sqlite3.c
@@ -211,6 +211,9 @@ ccgo:
 		echo "== ccgo build check $$goos/$$goarch"; \
 		(cd ccgo && GOOS=$$goos GOARCH=$$goarch go test -c -o /dev/null .); \
 	done
+
+cgo:
+	CGO_ENABLED=1 go test -race ./cgo
 
 bench: $(DIST)/mw_bench$(EXE)
 $(BUILD)/b_mw_bench.o: bench/mw_bench.c $(HEADERS)
