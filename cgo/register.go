@@ -1,13 +1,13 @@
 //go:build cgo
 
 // Package multiwriter auto-loads the sqlite-multiwriter extension and registers
-// the "multiwriter" VFS on the github.com/mattn/go-sqlite3 driver.
+// the "multiwriter" VFS on the github.com/litesql/go-sqlite3 driver.
 //
 // Import with a blank identifier to register automatically at startup:
 //
 //	import (
+//		_ "github.com/litesql/go-sqlite3"
 //		_ "github.com/litesql/sqlite-multiwriter/cgo"
-//		_ "github.com/mattn/go-sqlite3"
 //	)
 package multiwriter
 
@@ -32,7 +32,7 @@ import (
 	"strings"
 	"sync"
 
-	sqlite3 "github.com/mattn/go-sqlite3"
+	sqlite3 "github.com/litesql/go-sqlite3"
 )
 
 var (
@@ -47,7 +47,7 @@ func init() {
 }
 
 // Register installs the sqlite-multiwriter auto-extension and registers the
-// "multiwriter" VFS in github.com/mattn/go-sqlite3. If makeDefault is true, it
+// "multiwriter" VFS in github.com/litesql/go-sqlite3. If makeDefault is true, it
 // becomes the default VFS for all SQLite connections in this process.
 func Register(makeDefault bool) error {
 	registerMu.Lock()

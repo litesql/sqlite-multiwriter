@@ -16,7 +16,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	sqlite3 "github.com/mattn/go-sqlite3"
+	sqlite3 "github.com/litesql/go-sqlite3"
 
 	multiwriter "github.com/litesql/sqlite-multiwriter/cgo"
 )
@@ -227,7 +227,7 @@ func TestConcurrentWritersMattnSQLite(t *testing.T) {
 		t.Fatalf("db.Close: %v", err)
 	}
 
-	// Reopen with stock github.com/mattn/go-sqlite3 (plain path, no multiwriter VFS) and verify integrity.
+	// Reopen with stock github.com/litesql/go-sqlite3 (plain path, no multiwriter VFS) and verify integrity.
 	stockDB, err := sql.Open("sqlite3", dbPath)
 	if err != nil {
 		t.Fatalf("stock sql.Open: %v", err)

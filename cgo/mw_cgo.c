@@ -27,7 +27,7 @@ static int mw_cgo_auto_init(sqlite3 *db, char **err, const sqlite3_api_routines 
 int mw_cgo_register(int make_default) {
 	// Workaround for admit_mu vs gate_closing deadlock in sqlite-multiwriter
 	// when synchronous < FULL and concurrent writers > admit_cap (min(nproc, 16)).
-	// github.com/mattn/go-sqlite3 sets PRAGMA synchronous = NORMAL by default.
+	// github.com/litesql/go-sqlite3 sets PRAGMA synchronous = NORMAL by default.
 	if (getenv("MW_ADMIT") == NULL) {
 #ifdef _WIN32
 		_putenv_s("MW_ADMIT", "0");

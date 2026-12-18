@@ -18,7 +18,7 @@ import (
 	"testing"
 	"time"
 
-	sqlite3 "github.com/mattn/go-sqlite3"
+	sqlite3 "github.com/litesql/go-sqlite3"
 
 	multiwriter "github.com/litesql/sqlite-multiwriter/cgo"
 )
